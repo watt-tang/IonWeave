@@ -1,0 +1,9 @@
+benchmark,paper_width,paper_depth,paper_2q_gates,parsed_width,parsed_asap_depth,parsed_2q_gates
+grover_n2,2,16,2,2,12,2
+fredkin_n3,3,19,8,3,12,8
+toffoli_n3,3,18,6,3,13,6
+3_17_13,3,23,17,3,22,17
+adder_n4,4,23,10,4,12,10
+4mod5-v1_22,5,13,11,5,12,11
+4gt13_92,5,39,30,5,38,30
+mod5mils_65,5,22,16,5,21,16

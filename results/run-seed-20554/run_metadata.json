@@ -1,0 +1,28 @@
+{
+  "seed": 20554,
+  "python_version": "3.10.12",
+  "platform": "Linux-6.6.87.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "device": {
+    "qubits_per_worker": 20,
+    "traps": [
+      10,
+      10
+    ]
+  },
+  "alpha_2q_gates": 170,
+  "sampling": "uniform with replacement from the eight Table 3 small circuits; one RNG stream across sizes",
+  "sizes": [
+    20,
+    100,
+    150,
+    200
+  ],
+  "methods": [
+    "circpack",
+    "fifo",
+    "rectpack",
+    "serial"
+  ],
+  "depth_model": "ASAP unit logical layers",
+  "reference_source": "CircPack paper Table 4 in results/reference_table4.csv"
+}

@@ -22,7 +22,7 @@ for ax,key,label in [(axes[0],'makespan_extra_us','Extra wall time vs ideal (µs
  ax.errorbar(sizes,[statistics.mean(x) for x in vals],yerr=[statistics.stdev(x) for x in vals],color=colors[0],marker='o',capsize=3)
  ax.set(xlabel='Queue size (same CircPack placements)',ylabel=label);ax.grid(alpha=.2)
 fig.suptitle('A: historical CX-only model, 5 seeds, mean ± SD; no Shuttle events')
-fig.tight_layout();save(fig,'motivation')
+fig.tight_layout(rect=(0,0,1,.92));save(fig,'motivation')
 pr=read('standalone_profiles.csv');fig,axes=plt.subplots(1,2,figsize=(10,3.8))
 labels=[r['benchmark'] for r in pr];p=[float(r['transport_fraction']) for r in pr];proxy=[float(r['transport_associated_fraction']) for r in pr]
 y=np.arange(len(labels));axes[0].barh(y,p,color=colors[0],label='Transport excluding GateSwap');axes[0].scatter(proxy,y,color=colors[3],marker='x',label='Compound transport routine')
@@ -32,7 +32,7 @@ for i,mix in enumerate(('GG','GS','SS','random')):
  if vals:axes[1].bar(i,statistics.mean(vals),yerr=statistics.stdev(vals) if len(vals)>1 else 0,color=colors[i],capsize=3)
 axes[1].set_xticks(range(4),['Gᵣ+Gᵣ','Gᵣ+Tᵣ','Tᵣ+Tᵣ','Random']);axes[1].set(ylabel='Physical makespan in legacy model (µs)',title='Matched-CX-work proxy mixtures, 2 tenants')
 axes[1].text(.5,-.22,'Routine labels only; all actual profiles are gate-heavy.',transform=axes[1].transAxes,ha='center',fontsize=8)
-fig.tight_layout();save(fig,'task_combinations')
+fig.tight_layout(rect=(0,0,1,.92));save(fig,'task_combinations')
 fig,axes=plt.subplots(1,2,figsize=(8,3.1));policies=['circpack','greedy','phase']
 for panel,(ex,load,title) in enumerate([('A','32','A: CircPack inputs, 32 jobs'),('B_matched_proxy','3','Wide proxy inputs, 3 tenants')]):
  for i,pol in enumerate(policies):
@@ -41,5 +41,5 @@ for panel,(ex,load,title) in enumerate([('A','32','A: CircPack inputs, 32 jobs')
   if vals:axes[panel].bar(i,statistics.mean(vals),yerr=statistics.stdev(vals) if len(vals)>1 else 0,color=colors[i],capsize=3)
  axes[panel].set_xticks(range(3),['CircPack' if not panel else 'Fixed order','Greedy','Phase']);axes[panel].set(title=title,ylabel='Makespan (µs)');axes[panel].grid(axis='y',alpha=.2)
 fig.suptitle('C: identical operations, dependencies, capacities and legalizer')
-fig.tight_layout();save(fig,'baselines')
+fig.tight_layout(rect=(0,0,1,.92));save(fig,'baselines')
 print('Saved motivation, task-combinations and baseline figures (PDF/PNG)')

@@ -1,0 +1,104 @@
+[
+  {
+    "scenario": "small20",
+    "method": "serial",
+    "qasm": [
+      "/root/projects/circpack/results/h2/inputs/small20/serial_qpu_0_batch_0.qasm",
+      "/root/projects/circpack/results/h2/inputs/small20/serial_qpu_0_batch_1.qasm",
+      "/root/projects/circpack/results/h2/inputs/small20/serial_qpu_0_batch_2.qasm",
+      "/root/projects/circpack/results/h2/inputs/small20/serial_qpu_0_batch_3.qasm",
+      "/root/projects/circpack/results/h2/inputs/small20/serial_qpu_0_batch_4.qasm",
+      "/root/projects/circpack/results/h2/inputs/small20/serial_qpu_0_batch_5.qasm",
+      "/root/projects/circpack/results/h2/inputs/small20/serial_qpu_0_batch_6.qasm",
+      "/root/projects/circpack/results/h2/inputs/small20/serial_qpu_0_batch_7.qasm",
+      "/root/projects/circpack/results/h2/inputs/small20/serial_qpu_0_batch_8.qasm",
+      "/root/projects/circpack/results/h2/inputs/small20/serial_qpu_0_batch_9.qasm",
+      "/root/projects/circpack/results/h2/inputs/small20/serial_qpu_0_batch_10.qasm",
+      "/root/projects/circpack/results/h2/inputs/small20/serial_qpu_0_batch_11.qasm",
+      "/root/projects/circpack/results/h2/inputs/small20/serial_qpu_0_batch_12.qasm",
+      "/root/projects/circpack/results/h2/inputs/small20/serial_qpu_0_batch_13.qasm",
+      "/root/projects/circpack/results/h2/inputs/small20/serial_qpu_0_batch_14.qasm",
+      "/root/projects/circpack/results/h2/inputs/small20/serial_qpu_0_batch_15.qasm",
+      "/root/projects/circpack/results/h2/inputs/small20/serial_qpu_0_batch_16.qasm",
+      "/root/projects/circpack/results/h2/inputs/small20/serial_qpu_0_batch_17.qasm",
+      "/root/projects/circpack/results/h2/inputs/small20/serial_qpu_0_batch_18.qasm",
+      "/root/projects/circpack/results/h2/inputs/small20/serial_qpu_0_batch_19.qasm"
+    ],
+    "shots": 1024,
+    "status": "prepared"
+  },
+  {
+    "scenario": "small20",
+    "method": "fifo",
+    "qasm": [
+      "/root/projects/circpack/results/h2/inputs/small20/fifo_qpu_0_batch_0.qasm"
+    ],
+    "shots": 1024,
+    "status": "prepared"
+  },
+  {
+    "scenario": "small20",
+    "method": "rectpack",
+    "qasm": [
+      "/root/projects/circpack/results/h2/inputs/small20/rectpack_qpu_0_batch_0.qasm"
+    ],
+    "shots": 1024,
+    "status": "prepared"
+  },
+  {
+    "scenario": "small20",
+    "method": "circpack",
+    "qasm": [
+      "/root/projects/circpack/results/h2/inputs/small20/circpack_qpu_0_batch_0.qasm",
+      "/root/projects/circpack/results/h2/inputs/small20/circpack_qpu_0_batch_1.qasm"
+    ],
+    "shots": 1024,
+    "status": "prepared"
+  },
+  {
+    "scenario": "mixed14",
+    "method": "serial",
+    "qasm": [
+      "/root/projects/circpack/results/h2/inputs/mixed14/serial_qpu_0_batch_0.qasm",
+      "/root/projects/circpack/results/h2/inputs/mixed14/serial_qpu_0_batch_1.qasm",
+      "/root/projects/circpack/results/h2/inputs/mixed14/serial_qpu_0_batch_2.qasm",
+      "/root/projects/circpack/results/h2/inputs/mixed14/serial_qpu_0_batch_3.qasm",
+      "/root/projects/circpack/results/h2/inputs/mixed14/serial_qpu_0_batch_4.qasm",
+      "/root/projects/circpack/results/h2/inputs/mixed14/serial_qpu_0_batch_5.qasm",
+      "/root/projects/circpack/results/h2/inputs/mixed14/serial_qpu_0_batch_6.qasm",
+      "/root/projects/circpack/results/h2/inputs/mixed14/serial_qpu_0_batch_7.qasm",
+      "/root/projects/circpack/results/h2/inputs/mixed14/serial_qpu_0_batch_8.qasm",
+      "/root/projects/circpack/results/h2/inputs/mixed14/serial_qpu_0_batch_9.qasm",
+      "/root/projects/circpack/results/h2/inputs/mixed14/serial_qpu_0_batch_10.qasm",
+      "/root/projects/circpack/results/h2/inputs/mixed14/serial_qpu_0_batch_11.qasm",
+      "/root/projects/circpack/results/h2/inputs/mixed14/serial_qpu_0_batch_12.qasm",
+      "/root/projects/circpack/results/h2/inputs/mixed14/serial_qpu_0_batch_13.qasm"
+    ],
+    "shots": 1024,
+    "status": "prepared"
+  },
+  {
+    "scenario": "mixed14",
+    "method": "fifo",
+    "qasm": [
+      "/root/projects/circpack/results/h2/inputs/mixed14/fifo_qpu_0_batch_0.qasm"
+    ],
+    "shots": 1024,
+    "status": "prepared"
+  },
+  {
+    "scenario": "mixed14",
+    "method": "rectpack",
+    "qasm": [
+      "/root/projects/circpack/results/h2/inputs/mixed14/rectpack_qpu_0_batch_0.qasm"
+    ],
+    "shots": 1024,
+    "status": "prepared"
+  },
+  {
+    "scenario": "mixed14",
+    "method": "circpack",
+    "status": "blocked",
+    "reason": "CircPack requires a circuit to fit in one trap: bigadder_n18 has 18 qubits"
+  }
+]

@@ -83,39 +83,36 @@ def _fifo_worker(circuits: list[Circuit], worker: int) -> WorkerSchedule:
 
 
 def _maxrects_worker(circuits: list[Circuit], worker: int) -> WorkerSchedule:
-    """MaxRects BSSF in a fixed-height strip with width=sum(depths)."""
+    """Run the public rectpack MaxRects-BSSF heuristic in a fixed-height strip.
+
+    Rectangles are added as (depth, qubit-width), so x is time and y is the
+    physical qubit coordinate. Rotation is disabled because a circuit cannot
+    exchange its time and qubit dimensions.
+    """
     start = time.perf_counter()
     strip_width = max(1, sum(c.depth for c in circuits))
-    free = [(0, 0, strip_width, DEVICE_QUBITS)]
+    try:
+        from rectpack import MaxRectsBssf, PackingBin, PackingMode, SORT_AREA, newPacker
+    except ImportError as exc:  # pragma: no cover - covered in the packaging smoke test
+        raise RuntimeError("RectPack baseline requires rectpack==0.2.2") from exc
+    packer = newPacker(mode=PackingMode.Offline, bin_algo=PackingBin.BBF,
+                       pack_algo=MaxRectsBssf, sort_algo=SORT_AREA, rotation=False)
+    packer.add_bin(strip_width, DEVICE_QUBITS)
+    by_index = {}
+    for index, c in enumerate(circuits):
+        if c.width > DEVICE_QUBITS:
+            raise ValueError(f"Circuit wider than device: {c.name}")
+        by_index[index] = c
+        packer.add_rect(c.depth, c.width, rid=index)
+    packer.pack()
     placements: list[Placement] = []
-    for c in sorted(circuits, key=lambda x: -(x.depth * x.width)):
-        candidates = []
-        for idx, (x, y, w, h) in enumerate(free):
-            if c.depth <= w and c.width <= h:
-                dw, dh = w - c.depth, h - c.width
-                candidates.append((min(dw, dh), max(dw, dh), y, x, idx))
-        if not candidates:
-            raise RuntimeError(f"MaxRects failed to fit {c.name} in guaranteed strip")
-        _, _, y, x, _ = min(candidates)
+    for _bin, x, y, w, h, index in packer.rect_list():
+        c = by_index[index]
+        if (w, h) != (c.depth, c.width):
+            raise RuntimeError(f"RectPack rotated {c.name}; circuit rotation is invalid")
         placements.append(_placement(c, worker, 0, x, 0, y))
-        used = (x, y, c.depth, c.width)
-        new_free = []
-        for fx, fy, fw, fh in free:
-            if used[0] >= fx + fw or used[0] + used[2] <= fx or used[1] >= fy + fh or used[1] + used[3] <= fy:
-                new_free.append((fx, fy, fw, fh))
-                continue
-            if used[0] > fx: new_free.append((fx, fy, used[0] - fx, fh))
-            if used[0] + used[2] < fx + fw: new_free.append((used[0] + used[2], fy, fx + fw - used[0] - used[2], fh))
-            if used[1] > fy: new_free.append((fx, fy, fw, used[1] - fy))
-            if used[1] + used[3] < fy + fh: new_free.append((fx, used[1] + used[3], fw, fy + fh - used[1] - used[3]))
-        pruned = []
-        for i, r in enumerate(new_free):
-            x1, y1, w1, h1 = r
-            if any(i != j and x1 >= x2 and y1 >= y2 and x1 + w1 <= x2 + w2 and y1 + h1 <= y2 + h2
-                   for j, (x2, y2, w2, h2) in enumerate(new_free)):
-                continue
-            pruned.append(r)
-        free = pruned
+    if len(placements) != len(circuits):
+        raise RuntimeError("RectPack did not place every circuit in the guaranteed strip")
     makespan = max((p.end_layer for p in placements), default=0)
     elapsed = time.perf_counter() - start
     return WorkerSchedule(worker, placements, makespan, [makespan], 0, elapsed)

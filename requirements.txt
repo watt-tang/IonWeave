@@ -1,2 +1,3 @@
-# Runtime: Python >= 3.10 standard library only.
-# Tests: python3 -m unittest discover -s tests -v (standard library).
+# Core scheduling baseline
+rectpack==0.2.2
+# Physical and compiler environments: requirements-physical.lock and requirements-tket.lock

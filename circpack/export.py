@@ -47,7 +47,8 @@ def _write_merged_qasm(result: MethodResult, circuits: list[Circuit], output_dir
     return paths
 
 
-def write_experiment(output_dir: str | Path, seed: int, sampled: dict[int, list[Circuit]], results: dict[int, dict[str, MethodResult]], reference: dict):
+def write_experiment(output_dir: str | Path, seed: int, sampled: dict[int, list[Circuit]], results: dict[int, dict[str, MethodResult]], reference: dict,
+                     depth_model: str = "source-QASM ASAP layers"):
     output_dir = Path(output_dir)
     output_dir.mkdir(parents=True, exist_ok=True)
     merged_dir = output_dir / "merged_qasm"
@@ -55,13 +56,14 @@ def write_experiment(output_dir: str | Path, seed: int, sampled: dict[int, list[
     result_rows = []
     worker_rows = []
     document = {"seed": seed, "device": {"qubits_per_worker": 20, "traps": [10, 10]},
-                "alpha": 170, "depth_model": "ASAP unit logical layers", "runs": []}
+                "alpha": 170, "depth_model": depth_model, "runs": []}
     comparison_rows = []
     for size, methods in results.items():
         circuits = sampled[size]
         source_queue = [{"id": c.circuit_id, "benchmark": c.name, "width": c.width,
                          "depth": c.depth, "two_qubit_gates": c.two_qubit_gates,
                          "source_qubit_ids": list(c.source_qubit_ids or range(c.width)),
+                         "source_classical_ids": list(c.source_classical_ids),
                          "qasm": str(c.qasm_path)} for c in circuits]
         run_doc = {"size": size, "queue": source_queue, "methods": {}}
         for name, result in methods.items():

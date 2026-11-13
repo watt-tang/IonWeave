@@ -1,9 +1,9 @@
 [project]
 name = "circpack-core-reproduction"
 version = "0.1.0"
-description = "CPU-only CircPack logical circuit scheduling reproduction"
+description = "CPU-only CircPack scheduling and physical compiler reproduction"
 requires-python = ">=3.10"
-dependencies = []
+dependencies = ["rectpack==0.2.2"]
 
 [tool.unittest]
 start-directory = "tests"

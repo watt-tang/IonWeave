@@ -1,0 +1,15 @@
+id,benchmark,width,depth,two_qubit_gates
+1,grover_n2,2,16,2
+2,fredkin_n3,3,19,8
+3,toffoli_n3,3,18,6
+4,3_17_13,3,23,17
+5,adder_n4,4,23,10
+6,4mod5-v1_22,5,13,11
+7,4gt13_92,5,39,30
+8,mod5mils_65,5,22,16
+9,adder_n10,10,142,65
+10,multiply_n13,13,98,40
+11,bv_n14,14,41,13
+12,multiplier_n15,15,574,246
+13,qec9xz_n17,17,53,32
+14,bigadder_n18,18,284,130

@@ -102,6 +102,14 @@ def load_qasm(path: str | Path, circuit_id: str | None = None) -> Circuit:
                 elif name.lower() in {"cswap", "fredkin"}:
                     twoq += 8
     source_qubits = tuple(sorted({q for g in raw_gates for q in g.qubits}))
+    # The RevLib unitary benchmarks in Table 3 have no explicit readout. A
+    # circuit job needs a result, so model the conventional terminal readout of
+    # every active wire. The merged-QASM writer then inserts a reset after each
+    # measurement, matching the paper's execution-handler behavior.
+    if not any(g.name == "measure" for g in raw_gates):
+        for i, q in enumerate(source_qubits):
+            raw_gates.append(Gate("measure", (q,), (coffset + i,),
+                                  last_layer[q] + 1, None, "appended terminal readout"))
     source_classical = tuple(sorted({c for g in raw_gates for c in g.classical}))
     qmap = {q: i for i, q in enumerate(source_qubits)}
     cmap = {c: i for i, c in enumerate(source_classical)}
@@ -110,5 +118,5 @@ def load_qasm(path: str | Path, circuit_id: str | None = None) -> Circuit:
                   for g in raw_gates)
     depth = max((g.layer for g in gates), default=-1) + 1
     return Circuit(circuit_id or path.stem, path.stem, path, len(source_qubits), depth,
-                   twoq, gates, source_qubits, len(source_classical))
+                   twoq, gates, source_qubits, len(source_classical), source_classical)
 

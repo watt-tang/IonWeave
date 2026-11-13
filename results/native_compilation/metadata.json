@@ -1,0 +1,13 @@
+{
+  "python": "3.10.12",
+  "pytket": "1.33.1",
+  "pipeline": [
+    "circuit_from_qasm",
+    "remove_blank_wires",
+    "DecomposeBoxes",
+    "DecomposeMultiQubitsCX",
+    "AutoRebase(TK1,CX,Measure,Reset,Barrier)"
+  ],
+  "target_gate_set": "TK1,CX plus measurement/reset/barrier",
+  "caveat": "The paper does not publish its native gate set or pytket pass sequence; this reproducible target is a QCCDSim/MTS-compatible proxy, not an exact native-pass match."
+}

@@ -1,0 +1,7 @@
+comparison,method,makespan,utilization_percent,fidelity_percent,lrf_percent,source,status
+QuCloud+,QuCloud+,108,15.05,25.59,42.86,arXiv:2512.20554v2 Table5,paper_reference_only
+QuCloud+,CircPack,46,77.72,96.31,75.66,arXiv:2512.20554v2 Table5,paper_reference_only
+QuMC,QuMC,116,27.28,55.5,67.32,arXiv:2512.20554v2 Table5,paper_reference_only
+QuMC,CircPack,120,64.33,96.91,66.20,arXiv:2512.20554v2 Table5,paper_reference_only
+Quantinuum2D,Quantinuum2D,184,33.59,98.34,55.34,arXiv:2512.20554v2 Table5,paper_reference_only
+Quantinuum2D,CircPack,92,67.17,98.28,77.67,arXiv:2512.20554v2 Table5,paper_reference_only

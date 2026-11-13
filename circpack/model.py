@@ -25,6 +25,7 @@ class Circuit:
     gates: tuple[Gate, ...] = ()
     source_qubit_ids: tuple[int, ...] = ()
     classical_width: int = 0
+    source_classical_ids: tuple[int, ...] = ()
 
 
 @dataclass

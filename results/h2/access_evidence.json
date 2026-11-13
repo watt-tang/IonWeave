@@ -1,0 +1,9 @@
+{
+  "requested_backend": "H2-Emulator",
+  "shots_per_circuit": 1024,
+  "credential_environment_variables_present": [],
+  "credential_values_recorded": false,
+  "status": "not_submitted",
+  "documentation": "https://docs.quantinuum.com/systems/trainings/h2/getting_started/",
+  "reason": "No configured Quantinuum/Nexus account or authenticated session supplied; legacy submission API sunset 2026-04-01. Cloud access requires account entitlement."
+}

@@ -1,0 +1,34 @@
+test_no_boundary_after_last_circuit (test_audit.AuditTests) ... ok
+test_revlib_has_output_and_reset (test_audit.AuditTests) ... ok
+test_root_placement_and_equal_alpha (test_audit.AuditTests) ... ok
+test_skyline_uses_second_trap (test_audit.AuditTests) ... ok
+test_layering_and_reindexed_qasm (test_core.QasmTests) ... ok
+test_paper_circuit_dimensions_after_compacting_unused_source_wires (test_core.QasmTests) ... ok
+test_algorithm1_assigns_equal_loads_round_robin_on_ties (test_core.ScheduleTests) ... ok
+test_all_methods_produce_in_bounds_nonoverlapping_rectangles (test_core.ScheduleTests) ... ok
+test_circpack_keeps_each_circuit_inside_one_trap (test_core.ScheduleTests) ... ok
+test_cutoff_resets_skyline_and_preserves_global_layer_offset (test_core.ScheduleTests) ... ok
+test_greedy_multi_worker_assignment (test_core.ScheduleTests) ... ok
+test_merged_qasm_contains_reindexed_gates_and_measure_resets (test_core.ScheduleTests) ... ok
+test_checker_rejects_ion_conflict (test_physical_adapter.PhysicalTests) ... ok
+test_isolated_cx_is_not_dropped (test_physical_adapter.PhysicalTests) ... /root/projects/circpack/.venv-repro/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:88: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  parse = parser.parseString(pattern)
+/root/projects/circpack/.venv-repro/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:92: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  parser.resetCache()
+/root/projects/circpack/.venv-repro/lib/python3.10/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+  ParserElement.enablePackrat()
+In /root/projects/circpack/.venv-repro/lib/python3.10/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'parseString' deprecated - use 'parse_string'
+In /root/projects/circpack/.venv-repro/lib/python3.10/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'resetCache' deprecated - use 'reset_cache'
+/root/projects/circpack/scripts/run_mts_physical.py:196: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpp862q9ip/root.qasm' mode='r' encoding='UTF-8'>
+  ip.parse_ir(str(qasm_path))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/root/projects/circpack/scripts/run_mts_physical.py:214: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpp862q9ip/root.log' mode='w' encoding='utf-8'>
+  with contextlib.redirect_stdout(open(output_dir / f"{label}.log", "w", encoding="utf-8")):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.101s
+
+OK
+Split: 0 Merge: 0 Moves: 0 Gates: 1

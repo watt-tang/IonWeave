@@ -1,0 +1,4665 @@
+{
+  "metadata": {
+    "python": "3.10.12",
+    "pytket": "1.33.1",
+    "pipeline": [
+      "circuit_from_qasm",
+      "remove_blank_wires",
+      "DecomposeBoxes",
+      "DecomposeMultiQubitsCX",
+      "AutoRebase(TK1,CX,Measure,Reset,Barrier)"
+    ],
+    "target_gate_set": "TK1,CX plus measurement/reset/barrier",
+    "caveat": "The paper does not publish its native gate set or pytket pass sequence; this reproducible target is a QCCDSim/MTS-compatible proxy, not an exact native-pass match."
+  },
+  "circuits": [
+    {
+      "benchmark": "grover_n2",
+      "source_qasm": "data/benchmarks/grover_n2.qasm",
+      "source_sha256": "afd134759fa0eefb9f84a88d3e9f156cd54e83b10177d02c33bb6f519c08b813",
+      "declared_width": 2,
+      "width": 2,
+      "depth": 12,
+      "two_qubit_gates": 2,
+      "gate_basis": "TK1,CX,Measure,Reset,Barrier",
+      "pytket_version": "1.33.1",
+      "cx_events": [
+        {
+          "sequence_index": 0,
+          "qubits": [
+            0,
+            1
+          ]
+        },
+        {
+          "sequence_index": 1,
+          "qubits": [
+            0,
+            1
+          ]
+        }
+      ],
+      "paper_width": 2,
+      "width_delta": 0,
+      "paper_depth": 16,
+      "depth_delta": -4,
+      "paper_two_qubit_gates": 2,
+      "two_qubit_gates_delta": 0
+    },
+    {
+      "benchmark": "fredkin_n3",
+      "source_qasm": "data/benchmarks/fredkin_n3.qasm",
+      "source_sha256": "5ede0e9d4cdc723afcdb515f16f984bf47cf53423e12fcafc10ee03bd9577996",
+      "declared_width": 3,
+      "width": 3,
+      "depth": 12,
+      "two_qubit_gates": 8,
+      "gate_basis": "TK1,CX,Measure,Reset,Barrier",
+      "pytket_version": "1.33.1",
+      "cx_events": [
+        {
+          "sequence_index": 0,
+          "qubits": [
+            2,
+            1
+          ]
+        },
+        {
+          "sequence_index": 1,
+          "qubits": [
+            0,
+            1
+          ]
+        },
+        {
+          "sequence_index": 2,
+          "qubits": [
+            2,
+            1
+          ]
+        },
+        {
+          "sequence_index": 3,
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "sequence_index": 4,
+          "qubits": [
+            0,
+            1
+          ]
+        },
+        {
+          "sequence_index": 5,
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "sequence_index": 6,
+          "qubits": [
+            2,
+            1
+          ]
+        },
+        {
+          "sequence_index": 7,
+          "qubits": [
+            2,
+            1
+          ]
+        }
+      ],
+      "paper_width": 3,
+      "width_delta": 0,
+      "paper_depth": 19,
+      "depth_delta": -7,
+      "paper_two_qubit_gates": 8,
+      "two_qubit_gates_delta": 0
+    },
+    {
+      "benchmark": "toffoli_n3",
+      "source_qasm": "data/benchmarks/toffoli_n3.qasm",
+      "source_sha256": "3cd72f83491b25a3c7c94fa826f85fe13f1af28079268b2c34e144299380968f",
+      "declared_width": 3,
+      "width": 3,
+      "depth": 13,
+      "two_qubit_gates": 6,
+      "gate_basis": "TK1,CX,Measure,Reset,Barrier",
+      "pytket_version": "1.33.1",
+      "cx_events": [
+        {
+          "sequence_index": 0,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 1,
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "sequence_index": 2,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 3,
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "sequence_index": 4,
+          "qubits": [
+            0,
+            1
+          ]
+        },
+        {
+          "sequence_index": 5,
+          "qubits": [
+            0,
+            1
+          ]
+        }
+      ],
+      "paper_width": 3,
+      "width_delta": 0,
+      "paper_depth": 18,
+      "depth_delta": -5,
+      "paper_two_qubit_gates": 6,
+      "two_qubit_gates_delta": 0
+    },
+    {
+      "benchmark": "3_17_13",
+      "source_qasm": "data/benchmarks/3_17_13.qasm",
+      "source_sha256": "37b69d5400fe5ee15f651afbbe291eeb418bc982319efe5ace455041ddb4ad87",
+      "declared_width": 16,
+      "width": 3,
+      "depth": 23,
+      "two_qubit_gates": 17,
+      "gate_basis": "TK1,CX,Measure,Reset,Barrier",
+      "pytket_version": "1.33.1",
+      "cx_events": [
+        {
+          "sequence_index": 0,
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "sequence_index": 1,
+          "qubits": [
+            2,
+            1
+          ]
+        },
+        {
+          "sequence_index": 2,
+          "qubits": [
+            2,
+            1
+          ]
+        },
+        {
+          "sequence_index": 3,
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "sequence_index": 4,
+          "qubits": [
+            1,
+            0
+          ]
+        },
+        {
+          "sequence_index": 5,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 6,
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "sequence_index": 7,
+          "qubits": [
+            1,
+            0
+          ]
+        },
+        {
+          "sequence_index": 8,
+          "qubits": [
+            2,
+            1
+          ]
+        },
+        {
+          "sequence_index": 9,
+          "qubits": [
+            1,
+            0
+          ]
+        },
+        {
+          "sequence_index": 10,
+          "qubits": [
+            2,
+            1
+          ]
+        },
+        {
+          "sequence_index": 11,
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "sequence_index": 12,
+          "qubits": [
+            0,
+            1
+          ]
+        },
+        {
+          "sequence_index": 13,
+          "qubits": [
+            2,
+            1
+          ]
+        },
+        {
+          "sequence_index": 14,
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "sequence_index": 15,
+          "qubits": [
+            1,
+            0
+          ]
+        },
+        {
+          "sequence_index": 16,
+          "qubits": [
+            1,
+            2
+          ]
+        }
+      ],
+      "paper_width": 3,
+      "width_delta": 0,
+      "paper_depth": 23,
+      "depth_delta": 0,
+      "paper_two_qubit_gates": 17,
+      "two_qubit_gates_delta": 0
+    },
+    {
+      "benchmark": "adder_n4",
+      "source_qasm": "data/benchmarks/adder_n4.qasm",
+      "source_sha256": "30f0be9eb50d37ab2de7c87676e32ff7c66bc67eff32dfeafa0cf69951d92438",
+      "declared_width": 4,
+      "width": 4,
+      "depth": 12,
+      "two_qubit_gates": 10,
+      "gate_basis": "TK1,CX,Measure,Reset,Barrier",
+      "pytket_version": "1.33.1",
+      "cx_events": [
+        {
+          "sequence_index": 0,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 1,
+          "qubits": [
+            0,
+            1
+          ]
+        },
+        {
+          "sequence_index": 2,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 3,
+          "qubits": [
+            3,
+            0
+          ]
+        },
+        {
+          "sequence_index": 4,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 5,
+          "qubits": [
+            0,
+            1
+          ]
+        },
+        {
+          "sequence_index": 6,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 7,
+          "qubits": [
+            0,
+            1
+          ]
+        },
+        {
+          "sequence_index": 8,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 9,
+          "qubits": [
+            3,
+            0
+          ]
+        }
+      ],
+      "paper_width": 4,
+      "width_delta": 0,
+      "paper_depth": 23,
+      "depth_delta": -11,
+      "paper_two_qubit_gates": 10,
+      "two_qubit_gates_delta": 0
+    },
+    {
+      "benchmark": "4mod5-v1_22",
+      "source_qasm": "data/benchmarks/4mod5-v1_22.qasm",
+      "source_sha256": "284c7f1fc792c93120047301157b5e951a302e5afd6443ef43038feed60ca3fd",
+      "declared_width": 16,
+      "width": 5,
+      "depth": 13,
+      "two_qubit_gates": 11,
+      "gate_basis": "TK1,CX,Measure,Reset,Barrier",
+      "pytket_version": "1.33.1",
+      "cx_events": [
+        {
+          "sequence_index": 0,
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "sequence_index": 1,
+          "qubits": [
+            1,
+            3
+          ]
+        },
+        {
+          "sequence_index": 2,
+          "qubits": [
+            3,
+            2
+          ]
+        },
+        {
+          "sequence_index": 3,
+          "qubits": [
+            4,
+            3
+          ]
+        },
+        {
+          "sequence_index": 4,
+          "qubits": [
+            2,
+            4
+          ]
+        },
+        {
+          "sequence_index": 5,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 6,
+          "qubits": [
+            4,
+            3
+          ]
+        },
+        {
+          "sequence_index": 7,
+          "qubits": [
+            2,
+            4
+          ]
+        },
+        {
+          "sequence_index": 8,
+          "qubits": [
+            3,
+            2
+          ]
+        },
+        {
+          "sequence_index": 9,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 10,
+          "qubits": [
+            3,
+            4
+          ]
+        }
+      ],
+      "paper_width": 5,
+      "width_delta": 0,
+      "paper_depth": 13,
+      "depth_delta": 0,
+      "paper_two_qubit_gates": 11,
+      "two_qubit_gates_delta": 0
+    },
+    {
+      "benchmark": "4gt13_92",
+      "source_qasm": "data/benchmarks/4gt13_92.qasm",
+      "source_sha256": "50c27cb79af043e4e21100f4cad1fce53e0f5b1b4b2abfe2f054eb1e8debf15b",
+      "declared_width": 16,
+      "width": 5,
+      "depth": 39,
+      "two_qubit_gates": 30,
+      "gate_basis": "TK1,CX,Measure,Reset,Barrier",
+      "pytket_version": "1.33.1",
+      "cx_events": [
+        {
+          "sequence_index": 0,
+          "qubits": [
+            4,
+            0
+          ]
+        },
+        {
+          "sequence_index": 1,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 2,
+          "qubits": [
+            4,
+            1
+          ]
+        },
+        {
+          "sequence_index": 3,
+          "qubits": [
+            0,
+            4
+          ]
+        },
+        {
+          "sequence_index": 4,
+          "qubits": [
+            1,
+            0
+          ]
+        },
+        {
+          "sequence_index": 5,
+          "qubits": [
+            1,
+            4
+          ]
+        },
+        {
+          "sequence_index": 6,
+          "qubits": [
+            0,
+            4
+          ]
+        },
+        {
+          "sequence_index": 7,
+          "qubits": [
+            1,
+            0
+          ]
+        },
+        {
+          "sequence_index": 8,
+          "qubits": [
+            4,
+            1
+          ]
+        },
+        {
+          "sequence_index": 9,
+          "qubits": [
+            4,
+            2
+          ]
+        },
+        {
+          "sequence_index": 10,
+          "qubits": [
+            3,
+            4
+          ]
+        },
+        {
+          "sequence_index": 11,
+          "qubits": [
+            3,
+            2
+          ]
+        },
+        {
+          "sequence_index": 12,
+          "qubits": [
+            4,
+            2
+          ]
+        },
+        {
+          "sequence_index": 13,
+          "qubits": [
+            3,
+            4
+          ]
+        },
+        {
+          "sequence_index": 14,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 15,
+          "qubits": [
+            4,
+            1
+          ]
+        },
+        {
+          "sequence_index": 16,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 17,
+          "qubits": [
+            0,
+            4
+          ]
+        },
+        {
+          "sequence_index": 18,
+          "qubits": [
+            1,
+            0
+          ]
+        },
+        {
+          "sequence_index": 19,
+          "qubits": [
+            1,
+            4
+          ]
+        },
+        {
+          "sequence_index": 20,
+          "qubits": [
+            0,
+            4
+          ]
+        },
+        {
+          "sequence_index": 21,
+          "qubits": [
+            1,
+            0
+          ]
+        },
+        {
+          "sequence_index": 22,
+          "qubits": [
+            4,
+            1
+          ]
+        },
+        {
+          "sequence_index": 23,
+          "qubits": [
+            4,
+            2
+          ]
+        },
+        {
+          "sequence_index": 24,
+          "qubits": [
+            3,
+            4
+          ]
+        },
+        {
+          "sequence_index": 25,
+          "qubits": [
+            3,
+            2
+          ]
+        },
+        {
+          "sequence_index": 26,
+          "qubits": [
+            4,
+            2
+          ]
+        },
+        {
+          "sequence_index": 27,
+          "qubits": [
+            3,
+            4
+          ]
+        },
+        {
+          "sequence_index": 28,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 29,
+          "qubits": [
+            0,
+            4
+          ]
+        }
+      ],
+      "paper_width": 5,
+      "width_delta": 0,
+      "paper_depth": 39,
+      "depth_delta": 0,
+      "paper_two_qubit_gates": 30,
+      "two_qubit_gates_delta": 0
+    },
+    {
+      "benchmark": "mod5mils_65",
+      "source_qasm": "data/benchmarks/mod5mils_65.qasm",
+      "source_sha256": "aa038a90b49760cb9103fe776045dbd674c847ecdebd5b1574370392c9c00264",
+      "declared_width": 16,
+      "width": 5,
+      "depth": 22,
+      "two_qubit_gates": 16,
+      "gate_basis": "TK1,CX,Measure,Reset,Barrier",
+      "pytket_version": "1.33.1",
+      "cx_events": [
+        {
+          "sequence_index": 0,
+          "qubits": [
+            1,
+            3
+          ]
+        },
+        {
+          "sequence_index": 1,
+          "qubits": [
+            0,
+            3
+          ]
+        },
+        {
+          "sequence_index": 2,
+          "qubits": [
+            4,
+            0
+          ]
+        },
+        {
+          "sequence_index": 3,
+          "qubits": [
+            3,
+            4
+          ]
+        },
+        {
+          "sequence_index": 4,
+          "qubits": [
+            3,
+            0
+          ]
+        },
+        {
+          "sequence_index": 5,
+          "qubits": [
+            4,
+            0
+          ]
+        },
+        {
+          "sequence_index": 6,
+          "qubits": [
+            3,
+            4
+          ]
+        },
+        {
+          "sequence_index": 7,
+          "qubits": [
+            0,
+            3
+          ]
+        },
+        {
+          "sequence_index": 8,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 9,
+          "qubits": [
+            4,
+            2
+          ]
+        },
+        {
+          "sequence_index": 10,
+          "qubits": [
+            3,
+            4
+          ]
+        },
+        {
+          "sequence_index": 11,
+          "qubits": [
+            3,
+            2
+          ]
+        },
+        {
+          "sequence_index": 12,
+          "qubits": [
+            4,
+            2
+          ]
+        },
+        {
+          "sequence_index": 13,
+          "qubits": [
+            3,
+            4
+          ]
+        },
+        {
+          "sequence_index": 14,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 15,
+          "qubits": [
+            3,
+            4
+          ]
+        }
+      ],
+      "paper_width": 5,
+      "width_delta": 0,
+      "paper_depth": 22,
+      "depth_delta": 0,
+      "paper_two_qubit_gates": 16,
+      "two_qubit_gates_delta": 0
+    },
+    {
+      "benchmark": "adder_n10",
+      "source_qasm": "data/benchmarks/adder_n10.qasm",
+      "source_sha256": "89af975627593648e7aca6ac6cb936d2c872093c1eedcaa1b2ab4fa14b602624",
+      "declared_width": 10,
+      "width": 10,
+      "depth": 100,
+      "two_qubit_gates": 65,
+      "gate_basis": "TK1,CX,Measure,Reset,Barrier",
+      "pytket_version": "1.33.1",
+      "cx_events": [
+        {
+          "sequence_index": 0,
+          "qubits": [
+            0,
+            4
+          ]
+        },
+        {
+          "sequence_index": 1,
+          "qubits": [
+            1,
+            5
+          ]
+        },
+        {
+          "sequence_index": 2,
+          "qubits": [
+            2,
+            6
+          ]
+        },
+        {
+          "sequence_index": 3,
+          "qubits": [
+            3,
+            7
+          ]
+        },
+        {
+          "sequence_index": 4,
+          "qubits": [
+            0,
+            8
+          ]
+        },
+        {
+          "sequence_index": 5,
+          "qubits": [
+            4,
+            0
+          ]
+        },
+        {
+          "sequence_index": 6,
+          "qubits": [
+            8,
+            0
+          ]
+        },
+        {
+          "sequence_index": 7,
+          "qubits": [
+            4,
+            0
+          ]
+        },
+        {
+          "sequence_index": 8,
+          "qubits": [
+            8,
+            0
+          ]
+        },
+        {
+          "sequence_index": 9,
+          "qubits": [
+            8,
+            4
+          ]
+        },
+        {
+          "sequence_index": 10,
+          "qubits": [
+            1,
+            0
+          ]
+        },
+        {
+          "sequence_index": 11,
+          "qubits": [
+            8,
+            4
+          ]
+        },
+        {
+          "sequence_index": 12,
+          "qubits": [
+            5,
+            1
+          ]
+        },
+        {
+          "sequence_index": 13,
+          "qubits": [
+            0,
+            1
+          ]
+        },
+        {
+          "sequence_index": 14,
+          "qubits": [
+            5,
+            1
+          ]
+        },
+        {
+          "sequence_index": 15,
+          "qubits": [
+            0,
+            1
+          ]
+        },
+        {
+          "sequence_index": 16,
+          "qubits": [
+            0,
+            5
+          ]
+        },
+        {
+          "sequence_index": 17,
+          "qubits": [
+            0,
+            5
+          ]
+        },
+        {
+          "sequence_index": 18,
+          "qubits": [
+            2,
+            1
+          ]
+        },
+        {
+          "sequence_index": 19,
+          "qubits": [
+            6,
+            2
+          ]
+        },
+        {
+          "sequence_index": 20,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 21,
+          "qubits": [
+            6,
+            2
+          ]
+        },
+        {
+          "sequence_index": 22,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 23,
+          "qubits": [
+            1,
+            6
+          ]
+        },
+        {
+          "sequence_index": 24,
+          "qubits": [
+            1,
+            6
+          ]
+        },
+        {
+          "sequence_index": 25,
+          "qubits": [
+            3,
+            2
+          ]
+        },
+        {
+          "sequence_index": 26,
+          "qubits": [
+            7,
+            3
+          ]
+        },
+        {
+          "sequence_index": 27,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 28,
+          "qubits": [
+            7,
+            3
+          ]
+        },
+        {
+          "sequence_index": 29,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 30,
+          "qubits": [
+            2,
+            7
+          ]
+        },
+        {
+          "sequence_index": 31,
+          "qubits": [
+            2,
+            7
+          ]
+        },
+        {
+          "sequence_index": 32,
+          "qubits": [
+            3,
+            9
+          ]
+        },
+        {
+          "sequence_index": 33,
+          "qubits": [
+            7,
+            3
+          ]
+        },
+        {
+          "sequence_index": 34,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 35,
+          "qubits": [
+            7,
+            3
+          ]
+        },
+        {
+          "sequence_index": 36,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 37,
+          "qubits": [
+            2,
+            7
+          ]
+        },
+        {
+          "sequence_index": 38,
+          "qubits": [
+            2,
+            7
+          ]
+        },
+        {
+          "sequence_index": 39,
+          "qubits": [
+            3,
+            2
+          ]
+        },
+        {
+          "sequence_index": 40,
+          "qubits": [
+            2,
+            7
+          ]
+        },
+        {
+          "sequence_index": 41,
+          "qubits": [
+            6,
+            2
+          ]
+        },
+        {
+          "sequence_index": 42,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 43,
+          "qubits": [
+            6,
+            2
+          ]
+        },
+        {
+          "sequence_index": 44,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 45,
+          "qubits": [
+            1,
+            6
+          ]
+        },
+        {
+          "sequence_index": 46,
+          "qubits": [
+            1,
+            6
+          ]
+        },
+        {
+          "sequence_index": 47,
+          "qubits": [
+            2,
+            1
+          ]
+        },
+        {
+          "sequence_index": 48,
+          "qubits": [
+            1,
+            6
+          ]
+        },
+        {
+          "sequence_index": 49,
+          "qubits": [
+            5,
+            1
+          ]
+        },
+        {
+          "sequence_index": 50,
+          "qubits": [
+            0,
+            1
+          ]
+        },
+        {
+          "sequence_index": 51,
+          "qubits": [
+            5,
+            1
+          ]
+        },
+        {
+          "sequence_index": 52,
+          "qubits": [
+            0,
+            1
+          ]
+        },
+        {
+          "sequence_index": 53,
+          "qubits": [
+            0,
+            5
+          ]
+        },
+        {
+          "sequence_index": 54,
+          "qubits": [
+            0,
+            5
+          ]
+        },
+        {
+          "sequence_index": 55,
+          "qubits": [
+            1,
+            0
+          ]
+        },
+        {
+          "sequence_index": 56,
+          "qubits": [
+            0,
+            5
+          ]
+        },
+        {
+          "sequence_index": 57,
+          "qubits": [
+            4,
+            0
+          ]
+        },
+        {
+          "sequence_index": 58,
+          "qubits": [
+            8,
+            0
+          ]
+        },
+        {
+          "sequence_index": 59,
+          "qubits": [
+            4,
+            0
+          ]
+        },
+        {
+          "sequence_index": 60,
+          "qubits": [
+            8,
+            0
+          ]
+        },
+        {
+          "sequence_index": 61,
+          "qubits": [
+            8,
+            4
+          ]
+        },
+        {
+          "sequence_index": 62,
+          "qubits": [
+            8,
+            4
+          ]
+        },
+        {
+          "sequence_index": 63,
+          "qubits": [
+            0,
+            8
+          ]
+        },
+        {
+          "sequence_index": 64,
+          "qubits": [
+            8,
+            4
+          ]
+        }
+      ],
+      "paper_width": 10,
+      "width_delta": 0,
+      "paper_depth": 142,
+      "depth_delta": -42,
+      "paper_two_qubit_gates": 65,
+      "two_qubit_gates_delta": 0
+    },
+    {
+      "benchmark": "multiply_n13",
+      "source_qasm": "data/benchmarks/multiply_n13.qasm",
+      "source_sha256": "6d00a50a97f2224ddbb993ed3d82b1928cc1397997fc0347296d7fc42d731755",
+      "declared_width": 13,
+      "width": 13,
+      "depth": 43,
+      "two_qubit_gates": 40,
+      "gate_basis": "TK1,CX,Measure,Reset,Barrier",
+      "pytket_version": "1.33.1",
+      "cx_events": [
+        {
+          "sequence_index": 0,
+          "qubits": [
+            0,
+            5
+          ]
+        },
+        {
+          "sequence_index": 1,
+          "qubits": [
+            1,
+            6
+          ]
+        },
+        {
+          "sequence_index": 2,
+          "qubits": [
+            2,
+            5
+          ]
+        },
+        {
+          "sequence_index": 3,
+          "qubits": [
+            0,
+            5
+          ]
+        },
+        {
+          "sequence_index": 4,
+          "qubits": [
+            2,
+            5
+          ]
+        },
+        {
+          "sequence_index": 5,
+          "qubits": [
+            2,
+            0
+          ]
+        },
+        {
+          "sequence_index": 6,
+          "qubits": [
+            2,
+            0
+          ]
+        },
+        {
+          "sequence_index": 7,
+          "qubits": [
+            0,
+            7
+          ]
+        },
+        {
+          "sequence_index": 8,
+          "qubits": [
+            2,
+            6
+          ]
+        },
+        {
+          "sequence_index": 9,
+          "qubits": [
+            1,
+            6
+          ]
+        },
+        {
+          "sequence_index": 10,
+          "qubits": [
+            3,
+            7
+          ]
+        },
+        {
+          "sequence_index": 11,
+          "qubits": [
+            0,
+            7
+          ]
+        },
+        {
+          "sequence_index": 12,
+          "qubits": [
+            2,
+            6
+          ]
+        },
+        {
+          "sequence_index": 13,
+          "qubits": [
+            2,
+            1
+          ]
+        },
+        {
+          "sequence_index": 14,
+          "qubits": [
+            3,
+            7
+          ]
+        },
+        {
+          "sequence_index": 15,
+          "qubits": [
+            3,
+            0
+          ]
+        },
+        {
+          "sequence_index": 16,
+          "qubits": [
+            2,
+            1
+          ]
+        },
+        {
+          "sequence_index": 17,
+          "qubits": [
+            1,
+            8
+          ]
+        },
+        {
+          "sequence_index": 18,
+          "qubits": [
+            3,
+            0
+          ]
+        },
+        {
+          "sequence_index": 19,
+          "qubits": [
+            0,
+            9
+          ]
+        },
+        {
+          "sequence_index": 20,
+          "qubits": [
+            3,
+            8
+          ]
+        },
+        {
+          "sequence_index": 21,
+          "qubits": [
+            1,
+            8
+          ]
+        },
+        {
+          "sequence_index": 22,
+          "qubits": [
+            4,
+            9
+          ]
+        },
+        {
+          "sequence_index": 23,
+          "qubits": [
+            0,
+            9
+          ]
+        },
+        {
+          "sequence_index": 24,
+          "qubits": [
+            3,
+            8
+          ]
+        },
+        {
+          "sequence_index": 25,
+          "qubits": [
+            3,
+            1
+          ]
+        },
+        {
+          "sequence_index": 26,
+          "qubits": [
+            4,
+            9
+          ]
+        },
+        {
+          "sequence_index": 27,
+          "qubits": [
+            4,
+            0
+          ]
+        },
+        {
+          "sequence_index": 28,
+          "qubits": [
+            3,
+            1
+          ]
+        },
+        {
+          "sequence_index": 29,
+          "qubits": [
+            1,
+            10
+          ]
+        },
+        {
+          "sequence_index": 30,
+          "qubits": [
+            4,
+            0
+          ]
+        },
+        {
+          "sequence_index": 31,
+          "qubits": [
+            4,
+            10
+          ]
+        },
+        {
+          "sequence_index": 32,
+          "qubits": [
+            1,
+            10
+          ]
+        },
+        {
+          "sequence_index": 33,
+          "qubits": [
+            4,
+            10
+          ]
+        },
+        {
+          "sequence_index": 34,
+          "qubits": [
+            4,
+            1
+          ]
+        },
+        {
+          "sequence_index": 35,
+          "qubits": [
+            4,
+            1
+          ]
+        },
+        {
+          "sequence_index": 36,
+          "qubits": [
+            6,
+            11
+          ]
+        },
+        {
+          "sequence_index": 37,
+          "qubits": [
+            8,
+            12
+          ]
+        },
+        {
+          "sequence_index": 38,
+          "qubits": [
+            7,
+            11
+          ]
+        },
+        {
+          "sequence_index": 39,
+          "qubits": [
+            9,
+            12
+          ]
+        }
+      ],
+      "paper_width": 13,
+      "width_delta": 0,
+      "paper_depth": 98,
+      "depth_delta": -55,
+      "paper_two_qubit_gates": 40,
+      "two_qubit_gates_delta": 0
+    },
+    {
+      "benchmark": "bv_n14",
+      "source_qasm": "data/benchmarks/bv_n14.qasm",
+      "source_sha256": "c98cf8b70ed55423525f55bebe8293fd69a97a33472d83cbf5d39693b6ed5e14",
+      "declared_width": 14,
+      "width": 14,
+      "depth": 17,
+      "two_qubit_gates": 13,
+      "gate_basis": "TK1,CX,Measure,Reset,Barrier",
+      "pytket_version": "1.33.1",
+      "cx_events": [
+        {
+          "sequence_index": 0,
+          "qubits": [
+            0,
+            13
+          ]
+        },
+        {
+          "sequence_index": 1,
+          "qubits": [
+            1,
+            13
+          ]
+        },
+        {
+          "sequence_index": 2,
+          "qubits": [
+            2,
+            13
+          ]
+        },
+        {
+          "sequence_index": 3,
+          "qubits": [
+            3,
+            13
+          ]
+        },
+        {
+          "sequence_index": 4,
+          "qubits": [
+            4,
+            13
+          ]
+        },
+        {
+          "sequence_index": 5,
+          "qubits": [
+            5,
+            13
+          ]
+        },
+        {
+          "sequence_index": 6,
+          "qubits": [
+            6,
+            13
+          ]
+        },
+        {
+          "sequence_index": 7,
+          "qubits": [
+            7,
+            13
+          ]
+        },
+        {
+          "sequence_index": 8,
+          "qubits": [
+            8,
+            13
+          ]
+        },
+        {
+          "sequence_index": 9,
+          "qubits": [
+            9,
+            13
+          ]
+        },
+        {
+          "sequence_index": 10,
+          "qubits": [
+            10,
+            13
+          ]
+        },
+        {
+          "sequence_index": 11,
+          "qubits": [
+            11,
+            13
+          ]
+        },
+        {
+          "sequence_index": 12,
+          "qubits": [
+            12,
+            13
+          ]
+        }
+      ],
+      "paper_width": 14,
+      "width_delta": 0,
+      "paper_depth": 41,
+      "depth_delta": -24,
+      "paper_two_qubit_gates": 13,
+      "two_qubit_gates_delta": 0
+    },
+    {
+      "benchmark": "multiplier_n15",
+      "source_qasm": "data/benchmarks/multiplier_n15.qasm",
+      "source_sha256": "e8ad585e5be09f96dd60f7495bd649562c6c05f8bf5d8a416b85a9d834e7eab8",
+      "declared_width": 15,
+      "width": 15,
+      "depth": 256,
+      "two_qubit_gates": 246,
+      "gate_basis": "TK1,CX,Measure,Reset,Barrier",
+      "pytket_version": "1.33.1",
+      "cx_events": [
+        {
+          "sequence_index": 0,
+          "qubits": [
+            9,
+            1
+          ]
+        },
+        {
+          "sequence_index": 1,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 2,
+          "qubits": [
+            10,
+            4
+          ]
+        },
+        {
+          "sequence_index": 3,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "sequence_index": 4,
+          "qubits": [
+            11,
+            7
+          ]
+        },
+        {
+          "sequence_index": 5,
+          "qubits": [
+            12,
+            1
+          ]
+        },
+        {
+          "sequence_index": 6,
+          "qubits": [
+            9,
+            1
+          ]
+        },
+        {
+          "sequence_index": 7,
+          "qubits": [
+            12,
+            1
+          ]
+        },
+        {
+          "sequence_index": 8,
+          "qubits": [
+            12,
+            9
+          ]
+        },
+        {
+          "sequence_index": 9,
+          "qubits": [
+            1,
+            3
+          ]
+        },
+        {
+          "sequence_index": 10,
+          "qubits": [
+            12,
+            9
+          ]
+        },
+        {
+          "sequence_index": 11,
+          "qubits": [
+            12,
+            4
+          ]
+        },
+        {
+          "sequence_index": 12,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 13,
+          "qubits": [
+            10,
+            4
+          ]
+        },
+        {
+          "sequence_index": 14,
+          "qubits": [
+            1,
+            3
+          ]
+        },
+        {
+          "sequence_index": 15,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 16,
+          "qubits": [
+            12,
+            4
+          ]
+        },
+        {
+          "sequence_index": 17,
+          "qubits": [
+            12,
+            10
+          ]
+        },
+        {
+          "sequence_index": 18,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 19,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 20,
+          "qubits": [
+            4,
+            6
+          ]
+        },
+        {
+          "sequence_index": 21,
+          "qubits": [
+            12,
+            10
+          ]
+        },
+        {
+          "sequence_index": 22,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 23,
+          "qubits": [
+            12,
+            7
+          ]
+        },
+        {
+          "sequence_index": 24,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "sequence_index": 25,
+          "qubits": [
+            0,
+            3
+          ]
+        },
+        {
+          "sequence_index": 26,
+          "qubits": [
+            11,
+            7
+          ]
+        },
+        {
+          "sequence_index": 27,
+          "qubits": [
+            4,
+            6
+          ]
+        },
+        {
+          "sequence_index": 28,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 29,
+          "qubits": [
+            4,
+            5
+          ]
+        },
+        {
+          "sequence_index": 30,
+          "qubits": [
+            12,
+            7
+          ]
+        },
+        {
+          "sequence_index": 31,
+          "qubits": [
+            12,
+            11
+          ]
+        },
+        {
+          "sequence_index": 32,
+          "qubits": [
+            0,
+            3
+          ]
+        },
+        {
+          "sequence_index": 33,
+          "qubits": [
+            4,
+            5
+          ]
+        },
+        {
+          "sequence_index": 34,
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "sequence_index": 35,
+          "qubits": [
+            4,
+            5
+          ]
+        },
+        {
+          "sequence_index": 36,
+          "qubits": [
+            7,
+            8
+          ]
+        },
+        {
+          "sequence_index": 37,
+          "qubits": [
+            12,
+            11
+          ]
+        },
+        {
+          "sequence_index": 38,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "sequence_index": 39,
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "sequence_index": 40,
+          "qubits": [
+            11,
+            7
+          ]
+        },
+        {
+          "sequence_index": 41,
+          "qubits": [
+            3,
+            6
+          ]
+        },
+        {
+          "sequence_index": 42,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "sequence_index": 43,
+          "qubits": [
+            3,
+            6
+          ]
+        },
+        {
+          "sequence_index": 44,
+          "qubits": [
+            3,
+            5
+          ]
+        },
+        {
+          "sequence_index": 45,
+          "qubits": [
+            3,
+            5
+          ]
+        },
+        {
+          "sequence_index": 46,
+          "qubits": [
+            6,
+            8
+          ]
+        },
+        {
+          "sequence_index": 47,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "sequence_index": 48,
+          "qubits": [
+            3,
+            6
+          ]
+        },
+        {
+          "sequence_index": 49,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "sequence_index": 50,
+          "qubits": [
+            3,
+            6
+          ]
+        },
+        {
+          "sequence_index": 51,
+          "qubits": [
+            3,
+            5
+          ]
+        },
+        {
+          "sequence_index": 52,
+          "qubits": [
+            3,
+            5
+          ]
+        },
+        {
+          "sequence_index": 53,
+          "qubits": [
+            4,
+            5
+          ]
+        },
+        {
+          "sequence_index": 54,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "sequence_index": 55,
+          "qubits": [
+            4,
+            6
+          ]
+        },
+        {
+          "sequence_index": 56,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "sequence_index": 57,
+          "qubits": [
+            4,
+            6
+          ]
+        },
+        {
+          "sequence_index": 58,
+          "qubits": [
+            4,
+            5
+          ]
+        },
+        {
+          "sequence_index": 59,
+          "qubits": [
+            4,
+            5
+          ]
+        },
+        {
+          "sequence_index": 60,
+          "qubits": [
+            4,
+            5
+          ]
+        },
+        {
+          "sequence_index": 61,
+          "qubits": [
+            3,
+            5
+          ]
+        },
+        {
+          "sequence_index": 62,
+          "qubits": [
+            10,
+            4
+          ]
+        },
+        {
+          "sequence_index": 63,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "sequence_index": 64,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 65,
+          "qubits": [
+            0,
+            3
+          ]
+        },
+        {
+          "sequence_index": 66,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 67,
+          "qubits": [
+            0,
+            3
+          ]
+        },
+        {
+          "sequence_index": 68,
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "sequence_index": 69,
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "sequence_index": 70,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 71,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 72,
+          "qubits": [
+            1,
+            3
+          ]
+        },
+        {
+          "sequence_index": 73,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 74,
+          "qubits": [
+            1,
+            3
+          ]
+        },
+        {
+          "sequence_index": 75,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 76,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 77,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 78,
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "sequence_index": 79,
+          "qubits": [
+            9,
+            1
+          ]
+        },
+        {
+          "sequence_index": 80,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 81,
+          "qubits": [
+            12,
+            1
+          ]
+        },
+        {
+          "sequence_index": 82,
+          "qubits": [
+            9,
+            1
+          ]
+        },
+        {
+          "sequence_index": 83,
+          "qubits": [
+            12,
+            1
+          ]
+        },
+        {
+          "sequence_index": 84,
+          "qubits": [
+            12,
+            9
+          ]
+        },
+        {
+          "sequence_index": 85,
+          "qubits": [
+            1,
+            3
+          ]
+        },
+        {
+          "sequence_index": 86,
+          "qubits": [
+            12,
+            9
+          ]
+        },
+        {
+          "sequence_index": 87,
+          "qubits": [
+            12,
+            4
+          ]
+        },
+        {
+          "sequence_index": 88,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 89,
+          "qubits": [
+            10,
+            4
+          ]
+        },
+        {
+          "sequence_index": 90,
+          "qubits": [
+            1,
+            3
+          ]
+        },
+        {
+          "sequence_index": 91,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 92,
+          "qubits": [
+            12,
+            4
+          ]
+        },
+        {
+          "sequence_index": 93,
+          "qubits": [
+            12,
+            10
+          ]
+        },
+        {
+          "sequence_index": 94,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 95,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 96,
+          "qubits": [
+            12,
+            10
+          ]
+        },
+        {
+          "sequence_index": 97,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 98,
+          "qubits": [
+            9,
+            4
+          ]
+        },
+        {
+          "sequence_index": 99,
+          "qubits": [
+            12,
+            7
+          ]
+        },
+        {
+          "sequence_index": 100,
+          "qubits": [
+            0,
+            3
+          ]
+        },
+        {
+          "sequence_index": 101,
+          "qubits": [
+            13,
+            4
+          ]
+        },
+        {
+          "sequence_index": 102,
+          "qubits": [
+            11,
+            7
+          ]
+        },
+        {
+          "sequence_index": 103,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 104,
+          "qubits": [
+            9,
+            4
+          ]
+        },
+        {
+          "sequence_index": 105,
+          "qubits": [
+            12,
+            7
+          ]
+        },
+        {
+          "sequence_index": 106,
+          "qubits": [
+            12,
+            11
+          ]
+        },
+        {
+          "sequence_index": 107,
+          "qubits": [
+            0,
+            3
+          ]
+        },
+        {
+          "sequence_index": 108,
+          "qubits": [
+            13,
+            4
+          ]
+        },
+        {
+          "sequence_index": 109,
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "sequence_index": 110,
+          "qubits": [
+            13,
+            9
+          ]
+        },
+        {
+          "sequence_index": 111,
+          "qubits": [
+            12,
+            11
+          ]
+        },
+        {
+          "sequence_index": 112,
+          "qubits": [
+            10,
+            7
+          ]
+        },
+        {
+          "sequence_index": 113,
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "sequence_index": 114,
+          "qubits": [
+            4,
+            6
+          ]
+        },
+        {
+          "sequence_index": 115,
+          "qubits": [
+            13,
+            9
+          ]
+        },
+        {
+          "sequence_index": 116,
+          "qubits": [
+            13,
+            7
+          ]
+        },
+        {
+          "sequence_index": 117,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "sequence_index": 118,
+          "qubits": [
+            10,
+            7
+          ]
+        },
+        {
+          "sequence_index": 119,
+          "qubits": [
+            4,
+            6
+          ]
+        },
+        {
+          "sequence_index": 120,
+          "qubits": [
+            4,
+            5
+          ]
+        },
+        {
+          "sequence_index": 121,
+          "qubits": [
+            13,
+            7
+          ]
+        },
+        {
+          "sequence_index": 122,
+          "qubits": [
+            13,
+            10
+          ]
+        },
+        {
+          "sequence_index": 123,
+          "qubits": [
+            4,
+            5
+          ]
+        },
+        {
+          "sequence_index": 124,
+          "qubits": [
+            4,
+            5
+          ]
+        },
+        {
+          "sequence_index": 125,
+          "qubits": [
+            7,
+            8
+          ]
+        },
+        {
+          "sequence_index": 126,
+          "qubits": [
+            13,
+            10
+          ]
+        },
+        {
+          "sequence_index": 127,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "sequence_index": 128,
+          "qubits": [
+            10,
+            7
+          ]
+        },
+        {
+          "sequence_index": 129,
+          "qubits": [
+            3,
+            6
+          ]
+        },
+        {
+          "sequence_index": 130,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "sequence_index": 131,
+          "qubits": [
+            3,
+            6
+          ]
+        },
+        {
+          "sequence_index": 132,
+          "qubits": [
+            3,
+            5
+          ]
+        },
+        {
+          "sequence_index": 133,
+          "qubits": [
+            3,
+            5
+          ]
+        },
+        {
+          "sequence_index": 134,
+          "qubits": [
+            6,
+            8
+          ]
+        },
+        {
+          "sequence_index": 135,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "sequence_index": 136,
+          "qubits": [
+            3,
+            6
+          ]
+        },
+        {
+          "sequence_index": 137,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "sequence_index": 138,
+          "qubits": [
+            3,
+            6
+          ]
+        },
+        {
+          "sequence_index": 139,
+          "qubits": [
+            3,
+            5
+          ]
+        },
+        {
+          "sequence_index": 140,
+          "qubits": [
+            3,
+            5
+          ]
+        },
+        {
+          "sequence_index": 141,
+          "qubits": [
+            4,
+            5
+          ]
+        },
+        {
+          "sequence_index": 142,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "sequence_index": 143,
+          "qubits": [
+            4,
+            6
+          ]
+        },
+        {
+          "sequence_index": 144,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "sequence_index": 145,
+          "qubits": [
+            4,
+            6
+          ]
+        },
+        {
+          "sequence_index": 146,
+          "qubits": [
+            4,
+            5
+          ]
+        },
+        {
+          "sequence_index": 147,
+          "qubits": [
+            4,
+            5
+          ]
+        },
+        {
+          "sequence_index": 148,
+          "qubits": [
+            4,
+            5
+          ]
+        },
+        {
+          "sequence_index": 149,
+          "qubits": [
+            3,
+            5
+          ]
+        },
+        {
+          "sequence_index": 150,
+          "qubits": [
+            9,
+            4
+          ]
+        },
+        {
+          "sequence_index": 151,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "sequence_index": 152,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 153,
+          "qubits": [
+            13,
+            4
+          ]
+        },
+        {
+          "sequence_index": 154,
+          "qubits": [
+            0,
+            3
+          ]
+        },
+        {
+          "sequence_index": 155,
+          "qubits": [
+            9,
+            4
+          ]
+        },
+        {
+          "sequence_index": 156,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 157,
+          "qubits": [
+            13,
+            4
+          ]
+        },
+        {
+          "sequence_index": 158,
+          "qubits": [
+            0,
+            3
+          ]
+        },
+        {
+          "sequence_index": 159,
+          "qubits": [
+            13,
+            9
+          ]
+        },
+        {
+          "sequence_index": 160,
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "sequence_index": 161,
+          "qubits": [
+            4,
+            6
+          ]
+        },
+        {
+          "sequence_index": 162,
+          "qubits": [
+            13,
+            9
+          ]
+        },
+        {
+          "sequence_index": 163,
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "sequence_index": 164,
+          "qubits": [
+            13,
+            7
+          ]
+        },
+        {
+          "sequence_index": 165,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 166,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "sequence_index": 167,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 168,
+          "qubits": [
+            10,
+            7
+          ]
+        },
+        {
+          "sequence_index": 169,
+          "qubits": [
+            4,
+            6
+          ]
+        },
+        {
+          "sequence_index": 170,
+          "qubits": [
+            1,
+            3
+          ]
+        },
+        {
+          "sequence_index": 171,
+          "qubits": [
+            4,
+            5
+          ]
+        },
+        {
+          "sequence_index": 172,
+          "qubits": [
+            13,
+            7
+          ]
+        },
+        {
+          "sequence_index": 173,
+          "qubits": [
+            13,
+            10
+          ]
+        },
+        {
+          "sequence_index": 174,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 175,
+          "qubits": [
+            4,
+            5
+          ]
+        },
+        {
+          "sequence_index": 176,
+          "qubits": [
+            4,
+            5
+          ]
+        },
+        {
+          "sequence_index": 177,
+          "qubits": [
+            13,
+            10
+          ]
+        },
+        {
+          "sequence_index": 178,
+          "qubits": [
+            1,
+            3
+          ]
+        },
+        {
+          "sequence_index": 179,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "sequence_index": 180,
+          "qubits": [
+            9,
+            7
+          ]
+        },
+        {
+          "sequence_index": 181,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 182,
+          "qubits": [
+            14,
+            7
+          ]
+        },
+        {
+          "sequence_index": 183,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 184,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 185,
+          "qubits": [
+            9,
+            7
+          ]
+        },
+        {
+          "sequence_index": 186,
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "sequence_index": 187,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 188,
+          "qubits": [
+            14,
+            7
+          ]
+        },
+        {
+          "sequence_index": 189,
+          "qubits": [
+            14,
+            9
+          ]
+        },
+        {
+          "sequence_index": 190,
+          "qubits": [
+            1,
+            3
+          ]
+        },
+        {
+          "sequence_index": 191,
+          "qubits": [
+            7,
+            8
+          ]
+        },
+        {
+          "sequence_index": 192,
+          "qubits": [
+            14,
+            9
+          ]
+        },
+        {
+          "sequence_index": 193,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 194,
+          "qubits": [
+            9,
+            7
+          ]
+        },
+        {
+          "sequence_index": 195,
+          "qubits": [
+            1,
+            3
+          ]
+        },
+        {
+          "sequence_index": 196,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 197,
+          "qubits": [
+            14,
+            7
+          ]
+        },
+        {
+          "sequence_index": 198,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 199,
+          "qubits": [
+            9,
+            7
+          ]
+        },
+        {
+          "sequence_index": 200,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 201,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 202,
+          "qubits": [
+            14,
+            7
+          ]
+        },
+        {
+          "sequence_index": 203,
+          "qubits": [
+            14,
+            9
+          ]
+        },
+        {
+          "sequence_index": 204,
+          "qubits": [
+            0,
+            3
+          ]
+        },
+        {
+          "sequence_index": 205,
+          "qubits": [
+            14,
+            9
+          ]
+        },
+        {
+          "sequence_index": 206,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 207,
+          "qubits": [
+            0,
+            3
+          ]
+        },
+        {
+          "sequence_index": 208,
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "sequence_index": 209,
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "sequence_index": 210,
+          "qubits": [
+            3,
+            6
+          ]
+        },
+        {
+          "sequence_index": 211,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "sequence_index": 212,
+          "qubits": [
+            3,
+            6
+          ]
+        },
+        {
+          "sequence_index": 213,
+          "qubits": [
+            3,
+            5
+          ]
+        },
+        {
+          "sequence_index": 214,
+          "qubits": [
+            3,
+            5
+          ]
+        },
+        {
+          "sequence_index": 215,
+          "qubits": [
+            6,
+            8
+          ]
+        },
+        {
+          "sequence_index": 216,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "sequence_index": 217,
+          "qubits": [
+            3,
+            6
+          ]
+        },
+        {
+          "sequence_index": 218,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "sequence_index": 219,
+          "qubits": [
+            3,
+            6
+          ]
+        },
+        {
+          "sequence_index": 220,
+          "qubits": [
+            3,
+            5
+          ]
+        },
+        {
+          "sequence_index": 221,
+          "qubits": [
+            3,
+            5
+          ]
+        },
+        {
+          "sequence_index": 222,
+          "qubits": [
+            4,
+            5
+          ]
+        },
+        {
+          "sequence_index": 223,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "sequence_index": 224,
+          "qubits": [
+            4,
+            6
+          ]
+        },
+        {
+          "sequence_index": 225,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "sequence_index": 226,
+          "qubits": [
+            4,
+            6
+          ]
+        },
+        {
+          "sequence_index": 227,
+          "qubits": [
+            4,
+            5
+          ]
+        },
+        {
+          "sequence_index": 228,
+          "qubits": [
+            4,
+            5
+          ]
+        },
+        {
+          "sequence_index": 229,
+          "qubits": [
+            4,
+            5
+          ]
+        },
+        {
+          "sequence_index": 230,
+          "qubits": [
+            3,
+            5
+          ]
+        },
+        {
+          "sequence_index": 231,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 232,
+          "qubits": [
+            0,
+            3
+          ]
+        },
+        {
+          "sequence_index": 233,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 234,
+          "qubits": [
+            0,
+            3
+          ]
+        },
+        {
+          "sequence_index": 235,
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "sequence_index": 236,
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "sequence_index": 237,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 238,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 239,
+          "qubits": [
+            1,
+            3
+          ]
+        },
+        {
+          "sequence_index": 240,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 241,
+          "qubits": [
+            1,
+            3
+          ]
+        },
+        {
+          "sequence_index": 242,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 243,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 244,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 245,
+          "qubits": [
+            0,
+            2
+          ]
+        }
+      ],
+      "paper_width": 15,
+      "width_delta": 0,
+      "paper_depth": 574,
+      "depth_delta": -318,
+      "paper_two_qubit_gates": 246,
+      "two_qubit_gates_delta": 0
+    },
+    {
+      "benchmark": "qec9xz_n17",
+      "source_qasm": "data/benchmarks/qec9xz_n17.qasm",
+      "source_sha256": "27399092d22b16052641827cf12c87f524342ec308d8a2f6589a2d9f815682d3",
+      "declared_width": 17,
+      "width": 17,
+      "depth": 16,
+      "two_qubit_gates": 32,
+      "gate_basis": "TK1,CX,Measure,Reset,Barrier",
+      "pytket_version": "1.33.1",
+      "cx_events": [
+        {
+          "sequence_index": 0,
+          "qubits": [
+            0,
+            3
+          ]
+        },
+        {
+          "sequence_index": 1,
+          "qubits": [
+            0,
+            6
+          ]
+        },
+        {
+          "sequence_index": 2,
+          "qubits": [
+            3,
+            4
+          ]
+        },
+        {
+          "sequence_index": 3,
+          "qubits": [
+            0,
+            1
+          ]
+        },
+        {
+          "sequence_index": 4,
+          "qubits": [
+            3,
+            5
+          ]
+        },
+        {
+          "sequence_index": 5,
+          "qubits": [
+            6,
+            7
+          ]
+        },
+        {
+          "sequence_index": 6,
+          "qubits": [
+            0,
+            2
+          ]
+        },
+        {
+          "sequence_index": 7,
+          "qubits": [
+            3,
+            11
+          ]
+        },
+        {
+          "sequence_index": 8,
+          "qubits": [
+            6,
+            8
+          ]
+        },
+        {
+          "sequence_index": 9,
+          "qubits": [
+            0,
+            9
+          ]
+        },
+        {
+          "sequence_index": 10,
+          "qubits": [
+            4,
+            11
+          ]
+        },
+        {
+          "sequence_index": 11,
+          "qubits": [
+            6,
+            13
+          ]
+        },
+        {
+          "sequence_index": 12,
+          "qubits": [
+            1,
+            9
+          ]
+        },
+        {
+          "sequence_index": 13,
+          "qubits": [
+            3,
+            16
+          ]
+        },
+        {
+          "sequence_index": 14,
+          "qubits": [
+            4,
+            12
+          ]
+        },
+        {
+          "sequence_index": 15,
+          "qubits": [
+            7,
+            13
+          ]
+        },
+        {
+          "sequence_index": 16,
+          "qubits": [
+            0,
+            15
+          ]
+        },
+        {
+          "sequence_index": 17,
+          "qubits": [
+            1,
+            10
+          ]
+        },
+        {
+          "sequence_index": 18,
+          "qubits": [
+            5,
+            12
+          ]
+        },
+        {
+          "sequence_index": 19,
+          "qubits": [
+            7,
+            14
+          ]
+        },
+        {
+          "sequence_index": 20,
+          "qubits": [
+            2,
+            10
+          ]
+        },
+        {
+          "sequence_index": 21,
+          "qubits": [
+            4,
+            16
+          ]
+        },
+        {
+          "sequence_index": 22,
+          "qubits": [
+            8,
+            14
+          ]
+        },
+        {
+          "sequence_index": 23,
+          "qubits": [
+            1,
+            15
+          ]
+        },
+        {
+          "sequence_index": 24,
+          "qubits": [
+            5,
+            16
+          ]
+        },
+        {
+          "sequence_index": 25,
+          "qubits": [
+            2,
+            15
+          ]
+        },
+        {
+          "sequence_index": 26,
+          "qubits": [
+            6,
+            16
+          ]
+        },
+        {
+          "sequence_index": 27,
+          "qubits": [
+            3,
+            15
+          ]
+        },
+        {
+          "sequence_index": 28,
+          "qubits": [
+            7,
+            16
+          ]
+        },
+        {
+          "sequence_index": 29,
+          "qubits": [
+            4,
+            15
+          ]
+        },
+        {
+          "sequence_index": 30,
+          "qubits": [
+            8,
+            16
+          ]
+        },
+        {
+          "sequence_index": 31,
+          "qubits": [
+            5,
+            15
+          ]
+        }
+      ],
+      "paper_width": 17,
+      "width_delta": 0,
+      "paper_depth": 53,
+      "depth_delta": -37,
+      "paper_two_qubit_gates": 32,
+      "two_qubit_gates_delta": 0
+    },
+    {
+      "benchmark": "bigadder_n18",
+      "source_qasm": "data/benchmarks/bigadder_n18.qasm",
+      "source_sha256": "097ac44672d0bb9696cd77e561bc094a661f45fa84762373df840efddac4d094",
+      "declared_width": 18,
+      "width": 18,
+      "depth": 153,
+      "two_qubit_gates": 130,
+      "gate_basis": "TK1,CX,Measure,Reset,Barrier",
+      "pytket_version": "1.33.1",
+      "cx_events": [
+        {
+          "sequence_index": 0,
+          "qubits": [
+            0,
+            8
+          ]
+        },
+        {
+          "sequence_index": 1,
+          "qubits": [
+            1,
+            9
+          ]
+        },
+        {
+          "sequence_index": 2,
+          "qubits": [
+            2,
+            10
+          ]
+        },
+        {
+          "sequence_index": 3,
+          "qubits": [
+            3,
+            11
+          ]
+        },
+        {
+          "sequence_index": 4,
+          "qubits": [
+            4,
+            12
+          ]
+        },
+        {
+          "sequence_index": 5,
+          "qubits": [
+            5,
+            13
+          ]
+        },
+        {
+          "sequence_index": 6,
+          "qubits": [
+            7,
+            15
+          ]
+        },
+        {
+          "sequence_index": 7,
+          "qubits": [
+            0,
+            16
+          ]
+        },
+        {
+          "sequence_index": 8,
+          "qubits": [
+            6,
+            14
+          ]
+        },
+        {
+          "sequence_index": 9,
+          "qubits": [
+            8,
+            0
+          ]
+        },
+        {
+          "sequence_index": 10,
+          "qubits": [
+            16,
+            0
+          ]
+        },
+        {
+          "sequence_index": 11,
+          "qubits": [
+            8,
+            0
+          ]
+        },
+        {
+          "sequence_index": 12,
+          "qubits": [
+            16,
+            0
+          ]
+        },
+        {
+          "sequence_index": 13,
+          "qubits": [
+            16,
+            8
+          ]
+        },
+        {
+          "sequence_index": 14,
+          "qubits": [
+            1,
+            0
+          ]
+        },
+        {
+          "sequence_index": 15,
+          "qubits": [
+            16,
+            8
+          ]
+        },
+        {
+          "sequence_index": 16,
+          "qubits": [
+            9,
+            1
+          ]
+        },
+        {
+          "sequence_index": 17,
+          "qubits": [
+            0,
+            1
+          ]
+        },
+        {
+          "sequence_index": 18,
+          "qubits": [
+            9,
+            1
+          ]
+        },
+        {
+          "sequence_index": 19,
+          "qubits": [
+            0,
+            1
+          ]
+        },
+        {
+          "sequence_index": 20,
+          "qubits": [
+            0,
+            9
+          ]
+        },
+        {
+          "sequence_index": 21,
+          "qubits": [
+            0,
+            9
+          ]
+        },
+        {
+          "sequence_index": 22,
+          "qubits": [
+            2,
+            1
+          ]
+        },
+        {
+          "sequence_index": 23,
+          "qubits": [
+            10,
+            2
+          ]
+        },
+        {
+          "sequence_index": 24,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 25,
+          "qubits": [
+            10,
+            2
+          ]
+        },
+        {
+          "sequence_index": 26,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 27,
+          "qubits": [
+            1,
+            10
+          ]
+        },
+        {
+          "sequence_index": 28,
+          "qubits": [
+            1,
+            10
+          ]
+        },
+        {
+          "sequence_index": 29,
+          "qubits": [
+            3,
+            2
+          ]
+        },
+        {
+          "sequence_index": 30,
+          "qubits": [
+            11,
+            3
+          ]
+        },
+        {
+          "sequence_index": 31,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 32,
+          "qubits": [
+            11,
+            3
+          ]
+        },
+        {
+          "sequence_index": 33,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 34,
+          "qubits": [
+            2,
+            11
+          ]
+        },
+        {
+          "sequence_index": 35,
+          "qubits": [
+            2,
+            11
+          ]
+        },
+        {
+          "sequence_index": 36,
+          "qubits": [
+            3,
+            17
+          ]
+        },
+        {
+          "sequence_index": 37,
+          "qubits": [
+            4,
+            17
+          ]
+        },
+        {
+          "sequence_index": 38,
+          "qubits": [
+            11,
+            3
+          ]
+        },
+        {
+          "sequence_index": 39,
+          "qubits": [
+            12,
+            4
+          ]
+        },
+        {
+          "sequence_index": 40,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 41,
+          "qubits": [
+            17,
+            4
+          ]
+        },
+        {
+          "sequence_index": 42,
+          "qubits": [
+            11,
+            3
+          ]
+        },
+        {
+          "sequence_index": 43,
+          "qubits": [
+            12,
+            4
+          ]
+        },
+        {
+          "sequence_index": 44,
+          "qubits": [
+            2,
+            3
+          ]
+        },
+        {
+          "sequence_index": 45,
+          "qubits": [
+            2,
+            11
+          ]
+        },
+        {
+          "sequence_index": 46,
+          "qubits": [
+            17,
+            4
+          ]
+        },
+        {
+          "sequence_index": 47,
+          "qubits": [
+            17,
+            12
+          ]
+        },
+        {
+          "sequence_index": 48,
+          "qubits": [
+            2,
+            11
+          ]
+        },
+        {
+          "sequence_index": 49,
+          "qubits": [
+            3,
+            2
+          ]
+        },
+        {
+          "sequence_index": 50,
+          "qubits": [
+            5,
+            4
+          ]
+        },
+        {
+          "sequence_index": 51,
+          "qubits": [
+            17,
+            12
+          ]
+        },
+        {
+          "sequence_index": 52,
+          "qubits": [
+            2,
+            11
+          ]
+        },
+        {
+          "sequence_index": 53,
+          "qubits": [
+            13,
+            5
+          ]
+        },
+        {
+          "sequence_index": 54,
+          "qubits": [
+            10,
+            2
+          ]
+        },
+        {
+          "sequence_index": 55,
+          "qubits": [
+            4,
+            5
+          ]
+        },
+        {
+          "sequence_index": 56,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 57,
+          "qubits": [
+            13,
+            5
+          ]
+        },
+        {
+          "sequence_index": 58,
+          "qubits": [
+            10,
+            2
+          ]
+        },
+        {
+          "sequence_index": 59,
+          "qubits": [
+            4,
+            5
+          ]
+        },
+        {
+          "sequence_index": 60,
+          "qubits": [
+            1,
+            2
+          ]
+        },
+        {
+          "sequence_index": 61,
+          "qubits": [
+            4,
+            13
+          ]
+        },
+        {
+          "sequence_index": 62,
+          "qubits": [
+            1,
+            10
+          ]
+        },
+        {
+          "sequence_index": 63,
+          "qubits": [
+            4,
+            13
+          ]
+        },
+        {
+          "sequence_index": 64,
+          "qubits": [
+            6,
+            5
+          ]
+        },
+        {
+          "sequence_index": 65,
+          "qubits": [
+            1,
+            10
+          ]
+        },
+        {
+          "sequence_index": 66,
+          "qubits": [
+            2,
+            1
+          ]
+        },
+        {
+          "sequence_index": 67,
+          "qubits": [
+            14,
+            6
+          ]
+        },
+        {
+          "sequence_index": 68,
+          "qubits": [
+            1,
+            10
+          ]
+        },
+        {
+          "sequence_index": 69,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "sequence_index": 70,
+          "qubits": [
+            9,
+            1
+          ]
+        },
+        {
+          "sequence_index": 71,
+          "qubits": [
+            14,
+            6
+          ]
+        },
+        {
+          "sequence_index": 72,
+          "qubits": [
+            0,
+            1
+          ]
+        },
+        {
+          "sequence_index": 73,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "sequence_index": 74,
+          "qubits": [
+            9,
+            1
+          ]
+        },
+        {
+          "sequence_index": 75,
+          "qubits": [
+            5,
+            14
+          ]
+        },
+        {
+          "sequence_index": 76,
+          "qubits": [
+            0,
+            1
+          ]
+        },
+        {
+          "sequence_index": 77,
+          "qubits": [
+            5,
+            14
+          ]
+        },
+        {
+          "sequence_index": 78,
+          "qubits": [
+            7,
+            6
+          ]
+        },
+        {
+          "sequence_index": 79,
+          "qubits": [
+            0,
+            9
+          ]
+        },
+        {
+          "sequence_index": 80,
+          "qubits": [
+            15,
+            7
+          ]
+        },
+        {
+          "sequence_index": 81,
+          "qubits": [
+            0,
+            9
+          ]
+        },
+        {
+          "sequence_index": 82,
+          "qubits": [
+            1,
+            0
+          ]
+        },
+        {
+          "sequence_index": 83,
+          "qubits": [
+            6,
+            7
+          ]
+        },
+        {
+          "sequence_index": 84,
+          "qubits": [
+            0,
+            9
+          ]
+        },
+        {
+          "sequence_index": 85,
+          "qubits": [
+            15,
+            7
+          ]
+        },
+        {
+          "sequence_index": 86,
+          "qubits": [
+            8,
+            0
+          ]
+        },
+        {
+          "sequence_index": 87,
+          "qubits": [
+            6,
+            7
+          ]
+        },
+        {
+          "sequence_index": 88,
+          "qubits": [
+            16,
+            0
+          ]
+        },
+        {
+          "sequence_index": 89,
+          "qubits": [
+            6,
+            15
+          ]
+        },
+        {
+          "sequence_index": 90,
+          "qubits": [
+            8,
+            0
+          ]
+        },
+        {
+          "sequence_index": 91,
+          "qubits": [
+            6,
+            15
+          ]
+        },
+        {
+          "sequence_index": 92,
+          "qubits": [
+            16,
+            0
+          ]
+        },
+        {
+          "sequence_index": 93,
+          "qubits": [
+            16,
+            8
+          ]
+        },
+        {
+          "sequence_index": 94,
+          "qubits": [
+            16,
+            8
+          ]
+        },
+        {
+          "sequence_index": 95,
+          "qubits": [
+            0,
+            16
+          ]
+        },
+        {
+          "sequence_index": 96,
+          "qubits": [
+            16,
+            8
+          ]
+        },
+        {
+          "sequence_index": 97,
+          "qubits": [
+            7,
+            16
+          ]
+        },
+        {
+          "sequence_index": 98,
+          "qubits": [
+            15,
+            7
+          ]
+        },
+        {
+          "sequence_index": 99,
+          "qubits": [
+            6,
+            7
+          ]
+        },
+        {
+          "sequence_index": 100,
+          "qubits": [
+            15,
+            7
+          ]
+        },
+        {
+          "sequence_index": 101,
+          "qubits": [
+            6,
+            7
+          ]
+        },
+        {
+          "sequence_index": 102,
+          "qubits": [
+            6,
+            15
+          ]
+        },
+        {
+          "sequence_index": 103,
+          "qubits": [
+            6,
+            15
+          ]
+        },
+        {
+          "sequence_index": 104,
+          "qubits": [
+            7,
+            6
+          ]
+        },
+        {
+          "sequence_index": 105,
+          "qubits": [
+            6,
+            15
+          ]
+        },
+        {
+          "sequence_index": 106,
+          "qubits": [
+            14,
+            6
+          ]
+        },
+        {
+          "sequence_index": 107,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "sequence_index": 108,
+          "qubits": [
+            14,
+            6
+          ]
+        },
+        {
+          "sequence_index": 109,
+          "qubits": [
+            5,
+            6
+          ]
+        },
+        {
+          "sequence_index": 110,
+          "qubits": [
+            5,
+            14
+          ]
+        },
+        {
+          "sequence_index": 111,
+          "qubits": [
+            5,
+            14
+          ]
+        },
+        {
+          "sequence_index": 112,
+          "qubits": [
+            6,
+            5
+          ]
+        },
+        {
+          "sequence_index": 113,
+          "qubits": [
+            5,
+            14
+          ]
+        },
+        {
+          "sequence_index": 114,
+          "qubits": [
+            13,
+            5
+          ]
+        },
+        {
+          "sequence_index": 115,
+          "qubits": [
+            4,
+            5
+          ]
+        },
+        {
+          "sequence_index": 116,
+          "qubits": [
+            13,
+            5
+          ]
+        },
+        {
+          "sequence_index": 117,
+          "qubits": [
+            4,
+            5
+          ]
+        },
+        {
+          "sequence_index": 118,
+          "qubits": [
+            4,
+            13
+          ]
+        },
+        {
+          "sequence_index": 119,
+          "qubits": [
+            4,
+            13
+          ]
+        },
+        {
+          "sequence_index": 120,
+          "qubits": [
+            5,
+            4
+          ]
+        },
+        {
+          "sequence_index": 121,
+          "qubits": [
+            4,
+            13
+          ]
+        },
+        {
+          "sequence_index": 122,
+          "qubits": [
+            12,
+            4
+          ]
+        },
+        {
+          "sequence_index": 123,
+          "qubits": [
+            17,
+            4
+          ]
+        },
+        {
+          "sequence_index": 124,
+          "qubits": [
+            12,
+            4
+          ]
+        },
+        {
+          "sequence_index": 125,
+          "qubits": [
+            17,
+            4
+          ]
+        },
+        {
+          "sequence_index": 126,
+          "qubits": [
+            17,
+            12
+          ]
+        },
+        {
+          "sequence_index": 127,
+          "qubits": [
+            17,
+            12
+          ]
+        },
+        {
+          "sequence_index": 128,
+          "qubits": [
+            4,
+            17
+          ]
+        },
+        {
+          "sequence_index": 129,
+          "qubits": [
+            17,
+            12
+          ]
+        }
+      ],
+      "paper_width": 18,
+      "width_delta": 0,
+      "paper_depth": 284,
+      "depth_delta": -131,
+      "paper_two_qubit_gates": 130,
+      "two_qubit_gates_delta": 0
+    }
+  ]
+}

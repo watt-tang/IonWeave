@@ -1,0 +1,605 @@
+gate order [69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 170, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 143, 98, 169, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 184, 186, 187, 188, 189, 190, 191, 183, 185, 192, 193, 194, 195, 196, 198, 290, 292, 197, 24, 23, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 38, 40, 41, 42, 43, 44, 45, 37, 39, 46, 47, 48, 49, 50, 52, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 158, 291, 294, 293, 296, 298, 295, 297, 299, 301, 300, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 315, 317, 318, 319, 320, 321, 322, 314, 316, 323, 324, 325, 326, 327, 329, 328, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 565, 506, 51, 133, 17, 18, 19, 20, 132, 199, 134, 135, 136, 137, 138, 139, 140, 141, 142, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 21, 22, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 99, 100, 101, 102, 103, 104, 105, 106, 160, 107, 108, 109, 110, 111, 112, 113, 114, 200, 201, 202, 280, 203, 204, 279, 281, 282, 283, 284, 285, 286, 287, 288, 330, 331, 332, 333, 334, 335, 336, 337, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 289, 338, 339, 340, 341, 342, 343, 344, 345, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 418, 419, 420, 421, 422, 423, 424, 425, 448, 449, 450, 451, 452, 453, 454, 455, 389, 426, 427, 428, 429, 430, 431, 472, 473, 474, 475, 476, 477, 478, 479, 564, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 579, 581, 582, 583, 584, 585, 586, 578, 580, 587, 588, 589, 590, 591, 593, 592, 674, 675, 676, 677, 678, 679, 680, 681, 682, 683, 684, 685, 686, 687, 688, 739, 689, 741, 742, 743, 744, 745, 746, 747, 740, 748, 749, 750, 751, 752, 754, 756, 757, 758, 759, 760, 761, 753, 755, 762, 763, 764, 765, 766, 768, 767, 858, 859, 906, 907, 850, 851, 852, 853, 854, 855, 856, 857, 898, 899, 900, 901, 902, 903, 904, 905, 507, 508, 509, 510, 511, 512, 513, 514, 159, 161, 163, 162, 165, 167, 164, 166, 168, 225, 224, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 239, 241, 242, 243, 244, 245, 246, 238, 240, 247, 248, 249, 250, 251, 253, 252, 347, 346, 348, 349, 350, 351, 352, 353, 354, 355, 390, 391, 392, 393, 394, 395, 396, 397, 398, 399, 400, 401, 402, 403, 404, 405, 406, 356, 408, 407, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 594, 595, 596, 597, 598, 599, 600, 601, 471, 409, 410, 411, 412, 413, 414, 415, 416, 417, 481, 532, 533, 480, 482, 483, 484, 485, 486, 487, 488, 489, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 602, 603, 604, 605, 606, 607, 625, 608, 609, 624, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 639, 641, 642, 643, 644, 645, 646, 638, 640, 647, 648, 649, 650, 651, 653, 652, 769, 770, 771, 772, 785, 787, 773, 774, 786, 789, 788, 791, 793, 790, 792, 821, 794, 822, 823, 824, 860, 862, 825, 826, 861, 864, 863, 866, 868, 865, 867, 869, 909, 547, 490, 548, 549, 550, 551, 552, 553, 554, 555, 610, 611, 612, 613, 614, 615, 655, 616, 617, 654, 656, 658, 657, 660, 662, 659, 661, 663, 691, 556, 557, 558, 559, 560, 561, 562, 563, 618, 619, 620, 621, 664, 666, 622, 623, 665, 668, 667, 670, 672, 669, 671, 673, 720, 721, 722, 723, 724, 725, 726, 727, 729, 728, 730, 731, 732, 733, 734, 735, 736, 737, 775, 776, 777, 778, 779, 780, 781, 782, 811, 813, 738, 783, 784, 690, 692, 693, 694, 695, 696, 697, 698, 699, 700, 701, 702, 703, 705, 707, 708, 709, 710, 711, 712, 704, 706, 713, 714, 715, 716, 717, 719, 812, 815, 814, 817, 819, 816, 818, 827, 820, 833, 834, 835, 836, 837, 838, 839, 840, 841, 842, 843, 844, 845, 846, 847, 848, 849, 955, 956, 957, 958, 959, 960, 961, 962, 963, 964, 965, 966, 967, 968, 969, 970, 1017, 1018, 1019, 1020, 1021, 1022, 1023, 1024, 1025, 1026, 1027, 1028, 1029, 1030, 1031, 1070, 1071, 1072, 1073, 1074, 1075, 1076, 1077, 1078, 1079, 1080, 1081, 1082, 1083, 1084, 1085, 1086, 1148, 1150, 1032, 1087, 1088, 1095, 1096, 1158, 1159, 828, 829, 830, 831, 832, 881, 882, 883, 884, 885, 886, 887, 888, 889, 890, 891, 892, 893, 894, 895, 896, 897, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1051, 1052, 1053, 1054, 1055, 1056, 1057, 1058, 1059, 1060, 1061, 1062, 1063, 1064, 1065, 1066, 1067, 1016, 1068, 1069, 1149, 1152, 1151, 1154, 1156, 1153, 1155, 1157, 1167, 1166, 1168, 1170, 1169, 1172, 1174, 1171, 1173, 1175, 1221, 1220, 1222, 1224, 1223, 1226, 1228, 1225, 1227, 1229, 1277, 1276, 1278, 1279, 1280, 1281, 1282, 1283, 1284, 1285, 1286, 1131, 1132, 1133, 1134, 1135, 1136, 1137, 1138, 1139, 1140, 1141, 1142, 1143, 1144, 1145, 1146, 1147, 1203, 1204, 1205, 1206, 1207, 1208, 1209, 1210, 1211, 1212, 1213, 1214, 1215, 1216, 1217, 1218, 1219, 1287, 718, 795, 796, 797, 798, 799, 800, 801, 802, 803, 804, 805, 806, 807, 808, 809, 870, 908, 910, 911, 912, 913, 914, 915, 916, 917, 918, 919, 920, 921, 923, 925, 926, 927, 928, 929, 930, 922, 924, 931, 932, 933, 934, 935, 937, 1033, 1034, 936, 1035, 1036, 1037, 1038, 1039, 1040, 1041, 1042, 1043, 1044, 1045, 1046, 1047, 1048, 1049, 1097, 1098, 1099, 1100, 1101, 1102, 1160, 1161, 1162, 1163, 1164, 1165, 1192, 1050, 810, 871, 872, 873, 874, 875, 876, 877, 878, 879, 880, 938, 939, 940, 941, 942, 943, 944, 945, 946, 947, 948, 949, 950, 951, 952, 953, 971, 954, 973, 974, 975, 976, 977, 978, 979, 972, 980, 981, 982, 983, 984, 986, 988, 989, 990, 991, 992, 993, 985, 987, 994, 995, 996, 997, 998, 1000, 999, 1089, 1090, 1091, 1092, 1121, 1093, 1094, 1120, 1122, 1123, 1124, 1125, 1126, 1127, 1128, 1129, 1130, 1176, 1177, 1178, 1179, 1180, 1181, 1182, 1183, 1184, 1185, 1186, 1187, 1188, 1189, 1190, 1260, 1191, 1288, 1289, 1290, 1291, 1292, 1293, 1294, 1295, 1296, 1297, 1298, 1299, 1300, 1301, 1302, 1103, 1104, 1105, 1106, 1107, 1108, 1109, 1110, 1111, 1112, 1113, 1114, 1115, 1116, 1117, 1118, 1193, 1194, 1119, 1261, 1262, 1263, 1264, 1265, 1266, 1267, 1268, 1269, 1270, 1271, 1272, 1273, 1274, 1275, 1195, 1196, 1197, 1198, 1199, 1200, 1201, 1202, 1231, 1230, 1232, 1233, 1234, 1235, 1236, 1237, 1238, 1239, 1240, 1241, 1242, 1243, 1245, 1247, 1248, 1249, 1250, 1251, 1252, 1244, 1246, 1253, 1254, 1255, 1256, 1257, 1259, 1258]
+gate [10, 6] traps 1, 0 th 6
+0 gate ions [10, 6] traps 1 0
+1 gate ions [10, 7] traps 1 0
+2 gate ions [10, 6] traps 1 0
+3 gate ions [6, 7] traps 0 0
+4 gate ions [10, 7] traps 1 0
+5 gate ions [10, 6] traps 1 0
+6 gate ions [6, 7] traps 0 0
+7 gate ions [10, 7] traps 1 0
+8 gate ions [10, 8] traps 1 0
+9 gate ions [10, 9] traps 1 0
+11 gate ions [10, 8] traps 1 0
+12 gate ions [10, 9] traps 1 0
+13 gate ions [10, 7] traps 1 0
+14 gate ions [10, 6] traps 1 0
+15 gate ions [6, 7] traps 0 0
+16 gate ions [10, 7] traps 1 0
+17 gate ions [10, 6] traps 1 0
+18 gate ions [6, 7] traps 0 0
+19 gate ions [10, 7] traps 1 0
+22 gate ions [10, 8] traps 1 0
+23 gate ions [10, 9] traps 1 0
+25 gate ions [10, 8] traps 1 0
+26 gate ions [10, 9] traps 1 0
+27 gate ions [10, 6] traps 1 0
+28 gate ions [10, 13] traps 1 1
+29 gate ions [10, 14] traps 1 1
+31 gate ions [10, 13] traps 1 1
+32 gate ions [10, 14] traps 1 1
+34 gate ions [10, 13] traps 1 1
+breaking from ion1 n 43 n_prev 34
+ion1_trap1 5 ion2_trap2 4
+ion1 move score 24 ion2 move score 5
+MOV [10] T1 (10) --> T0 (10)
+gate [10, 13] traps 0, 1 th 6
+0 gate ions [10, 13] traps 0 1
+1 gate ions [10, 14] traps 0 1
+2 gate ions [13, 14] traps 1 1
+3 gate ions [10, 13] traps 0 1
+4 gate ions [10, 14] traps 0 1
+5 gate ions [13, 14] traps 1 1
+6 gate ions [10, 13] traps 0 1
+7 gate ions [13, 12] traps 1 1
+9 gate ions [13, 14] traps 1 1
+10 gate ions [13, 12] traps 1 1
+12 gate ions [13, 14] traps 1 1
+13 gate ions [13, 12] traps 1 1
+15 gate ions [10, 11] traps 0 1
+17 gate ions [10, 12] traps 0 1
+18 gate ions [10, 11] traps 0 1
+19 gate ions [10, 12] traps 0 1
+22 gate ions [10, 12] traps 0 1
+25 gate ions [10, 12] traps 0 1
+26 gate ions [10, 11] traps 0 1
+28 gate ions [10, 12] traps 0 1
+29 gate ions [10, 11] traps 0 1
+31 gate ions [10, 11] traps 0 1
+33 gate ions [10, 12] traps 0 1
+34 gate ions [10, 11] traps 0 1
+36 gate ions [10, 12] traps 0 1
+37 gate ions [10, 11] traps 0 1
+39 gate ions [13, 14] traps 1 1
+40 gate ions [13, 14] traps 1 1
+42 gate ions [13, 16] traps 1 1
+45 gate ions [13, 14] traps 1 1
+46 gate ions [13, 14] traps 1 1
+47 gate ions [13, 16] traps 1 1
+49 gate ions [13, 17] traps 1 1
+51 gate ions [13, 17] traps 1 1
+52 gate ions [13, 14] traps 1 1
+54 gate ions [13, 17] traps 1 1
+55 gate ions [13, 14] traps 1 1
+breaking from ion2 n 63 n_prev 55
+ion1_trap1 0 ion2_trap2 18
+ion1 move score 37 ion2 move score 0
+MOV [10] T0 (11) --> T1 (9)
+gate [10, 9] traps 1, 0 th 6
+0 gate ions [10, 9] traps 1 0
+1 gate ions [9, 8] traps 0 0
+2 gate ions [10, 9] traps 1 0
+3 gate ions [10, 8] traps 1 0
+4 gate ions [9, 8] traps 0 0
+5 gate ions [10, 8] traps 1 0
+6 gate ions [10, 9] traps 1 0
+7 gate ions [10, 9] traps 1 0
+8 gate ions [9, 11] traps 0 1
+breaking from ion1 n 16 n_prev 8
+ion1_trap1 0 ion2_trap2 2
+ion1 move score 8 ion2 move score 1
+MOV [10] T1 (10) --> T0 (10)
+gate [9, 11] traps 0, 1 th 6
+0 gate ions [9, 11] traps 0 1
+1 gate ions [11, 8] traps 1 0
+3 gate ions [11, 12] traps 1 1
+4 gate ions [11, 8] traps 1 0
+6 gate ions [11, 12] traps 1 1
+7 gate ions [11, 8] traps 1 0
+8 gate ions [11, 10] traps 1 0
+10 gate ions [11, 12] traps 1 1
+11 gate ions [11, 10] traps 1 0
+13 gate ions [11, 12] traps 1 1
+14 gate ions [11, 10] traps 1 0
+15 gate ions [9, 10] traps 0 0
+16 gate ions [9, 8] traps 0 0
+17 gate ions [9, 10] traps 0 0
+19 gate ions [9, 8] traps 0 0
+21 gate ions [9, 10] traps 0 0
+22 gate ions [9, 10] traps 0 0
+23 gate ions [9, 10] traps 0 0
+24 gate ions [9, 8] traps 0 0
+25 gate ions [9, 10] traps 0 0
+27 gate ions [9, 8] traps 0 0
+29 gate ions [9, 10] traps 0 0
+30 gate ions [9, 10] traps 0 0
+31 gate ions [11, 12] traps 1 1
+33 gate ions [11, 13] traps 1 1
+35 gate ions [11, 13] traps 1 1
+36 gate ions [11, 12] traps 1 1
+37 gate ions [11, 12] traps 1 1
+39 gate ions [11, 12] traps 1 1
+41 gate ions [11, 13] traps 1 1
+42 gate ions [11, 12] traps 1 1
+43 gate ions [11, 13] traps 1 1
+breaking from ion2 n 141 n_prev 43
+ion1_trap1 12 ion2_trap2 13
+ion1 move score 14 ion2 move score 18
+MOV [11] T1 (9) --> T0 (11)
+gate [12, 8] traps 1, 0 th 6
+0 gate ions [12, 8] traps 1 0
+1 gate ions [12, 11] traps 1 0
+2 gate ions [8, 11] traps 0 0
+3 gate ions [12, 8] traps 1 0
+4 gate ions [12, 11] traps 1 0
+5 gate ions [8, 11] traps 0 0
+7 gate ions [12, 10] traps 1 0
+8 gate ions [12, 11] traps 1 0
+10 gate ions [12, 10] traps 1 0
+11 gate ions [12, 11] traps 1 0
+14 gate ions [8, 9] traps 0 0
+16 gate ions [8, 10] traps 0 0
+17 gate ions [8, 9] traps 0 0
+18 gate ions [8, 10] traps 0 0
+22 gate ions [8, 9] traps 0 0
+24 gate ions [8, 10] traps 0 0
+25 gate ions [8, 9] traps 0 0
+26 gate ions [8, 10] traps 0 0
+29 gate ions [12, 11] traps 1 0
+30 gate ions [12, 13] traps 1 1
+32 gate ions [12, 13] traps 1 1
+34 gate ions [12, 11] traps 1 0
+35 gate ions [12, 11] traps 1 0
+36 gate ions [12, 13] traps 1 1
+37 gate ions [12, 11] traps 1 0
+38 gate ions [12, 13] traps 1 1
+40 gate ions [12, 11] traps 1 0
+42 gate ions [12, 13] traps 1 1
+43 gate ions [12, 13] traps 1 1
+breaking from ion1 n 139 n_prev 43
+ion1_trap1 6 ion2_trap2 10
+ion1 move score 23 ion2 move score 6
+managing deadlock
+gate [12, 8] traps 1, 0 th 6
+0 gate ions [12, 8] traps 1 0
+1 gate ions [12, 11] traps 1 1
+2 gate ions [8, 11] traps 0 1
+3 gate ions [12, 8] traps 1 0
+4 gate ions [12, 11] traps 1 1
+5 gate ions [8, 11] traps 0 1
+7 gate ions [12, 10] traps 1 0
+8 gate ions [12, 11] traps 1 1
+10 gate ions [12, 10] traps 1 0
+11 gate ions [12, 11] traps 1 1
+14 gate ions [8, 9] traps 0 0
+16 gate ions [8, 10] traps 0 0
+17 gate ions [8, 9] traps 0 0
+18 gate ions [8, 10] traps 0 0
+22 gate ions [8, 9] traps 0 0
+24 gate ions [8, 10] traps 0 0
+25 gate ions [8, 9] traps 0 0
+26 gate ions [8, 10] traps 0 0
+29 gate ions [12, 11] traps 1 1
+30 gate ions [12, 13] traps 1 1
+32 gate ions [12, 13] traps 1 1
+34 gate ions [12, 11] traps 1 1
+35 gate ions [12, 11] traps 1 1
+36 gate ions [12, 13] traps 1 1
+37 gate ions [12, 11] traps 1 1
+38 gate ions [12, 13] traps 1 1
+40 gate ions [12, 11] traps 1 1
+42 gate ions [12, 13] traps 1 1
+43 gate ions [12, 13] traps 1 1
+breaking from ion1 n 139 n_prev 43
+ion1_trap1 15 ion2_trap2 8
+ion1 move score 12 ion2 move score 17
+MOV [8] T0 (11) --> T1 (9)
+gate [10, 11] traps 0, 1 th 6
+0 gate ions [10, 11] traps 0 1
+1 gate ions [10, 12] traps 0 1
+2 gate ions [11, 12] traps 1 1
+3 gate ions [10, 11] traps 0 1
+4 gate ions [10, 12] traps 0 1
+5 gate ions [11, 12] traps 1 1
+6 gate ions [10, 11] traps 0 1
+7 gate ions [10, 9] traps 0 0
+9 gate ions [10, 9] traps 0 0
+10 gate ions [10, 8] traps 0 1
+12 gate ions [10, 8] traps 0 1
+13 gate ions [10, 9] traps 0 0
+14 gate ions [10, 9] traps 0 0
+15 gate ions [10, 9] traps 0 0
+17 gate ions [10, 9] traps 0 0
+18 gate ions [10, 8] traps 0 1
+20 gate ions [10, 8] traps 0 1
+21 gate ions [10, 9] traps 0 0
+22 gate ions [10, 9] traps 0 0
+23 gate ions [11, 12] traps 1 1
+25 gate ions [11, 13] traps 1 1
+27 gate ions [11, 13] traps 1 1
+28 gate ions [11, 12] traps 1 1
+29 gate ions [11, 12] traps 1 1
+31 gate ions [11, 12] traps 1 1
+33 gate ions [11, 13] traps 1 1
+34 gate ions [11, 12] traps 1 1
+35 gate ions [11, 13] traps 1 1
+breaking from ion2 n 133 n_prev 35
+ion1_trap1 8 ion2_trap2 11
+ion1 move score 20 ion2 move score 8
+MOV [10] T0 (10) --> T1 (10)
+gate [10, 9] traps 1, 0 th 6
+0 gate ions [10, 9] traps 1 0
+1 gate ions [9, 8] traps 0 1
+2 gate ions [10, 9] traps 1 0
+3 gate ions [10, 8] traps 1 1
+4 gate ions [9, 8] traps 0 1
+5 gate ions [10, 8] traps 1 1
+6 gate ions [10, 9] traps 1 0
+7 gate ions [10, 9] traps 1 0
+8 gate ions [10, 9] traps 1 0
+9 gate ions [9, 8] traps 0 1
+10 gate ions [10, 9] traps 1 0
+11 gate ions [10, 8] traps 1 1
+12 gate ions [9, 8] traps 0 1
+13 gate ions [10, 8] traps 1 1
+14 gate ions [10, 9] traps 1 0
+15 gate ions [10, 9] traps 1 0
+breaking from ion1 n 127 n_prev 15
+ion1_trap1 4 ion2_trap2 0
+ion1 move score 8 ion2 move score 8
+MOV [10] T1 (11) --> T0 (9)
+gate [8, 9] traps 1, 0 th 6
+0 gate ions [8, 9] traps 1 0
+1 gate ions [9, 10] traps 0 0
+2 gate ions [8, 10] traps 1 0
+3 gate ions [8, 9] traps 1 0
+4 gate ions [8, 10] traps 1 0
+5 gate ions [9, 10] traps 0 0
+6 gate ions [9, 10] traps 0 0
+7 gate ions [9, 10] traps 0 0
+8 gate ions [8, 9] traps 1 0
+9 gate ions [9, 10] traps 0 0
+10 gate ions [8, 10] traps 1 0
+11 gate ions [8, 9] traps 1 0
+12 gate ions [8, 10] traps 1 0
+13 gate ions [9, 10] traps 0 0
+14 gate ions [9, 10] traps 0 0
+breaking from ion1 n 252 n_prev 14
+ion1_trap1 0 ion2_trap2 7
+ion1 move score 15 ion2 move score 0
+MOV [8] T1 (10) --> T0 (10)
+gate [10, 11] traps 0, 1 th 6
+0 gate ions [10, 11] traps 0 1
+1 gate ions [11, 12] traps 1 1
+2 gate ions [10, 12] traps 0 1
+3 gate ions [10, 11] traps 0 1
+4 gate ions [10, 12] traps 0 1
+5 gate ions [11, 12] traps 1 1
+6 gate ions [11, 12] traps 1 1
+breaking from ion2 n 224 n_prev 6
+ion1_trap1 0 ion2_trap2 3
+ion1 move score 7 ion2 move score 0
+MOV [10] T0 (11) --> T1 (9)
+gate [9, 11] traps 0, 1 th 6
+0 gate ions [9, 11] traps 0 1
+1 gate ions [11, 8] traps 1 0
+3 gate ions [11, 12] traps 1 1
+4 gate ions [11, 8] traps 1 0
+6 gate ions [11, 12] traps 1 1
+7 gate ions [11, 8] traps 1 0
+breaking from ion2 n 27 n_prev 7
+ion1_trap1 0 ion2_trap2 2
+ion1 move score 3 ion2 move score 3
+MOV [11] T1 (10) --> T0 (10)
+gate [12, 8] traps 1, 0 th 6
+0 gate ions [12, 8] traps 1 0
+1 gate ions [12, 11] traps 1 0
+2 gate ions [8, 11] traps 0 0
+3 gate ions [12, 8] traps 1 0
+4 gate ions [12, 11] traps 1 0
+5 gate ions [8, 11] traps 0 0
+6 gate ions [8, 7] traps 0 0
+8 gate ions [8, 7] traps 0 0
+9 gate ions [8, 6] traps 0 0
+11 gate ions [8, 6] traps 0 0
+13 gate ions [8, 7] traps 0 0
+14 gate ions [8, 7] traps 0 0
+15 gate ions [8, 7] traps 0 0
+16 gate ions [8, 7] traps 0 0
+18 gate ions [8, 5] traps 0 0
+19 gate ions [8, 7] traps 0 0
+20 gate ions [8, 7] traps 0 0
+23 gate ions [8, 5] traps 0 0
+24 gate ions [8, 7] traps 0 0
+26 gate ions [12, 10] traps 1 1
+27 gate ions [12, 11] traps 1 0
+29 gate ions [12, 10] traps 1 1
+30 gate ions [12, 11] traps 1 0
+32 gate ions [12, 11] traps 1 0
+37 gate ions [12, 11] traps 1 0
+38 gate ions [12, 11] traps 1 0
+43 gate ions [12, 9] traps 1 0
+44 gate ions [12, 11] traps 1 0
+45 gate ions [12, 11] traps 1 0
+48 gate ions [12, 9] traps 1 0
+49 gate ions [12, 11] traps 1 0
+51 gate ions [12, 11] traps 1 0
+52 gate ions [12, 10] traps 1 1
+54 gate ions [12, 10] traps 1 1
+55 gate ions [12, 11] traps 1 0
+56 gate ions [12, 11] traps 1 0
+58 gate ions [12, 10] traps 1 1
+59 gate ions [12, 13] traps 1 1
+61 gate ions [12, 14] traps 1 1
+62 gate ions [12, 13] traps 1 1
+64 gate ions [12, 14] traps 1 1
+65 gate ions [12, 13] traps 1 1
+66 gate ions [12, 13] traps 1 1
+67 gate ions [12, 11] traps 1 0
+69 gate ions [12, 11] traps 1 0
+70 gate ions [12, 10] traps 1 1
+72 gate ions [12, 10] traps 1 1
+73 gate ions [12, 11] traps 1 0
+74 gate ions [12, 11] traps 1 0
+75 gate ions [12, 11] traps 1 0
+76 gate ions [12, 11] traps 1 0
+breaking from ion2 n 89 n_prev 76
+ion1_trap1 13 ion2_trap2 15
+ion1 move score 38 ion2 move score 13
+MOV [12] T1 (9) --> T0 (11)
+gate [10, 11] traps 1, 0 th 6
+0 gate ions [10, 11] traps 1 0
+1 gate ions [10, 12] traps 1 0
+2 gate ions [11, 12] traps 0 0
+3 gate ions [10, 11] traps 1 0
+4 gate ions [10, 12] traps 1 0
+5 gate ions [11, 12] traps 0 0
+6 gate ions [10, 11] traps 1 0
+7 gate ions [11, 12] traps 0 0
+8 gate ions [10, 11] traps 1 0
+9 gate ions [11, 9] traps 0 0
+10 gate ions [10, 11] traps 1 0
+11 gate ions [11, 9] traps 0 0
+12 gate ions [11, 12] traps 0 0
+13 gate ions [11, 12] traps 0 0
+14 gate ions [10, 9] traps 1 0
+15 gate ions [10, 9] traps 1 0
+16 gate ions [10, 9] traps 1 0
+17 gate ions [10, 11] traps 1 0
+19 gate ions [11, 12] traps 0 0
+20 gate ions [11, 12] traps 0 0
+21 gate ions [10, 9] traps 1 0
+22 gate ions [10, 9] traps 1 0
+24 gate ions [11, 12] traps 0 0
+25 gate ions [10, 11] traps 1 0
+26 gate ions [11, 12] traps 0 0
+27 gate ions [10, 12] traps 1 0
+28 gate ions [10, 11] traps 1 0
+29 gate ions [10, 12] traps 1 0
+30 gate ions [11, 12] traps 0 0
+31 gate ions [11, 12] traps 0 0
+32 gate ions [11, 13] traps 0 1
+33 gate ions [10, 12] traps 1 0
+breaking from ion2 n 42 n_prev 33
+ion1_trap1 0 ion2_trap2 13
+ion1 move score 31 ion2 move score 1
+managing deadlock
+gate [10, 11] traps 1, 0 th 6
+0 gate ions [10, 11] traps 1 0
+1 gate ions [10, 12] traps 1 1
+2 gate ions [11, 12] traps 0 1
+3 gate ions [10, 11] traps 1 0
+4 gate ions [10, 12] traps 1 1
+5 gate ions [11, 12] traps 0 1
+6 gate ions [10, 11] traps 1 0
+7 gate ions [11, 12] traps 0 1
+8 gate ions [10, 11] traps 1 0
+9 gate ions [11, 9] traps 0 0
+10 gate ions [10, 11] traps 1 0
+11 gate ions [11, 9] traps 0 0
+12 gate ions [11, 12] traps 0 1
+13 gate ions [11, 12] traps 0 1
+14 gate ions [10, 9] traps 1 0
+15 gate ions [10, 9] traps 1 0
+16 gate ions [10, 9] traps 1 0
+17 gate ions [10, 11] traps 1 0
+19 gate ions [11, 12] traps 0 1
+20 gate ions [11, 12] traps 0 1
+21 gate ions [10, 9] traps 1 0
+22 gate ions [10, 9] traps 1 0
+24 gate ions [11, 12] traps 0 1
+25 gate ions [10, 11] traps 1 0
+26 gate ions [11, 12] traps 0 1
+27 gate ions [10, 12] traps 1 1
+28 gate ions [10, 11] traps 1 0
+29 gate ions [10, 12] traps 1 1
+30 gate ions [11, 12] traps 0 1
+31 gate ions [11, 12] traps 0 1
+32 gate ions [11, 13] traps 0 1
+33 gate ions [10, 12] traps 1 1
+breaking from ion2 n 42 n_prev 33
+ion1_trap1 5 ion2_trap2 2
+ion1 move score 15 ion2 move score 17
+MOV [11] T0 (11) --> T1 (9)
+gate [9, 11] traps 0, 1 th 6
+0 gate ions [9, 11] traps 0 1
+1 gate ions [11, 10] traps 1 1
+2 gate ions [9, 11] traps 0 1
+3 gate ions [11, 12] traps 1 1
+4 gate ions [11, 12] traps 1 1
+5 gate ions [9, 10] traps 0 1
+6 gate ions [9, 10] traps 0 1
+7 gate ions [9, 10] traps 0 1
+8 gate ions [11, 10] traps 1 1
+9 gate ions [9, 12] traps 0 1
+10 gate ions [11, 12] traps 1 1
+11 gate ions [11, 12] traps 1 1
+12 gate ions [9, 10] traps 0 1
+13 gate ions [9, 10] traps 0 1
+14 gate ions [9, 12] traps 0 1
+15 gate ions [11, 12] traps 1 1
+16 gate ions [11, 10] traps 1 1
+17 gate ions [11, 12] traps 1 1
+19 gate ions [11, 10] traps 1 1
+21 gate ions [11, 12] traps 1 1
+22 gate ions [11, 12] traps 1 1
+23 gate ions [11, 13] traps 1 1
+breaking from ion2 n 33 n_prev 23
+ion1_trap1 0 ion2_trap2 13
+ion1 move score 22 ion2 move score 0
+MOV [9] T0 (10) --> T1 (10)
+gate [9, 5] traps 1, 0 th 6
+0 gate ions [9, 5] traps 1 0
+1 gate ions [9, 6] traps 1 0
+2 gate ions [9, 5] traps 1 0
+3 gate ions [5, 6] traps 0 0
+4 gate ions [9, 6] traps 1 0
+5 gate ions [9, 5] traps 1 0
+6 gate ions [5, 6] traps 0 0
+7 gate ions [9, 6] traps 1 0
+8 gate ions [9, 7] traps 1 0
+9 gate ions [9, 8] traps 1 0
+11 gate ions [9, 7] traps 1 0
+12 gate ions [9, 8] traps 1 0
+13 gate ions [9, 6] traps 1 0
+14 gate ions [9, 5] traps 1 0
+15 gate ions [5, 6] traps 0 0
+16 gate ions [9, 6] traps 1 0
+17 gate ions [9, 5] traps 1 0
+18 gate ions [5, 6] traps 0 0
+19 gate ions [9, 6] traps 1 0
+22 gate ions [9, 7] traps 1 0
+23 gate ions [9, 8] traps 1 0
+25 gate ions [9, 7] traps 1 0
+26 gate ions [9, 8] traps 1 0
+27 gate ions [9, 5] traps 1 0
+28 gate ions [9, 10] traps 1 1
+30 gate ions [9, 12] traps 1 1
+33 gate ions [9, 10] traps 1 1
+34 gate ions [9, 10] traps 1 1
+36 gate ions [9, 12] traps 1 1
+breaking from ion1 n 111 n_prev 36
+ion1_trap1 5 ion2_trap2 4
+ion1 move score 24 ion2 move score 5
+MOV [9] T1 (11) --> T0 (9)
+gate [9, 10] traps 0, 1 th 6
+0 gate ions [9, 10] traps 0 1
+1 gate ions [10, 11] traps 1 1
+2 gate ions [9, 12] traps 0 1
+5 gate ions [9, 10] traps 0 1
+6 gate ions [9, 10] traps 0 1
+7 gate ions [10, 11] traps 1 1
+8 gate ions [9, 12] traps 0 1
+breaking from ion1 n 83 n_prev 8
+ion1_trap1 0 ion2_trap2 2
+ion1 move score 7 ion2 move score 0
+MOV [9] T0 (10) --> T1 (10)
+gate [9, 5] traps 1, 0 th 6
+0 gate ions [9, 5] traps 1 0
+2 gate ions [9, 6] traps 1 0
+3 gate ions [9, 5] traps 1 0
+4 gate ions [5, 6] traps 0 0
+5 gate ions [9, 6] traps 1 0
+6 gate ions [9, 5] traps 1 0
+7 gate ions [5, 6] traps 0 0
+8 gate ions [9, 6] traps 1 0
+10 gate ions [9, 7] traps 1 0
+11 gate ions [9, 8] traps 1 0
+13 gate ions [9, 7] traps 1 0
+14 gate ions [9, 8] traps 1 0
+15 gate ions [9, 6] traps 1 0
+16 gate ions [9, 5] traps 1 0
+17 gate ions [5, 6] traps 0 0
+18 gate ions [9, 6] traps 1 0
+19 gate ions [9, 5] traps 1 0
+20 gate ions [5, 6] traps 0 0
+21 gate ions [9, 6] traps 1 0
+24 gate ions [9, 7] traps 1 0
+25 gate ions [9, 8] traps 1 0
+27 gate ions [9, 7] traps 1 0
+28 gate ions [9, 8] traps 1 0
+29 gate ions [9, 5] traps 1 0
+32 gate ions [5, 7] traps 0 0
+34 gate ions [5, 7] traps 0 0
+35 gate ions [9, 7] traps 1 0
+36 gate ions [5, 6] traps 0 0
+37 gate ions [5, 6] traps 0 0
+39 gate ions [9, 8] traps 1 0
+40 gate ions [9, 10] traps 1 1
+42 gate ions [9, 8] traps 1 0
+43 gate ions [9, 10] traps 1 1
+45 gate ions [9, 8] traps 1 0
+46 gate ions [9, 8] traps 1 0
+47 gate ions [9, 10] traps 1 1
+48 gate ions [9, 7] traps 1 0
+49 gate ions [9, 6] traps 1 0
+51 gate ions [9, 10] traps 1 1
+52 gate ions [9, 6] traps 1 0
+54 gate ions [9, 10] traps 1 1
+55 gate ions [9, 6] traps 1 0
+56 gate ions [9, 8] traps 1 0
+58 gate ions [9, 10] traps 1 1
+59 gate ions [9, 8] traps 1 0
+61 gate ions [9, 10] traps 1 1
+62 gate ions [9, 8] traps 1 0
+64 gate ions [9, 10] traps 1 1
+breaking from ion2 n 80 n_prev 64
+ion1_trap1 8 ion2_trap2 8
+ion1 move score 40 ion2 move score 8
+MOV [9] T1 (11) --> T0 (9)
+gate [10, 9] traps 1, 0 th 6
+0 gate ions [10, 9] traps 1 0
+1 gate ions [10, 8] traps 1 0
+2 gate ions [9, 8] traps 0 0
+3 gate ions [10, 9] traps 1 0
+4 gate ions [10, 8] traps 1 0
+5 gate ions [9, 8] traps 0 0
+6 gate ions [9, 8] traps 0 0
+7 gate ions [10, 9] traps 1 0
+8 gate ions [9, 7] traps 0 0
+9 gate ions [9, 6] traps 0 0
+10 gate ions [10, 6] traps 1 0
+11 gate ions [10, 9] traps 1 0
+12 gate ions [9, 6] traps 0 0
+13 gate ions [10, 6] traps 1 0
+14 gate ions [10, 9] traps 1 0
+15 gate ions [9, 6] traps 0 0
+16 gate ions [9, 8] traps 0 0
+17 gate ions [10, 8] traps 1 0
+18 gate ions [10, 9] traps 1 0
+19 gate ions [9, 8] traps 0 0
+20 gate ions [10, 8] traps 1 0
+21 gate ions [10, 9] traps 1 0
+22 gate ions [9, 8] traps 0 0
+24 gate ions [10, 9] traps 1 0
+25 gate ions [10, 13] traps 1 1
+26 gate ions [10, 14] traps 1 1
+28 gate ions [10, 13] traps 1 1
+29 gate ions [10, 14] traps 1 1
+31 gate ions [10, 13] traps 1 1
+breaking from ion2 n 60 n_prev 31
+ion1_trap1 5 ion2_trap2 10
+ion1 move score 24 ion2 move score 5
+MOV [10] T1 (10) --> T0 (10)
+gate [10, 13] traps 0, 1 th 6
+0 gate ions [10, 13] traps 0 1
+1 gate ions [10, 14] traps 0 1
+2 gate ions [13, 14] traps 1 1
+3 gate ions [10, 13] traps 0 1
+4 gate ions [10, 14] traps 0 1
+5 gate ions [13, 14] traps 1 1
+6 gate ions [10, 13] traps 0 1
+7 gate ions [13, 12] traps 1 1
+9 gate ions [13, 14] traps 1 1
+10 gate ions [13, 12] traps 1 1
+12 gate ions [13, 14] traps 1 1
+13 gate ions [13, 12] traps 1 1
+14 gate ions [13, 14] traps 1 1
+ion1_trap1 0 ion2_trap2 8
+ion1 move score 13 ion2 move score 0
+MOV [10] T0 (11) --> T1 (9)
+Program Finish: 115495
+OPCOUNTS Gate: 1303 Split: 20 Move: 20 Merge: 20
+Gate: 136815 Split: 3805 Move: 200 Merge: 1600
+Fidelity: 0.7436214578881555
+Heating: 0

@@ -1,0 +1,14 @@
+{
+  "logical": {
+    "valid": true,
+    "runs": 4,
+    "placements_checked": 1880,
+    "issues": []
+  },
+  "physical": {
+    "valid": true,
+    "batches_checked": 514,
+    "physical_events_checked": 24806,
+    "issues": []
+  }
+}

@@ -1,0 +1,68 @@
+gate order [48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 88, 47, 23, 22, 24, 26, 25, 28, 30, 27, 29, 65, 31, 87, 89, 90, 91, 92, 93, 94, 95, 96, 97, 66, 67, 68, 69, 70, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 98, 99, 100, 101, 102, 103, 106, 104, 105, 108, 109, 110, 111, 112, 113, 114, 107, 115, 116, 117, 118, 119, 121, 123, 124, 125, 126, 127, 128, 120, 122, 129, 130, 131, 132, 133, 135, 134, 0, 1, 2, 3, 4, 5, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86]
+gate [9, 10] traps 0, 1 th 6
+0 gate ions [9, 10] traps 0 1
+2 gate ions [10, 11] traps 1 1
+3 gate ions [10, 11] traps 1 1
+4 gate ions [9, 8] traps 0 0
+5 gate ions [9, 8] traps 0 0
+6 gate ions [9, 10] traps 0 1
+breaking from ion2 n 18 n_prev 6
+ion1_trap1 2 ion2_trap2 2
+ion1 move score 4 ion2 move score 2
+MOV [9] T0 (10) --> T1 (10)
+gate [11, 8] traps 1, 0 th 6
+0 gate ions [11, 8] traps 1 0
+1 gate ions [11, 10] traps 1 1
+2 gate ions [11, 10] traps 1 1
+3 gate ions [8, 9] traps 0 1
+4 gate ions [8, 9] traps 0 1
+6 gate ions [11, 8] traps 1 0
+7 gate ions [11, 13] traps 1 1
+breaking from ion2 n 17 n_prev 7
+ion1_trap1 3 ion2_trap2 0
+ion1 move score 2 ion2 move score 5
+MOV [8] T0 (9) --> T1 (11)
+gate [9, 5] traps 1, 0 th 6
+0 gate ions [9, 5] traps 1 0
+3 gate ions [9, 6] traps 1 0
+4 gate ions [9, 5] traps 1 0
+5 gate ions [5, 6] traps 0 0
+6 gate ions [9, 6] traps 1 0
+7 gate ions [9, 5] traps 1 0
+8 gate ions [5, 6] traps 0 0
+9 gate ions [9, 6] traps 1 0
+11 gate ions [9, 7] traps 1 0
+12 gate ions [9, 8] traps 1 1
+14 gate ions [9, 7] traps 1 0
+15 gate ions [9, 8] traps 1 1
+16 gate ions [9, 6] traps 1 0
+17 gate ions [9, 5] traps 1 0
+18 gate ions [5, 6] traps 0 0
+19 gate ions [9, 6] traps 1 0
+20 gate ions [9, 5] traps 1 0
+21 gate ions [5, 6] traps 0 0
+22 gate ions [9, 6] traps 1 0
+25 gate ions [9, 7] traps 1 0
+26 gate ions [9, 8] traps 1 1
+28 gate ions [9, 7] traps 1 0
+29 gate ions [9, 8] traps 1 1
+30 gate ions [9, 5] traps 1 0
+ion1_trap1 4 ion2_trap2 4
+ion1 move score 20 ion2 move score 4
+MOV [9] T1 (12) --> T0 (8)
+gate [7, 8] traps 0, 1 th 6
+0 gate ions [7, 8] traps 0 1
+1 gate ions [7, 9] traps 0 0
+2 gate ions [8, 9] traps 1 0
+3 gate ions [7, 8] traps 0 1
+4 gate ions [7, 9] traps 0 0
+5 gate ions [8, 9] traps 1 0
+breaking from ion1 n 13 n_prev 5
+ion1_trap1 2 ion2_trap2 0
+ion1 move score 2 ion2 move score 4
+MOV [8] T1 (11) --> T0 (9)
+Program Finish: 12680
+OPCOUNTS Gate: 136 Split: 4 Move: 4 Merge: 4
+Gate: 14280 Split: 635 Move: 40 Merge: 320
+Fidelity: 0.9714615237798766
+Heating: 0

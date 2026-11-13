@@ -1,0 +1,19 @@
+gate order [0]
+Traceback (most recent call last):
+  File "/root/projects/circpack/results/strict_capacity_probe/probe.py", line 8, in <module>
+    e.run()
+  File "/root/projects/external/MTS-QCCD-Compiler/mts/ejf_schedule.py", line 845, in run
+    sx, new_fin_time = self.schedule_gate(g, specified_time)
+  File "/root/projects/external/MTS-QCCD-Compiler/mts/ejf_schedule.py", line 628, in schedule_gate
+    rebal_flag, new_fin_time = self.rebalance_traps(focus_traps=[ion1_trap, ion2_trap], fire_time=fire_time)
+  File "/root/projects/external/MTS-QCCD-Compiler/mts/ejf_schedule.py", line 683, in rebalance_traps
+    finish_time = self.do_rebalance_traps(fire_time)
+  File "/root/projects/external/MTS-QCCD-Compiler/mts/ejf_schedule.py", line 775, in do_rebalance_traps
+    flow_dict = rebal.clear_all_blocks()
+  File "/root/projects/external/MTS-QCCD-Compiler/mts/rebalance.py", line 74, in clear_all_blocks
+    distances = self.set_trap_check_order(demand, trap_free_space)
+  File "/root/projects/external/MTS-QCCD-Compiler/mts/rebalance.py", line 41, in set_trap_check_order
+    dest = sorted(d, key=d.get)[0]
+IndexError: list index out of range
+
+exit_code=1

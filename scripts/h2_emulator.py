@@ -4,6 +4,12 @@ from pathlib import Path
 p=argparse.ArgumentParser();p.add_argument('--submit',action='store_true');p.add_argument('--qasm',type=Path,nargs='*',default=[]);a=p.parse_args()
 out=Path('results/h2');out.mkdir(exist_ok=True,parents=True)
 evidence={'requested_backend':'H2-Emulator','shots_per_circuit':1024,'credential_environment_variables_present':[k for k in os.environ if any(s in k.upper() for s in ('QUANTINUUM','QNEXUS','NEXUS_TOKEN'))],'credential_values_recorded':False,'status':'not_submitted','documentation':'https://docs.quantinuum.com/systems/trainings/h2/getting_started/','reason':'No configured Quantinuum/Nexus account or authenticated session supplied; legacy submission API sunset 2026-04-01. Cloud access requires account entitlement.'}
+try:
+ from pytket.extensions.quantinuum.backends.config import QuantinuumConfig
+ cfg=QuantinuumConfig.from_default_config_file()
+ evidence['legacy_pytket_stored_id_token_present']=bool(cfg.id_token)
+ evidence['legacy_pytket_stored_refresh_token_present']=bool(cfg.refresh_token)
+except Exception as exc:evidence['config_read_exception_type']=type(exc).__name__
 (out/'access_evidence.json').write_text(json.dumps(evidence,indent=2));print(json.dumps(evidence,indent=2))
 if a.submit:
  import qnexus as qnx

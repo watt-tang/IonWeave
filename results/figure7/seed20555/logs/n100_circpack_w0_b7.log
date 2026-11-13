@@ -1,0 +1,6 @@
+gate order [22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 14, 15, 16, 17, 18, 19, 20, 21, 39, 40, 12, 13, 10, 11, 8, 9, 6, 7, 4, 5, 2, 3, 0, 1]
+Program Finish: 3255
+OPCOUNTS Gate: 41 Split: 0 Move: 0 Merge: 0
+Gate: 4305 Split: 0 Move: 0 Merge: 0
+Fidelity: 0.9916293688413491
+Heating: 0

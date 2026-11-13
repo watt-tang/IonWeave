@@ -1,0 +1,6 @@
+gate order [16, 17, 14, 15, 12, 13, 10, 11, 8, 9, 6, 7, 4, 5, 2, 3, 0, 1]
+Program Finish: 1050
+OPCOUNTS Gate: 18 Split: 0 Move: 0 Merge: 0
+Gate: 1890 Split: 0 Move: 0 Merge: 0
+Fidelity: 0.996316422800459
+Heating: 0

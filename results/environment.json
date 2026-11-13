@@ -8,5 +8,6 @@
     "PartIIProject": "afbd1b423be5d9071f3966dcf48f0228874c91f1",
     "QASMBench": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac"
   },
-  "MTS_source_fingerprint_sha256": "97eb0d096db2c0daa1dd43b04f39f7b36275c16a97e9cacc74c1d2d547bc81ab"
+  "MTS_source_fingerprint_sha256": "97eb0d096db2c0daa1dd43b04f39f7b36275c16a97e9cacc74c1d2d547bc81ab",
+  "MTS_remote_HEAD_observed": "489a0975f2e2cda5014e42e105967e79dd5315f5"
 }

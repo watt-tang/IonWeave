@@ -7,8 +7,8 @@
 - 已实现并测试 Algorithm 1/2 的逻辑解释、Trap Skyline、α=170、真实 rectpack 0.2.2 基线、JSON/CSV/QASM 导出。
 - Table 3 全部 14 项已在 pytket 1.33.1 上实际编译；宽度和 2Q 数量全部吻合。原生门 pass 未公开，深度不能全部精确复现。
 - Table 4 全部 16 项已实际运行 MTS 运输编译和其 Analyzer；同时运行原始 QCCDSim Analyzer 的 honeywell_mode=True/False，保留逐批日志。
-- 30 个固定连续种子运行 Table 4 逻辑统计；10 个种子运行 5 Workers、1000/2000/3000 circuits。Figure 7 为三个种子、10–150 电路的 MTS 实验。
-- H2 没有获得认证或设备权限，未提交云作业；Table 5 只作为论文参考，未称本地复现。
+- 30 个固定连续种子运行 Table 4 逻辑统计，3个种子完成Table4物理编译统计；10 个种子运行 5 Workers、1000/2000/3000 circuits。Figure 7 为三个种子、10–150 电路的 MTS 实验。
+- H2 没有获得认证或设备权限，未提交云作业；mixed14的CircPack因13–18宽输入超过单Trap而明确阻塞，输入与其他方法QASM已保留；Table 5 只作为论文参考，未称本地复现。
 
 ## 1. 14 次 Cutoff 与 8 次差异
 
@@ -22,7 +22,7 @@ Algorithm 2 另有明显伪代码错误：mini=0 后比较非负候选 < mini；
 
 ## 2. Table 3 编译
 
-源文件指标、CX 分解指标和 Quantinuum 原生门编译要分别解释。固定 pipeline 是 DecomposeBoxes → DecomposeMultiQubitsCX → AutoRebase(TK1,CX,Measure,Reset,Barrier)，适合 MTS 的 CX 输入，但 TK1/CX 并非 H2 实际原生门集。Quantinuum 扩展0.38.0 的 machine_debug 编译仅用于离线 pass 敏感性分析，绝不作为 H2 模拟结果。其 optimisation_level 0/1/2 结果见 `quantinuum_native_sensitivity.csv`。
+源文件指标（raw_source_metrics.csv）、CX 分解指标和 Quantinuum 原生门编译要分别解释。固定 pipeline 是 DecomposeBoxes → DecomposeMultiQubitsCX → AutoRebase(TK1,CX,Measure,Reset,Barrier)，适合 MTS 的 CX 输入，但 TK1/CX 并非 H2 实际原生门集。Quantinuum 扩展0.38.0 的 machine_debug 编译仅用于离线 pass 敏感性分析，绝不作为 H2 模拟结果。其 optimisation_level 0/1/2 结果见 `quantinuum_native_sensitivity.csv`。
 
 |电路|论文深度|CX/TK1编译深度|论文2Q|编译2Q|
 |---|---:|---:|---:|---:|
@@ -66,7 +66,7 @@ Algorithm 2 另有明显伪代码错误：mini=0 后比较非负候选 < mini；
 |200|rectpack|802|779|0|9/20|57.916|54.84|
 |200|circpack|1010|852|14|0/2|96.474|93.66|
 
-该表的本地分数不是端到端保真度，也不是 PST。MTS analyzer 默认 honeywell_mode=False，原始 QCCDSim 默认 True；两者加热常数也不同。真实原始 Analyzer 的两种设置已对同一物理事件执行，输出在每批日志和 physical_schedule.json。MTS 使用其原有 FM/GateSwap、split/merge=80、shuttle=5、2路junction=5，单位继承原工具微秒模型。这些是旧工具模型参数，不是 H2 校准数据。
+该表的本地分数不是端到端保真度，也不是 PST。MTS analyzer 默认 honeywell_mode=False，原始 QCCDSim 默认 True；两者加热常数也不同。results/qccdsim_model_comparison.csv 展示所有设置：N=200 CircPack 原始默认批均分数仅24.03%，显式关闭 honeywell_mode 才为96.47%；因此论文未公开的噪声开关/聚合设置会实质改变结论。真实原始 Analyzer 的两种设置已对同一物理事件执行，输出在每批日志和 physical_schedule.json。MTS 使用其原有 FM/GateSwap、split/merge=80、shuttle=5、2路junction=5，单位继承原工具微秒模型。这些是旧工具模型参数，不是 H2 校准数据。
 
 每批采用新 Analyzer（冷初始化）；无冷却时间或复位错误。跨批输出 batch_fidelity_mean 与独立批次乘积两个量；论文未公布其批次平均方式，所以不以任一量宣称完全复现。乘积表示整队列在独立模型下全部成功的分数，与用户平均输出质量不同。
 
@@ -74,7 +74,7 @@ Algorithm 2 另有明显伪代码错误：mini=0 后比较非负候选 < mini；
 
 适配器生成固定物理qubit映射的 CX shadow QASM，由原 MTS InputParse/EJFSchedule 运行，逐条输出 Gate/Split/Move/Merge、时间、资源和依赖。孤立根CX未加入DAG的上游缺陷通过 add_nodes_from 修复；L6硬编码邻接通过实例的实际邻接配置修复。原仓库文件没有改动。
 
-MTS 默认 comm_cap=2，会将10容量Trap扩为12。初始20个离子固定为0–9、10–19；验证按操作容量12和Segment容量16执行。在严格2×10、20离子全占满条件下，该运输编译器依赖缓冲位的假设不成立，因此本结果不能证明严格容量10时的基线合法性。CircPack无跨Trap门，不需要运输缓冲。论文没有公开其缓冲容量设置。
+MTS 默认 comm_cap=2，会将10容量Trap扩为12。初始20个离子固定为0–9、10–19；验证按操作容量12和Segment容量16执行。在严格2×10、20离子全占满条件下，该运输编译器依赖缓冲位的假设不成立，因此本结果不能证明严格容量10时的基线合法性。CircPack无跨Trap门，不需要运输缓冲。论文没有公开其缓冲容量设置。严格容量10的单跨Trap CX最小实例已实际运行并在上游rebalance路径失败，完整输入/异常见 results/strict_capacity_probe。
 
 MTS只编译CX子图，排除1Q/测量/Reset；shadow保存每根物理wire上的CX先后，但没有把逻辑层转换成物理release time。事件检查证明的是该子图的离子守恒、门共址、运输依赖和资源互斥；完整多租户电路的物理测量/复位生命周期尚未被MTS建模，不能宣称已完成全物理语义验收。
 

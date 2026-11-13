@@ -1,0 +1,6 @@
+[
+  {
+    "case": "matched_s20554_k3_random",
+    "error": "AssertionError(('trap_capacity', 2))"
+  }
+]

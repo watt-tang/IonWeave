@@ -1,0 +1,9 @@
+OPENQASM 2.0;
+include "qelib1.inc";
+qreg q[40];
+cx q[24],q[25];
+cx q[23],q[25];
+cx q[24],q[25];
+cx q[23],q[25];
+cx q[23],q[24];
+cx q[23],q[24];

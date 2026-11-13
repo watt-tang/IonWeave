@@ -1,0 +1,26 @@
+gate order [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+gate [37, 40] traps 3, 4 th 6
+0 gate ions [37, 40] traps 3 4
+1 gate ions [40, 38] traps 4 3
+2 gate ions [40, 41] traps 4 4
+4 gate ions [40, 38] traps 4 3
+5 gate ions [40, 41] traps 4 4
+7 gate ions [40, 38] traps 4 3
+8 gate ions [40, 38] traps 4 3
+9 gate ions [40, 41] traps 4 4
+ion1_trap1 0 ion2_trap2 3
+ion1 move score 4 ion2 move score 4
+MOV [37] T3 (3) --> T4 (2)
+gate [40, 38] traps 4, 3 th 6
+0 gate ions [40, 38] traps 4 3
+1 gate ions [40, 41] traps 4 4
+2 gate ions [38, 41] traps 3 4
+3 gate ions [40, 38] traps 4 3
+4 gate ions [40, 41] traps 4 4
+5 gate ions [38, 41] traps 3 4
+6 gate ions [40, 38] traps 4 3
+7 gate ions [40, 38] traps 4 3
+8 gate ions [40, 41] traps 4 4
+ion1_trap1 3 ion2_trap2 0
+ion1 move score 4 ion2 move score 5
+MOV [38] T3 (2) --> T4 (3)

@@ -1,0 +1,66 @@
+[
+  {
+    "experiment": "A",
+    "cases": 25,
+    "seeds": 5,
+    "phase_gain_mean_percent": 0.0,
+    "phase_gain_sd_percent": 0.0,
+    "seed_cluster_bootstrap95": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "ties": 25,
+    "losses": 0,
+    "greedy_cpu_mean_s": 0.037301904239999975,
+    "phase_cpu_mean_s": 0.044492380080000046
+  },
+  {
+    "experiment": "BC_proxy",
+    "cases": 48,
+    "seeds": 3,
+    "phase_gain_mean_percent": 0.017599595118445808,
+    "phase_gain_sd_percent": 0.1039017254488167,
+    "seed_cluster_bootstrap95": [
+      0.0,
+      0.05279878535533743
+    ],
+    "wins": 2,
+    "ties": 46,
+    "losses": 0,
+    "greedy_cpu_mean_s": 0.06916518799999964,
+    "phase_cpu_mean_s": 0.43378167377083354
+  },
+  {
+    "experiment": "B_matched_proxy",
+    "cases": 23,
+    "seeds": 3,
+    "phase_gain_mean_percent": 0.0,
+    "phase_gain_sd_percent": 0.0,
+    "seed_cluster_bootstrap95": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "ties": 23,
+    "losses": 0,
+    "greedy_cpu_mean_s": 0.0320956264782609,
+    "phase_cpu_mean_s": 0.2322381663913044
+  },
+  {
+    "experiment": "sensitivity",
+    "cases": 3,
+    "seeds": 1,
+    "phase_gain_mean_percent": 0.0,
+    "phase_gain_sd_percent": 0.0,
+    "seed_cluster_bootstrap95": [
+      0.0,
+      0.0
+    ],
+    "wins": 0,
+    "ties": 3,
+    "losses": 0,
+    "greedy_cpu_mean_s": 0.059434979999998916,
+    "phase_cpu_mean_s": 0.06288086300000373
+  }
+]

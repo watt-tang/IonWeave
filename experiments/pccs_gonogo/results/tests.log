@@ -1,0 +1,30 @@
+test_actual_wide_benchmark_transport_and_exact_capacity (test_engine.SchedulerTests) ... /root/projects/circpack/.venv-repro/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:88: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  parse = parser.parseString(pattern)
+/root/projects/circpack/.venv-repro/lib/python3.10/site-packages/matplotlib/_fontconfig_pattern.py:92: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  parser.resetCache()
+/root/projects/circpack/.venv-repro/lib/python3.10/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+  ParserElement.enablePackrat()
+In /root/projects/circpack/.venv-repro/lib/python3.10/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'parseString' deprecated - use 'parse_string'
+In /root/projects/circpack/.venv-repro/lib/python3.10/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'resetCache' deprecated - use 'reset_cache'
+/root/projects/circpack/experiments/pccs_gonogo/compiler.py:38: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpjifot4gr/integration.qasm' mode='r' encoding='UTF-8'>
+  parser=Parser();parser.parse_ir(str(qasm));parser.gate_graph.add_nodes_from(parser.cx_gate_map)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_dependency_wait_is_not_resource_wait (test_engine.SchedulerTests) ... ok
+test_embedded_gates_are_not_counted_as_transport (test_engine.SchedulerTests) ... /root/projects/circpack/experiments/pccs_gonogo/compiler.py:38: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpb3vstx8d/profile.qasm' mode='r' encoding='UTF-8'>
+  parser=Parser();parser.parse_ir(str(qasm));parser.gate_graph.add_nodes_from(parser.cx_gate_map)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_independent_traps_overlap (test_engine.SchedulerTests) ... ok
+test_no_zero_duration_or_cycle (test_engine.SchedulerTests) ... ok
+test_own_wait_is_not_cross_tenant_stall (test_engine.SchedulerTests) ... ok
+test_preserves_benchmark_operations_across_policies (test_engine.SchedulerTests) ... ok
+test_rejects_dependency_violation (test_engine.SchedulerTests) ... ok
+test_rejects_ion_overlap_even_without_shared_resources (test_engine.SchedulerTests) ... ok
+test_rejects_resource_overlap (test_engine.SchedulerTests) ... ok
+test_shared_zone_hand_calculation (test_engine.SchedulerTests) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.983s
+
+OK

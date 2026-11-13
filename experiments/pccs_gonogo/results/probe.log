@@ -1,0 +1,7 @@
+grover_n2 2 {'Gate': 200, 'Split': 0, 'Move': 0, 'Merge': 0} {'valid': True, 'physical_capacity_checked': True, 'peak_trap_occupancy': {0: 2, 1: 0}, 'ion_count': 2}
+adder_n10 65 {'Gate': 6500, 'Split': 0, 'Move': 0, 'Merge': 0} {'valid': True, 'physical_capacity_checked': True, 'peak_trap_occupancy': {0: 10, 1: 0}, 'ion_count': 10}
+multiply_n13 58 {'Gate': 4000, 'Split': 1680, 'Move': 60, 'Merge': 480} {'valid': True, 'physical_capacity_checked': True, 'peak_trap_occupancy': {0: 10, 1: 9}, 'ion_count': 13}
+bv_n14 22 {'Gate': 1300, 'Split': 540, 'Move': 30, 'Merge': 240} {'valid': True, 'physical_capacity_checked': True, 'peak_trap_occupancy': {0: 10, 1: 5}, 'ion_count': 14}
+qec9xz_n17 59 {'Gate': 3200, 'Split': 3420, 'Move': 90, 'Merge': 720} {'valid': True, 'physical_capacity_checked': True, 'peak_trap_occupancy': {0: 10, 1: 10}, 'ion_count': 17}
+bigadder_n18 160 {'Gate': 13000, 'Split': 3500, 'Move': 100, 'Merge': 800} {'valid': True, 'physical_capacity_checked': True, 'peak_trap_occupancy': {0: 10, 1: 10}, 'ion_count': 18}
+multiplier_n15 330 {'Gate': 24600, 'Split': 7340, 'Move': 280, 'Merge': 2240} {'valid': True, 'physical_capacity_checked': True, 'peak_trap_occupancy': {0: 10, 1: 7}, 'ion_count': 15}

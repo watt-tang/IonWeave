@@ -1,0 +1,310 @@
+[
+  {
+    "case": "B_t2c10_s20554_k2_GG",
+    "error": "infeasible co-resident width 28 > 18 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c10_s20554_k2_GS",
+    "error": "infeasible co-resident width 31 > 18 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c10_s20554_k2_SS",
+    "error": "infeasible co-resident width 34 > 18 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c10_s20554_k2_random",
+    "error": "infeasible co-resident width 23 > 18 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c10_s20554_k3_GG",
+    "error": "infeasible co-resident width 39 > 18 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c10_s20554_k3_GS",
+    "error": "infeasible co-resident width 44 > 18 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c10_s20554_k3_SS",
+    "error": "infeasible co-resident width 51 > 18 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c10_s20554_k3_random",
+    "error": "infeasible co-resident width 21 > 18 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c10_s20555_k2_GG",
+    "error": "infeasible co-resident width 28 > 18 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c10_s20555_k2_GS",
+    "error": "infeasible co-resident width 27 > 18 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c10_s20555_k2_SS",
+    "error": "infeasible co-resident width 34 > 18 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c10_s20555_k3_GG",
+    "error": "infeasible co-resident width 45 > 18 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c10_s20555_k3_GS",
+    "error": "infeasible co-resident width 37 > 18 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c10_s20555_k3_SS",
+    "error": "infeasible co-resident width 51 > 18 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c10_s20555_k3_random",
+    "error": "infeasible co-resident width 24 > 18 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c10_s20556_k2_GG",
+    "error": "infeasible co-resident width 31 > 18 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c10_s20556_k2_GS",
+    "error": "infeasible co-resident width 32 > 18 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c10_s20556_k2_SS",
+    "error": "infeasible co-resident width 34 > 18 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c10_s20556_k3_GG",
+    "error": "infeasible co-resident width 33 > 18 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c10_s20556_k3_GS",
+    "error": "infeasible co-resident width 48 > 18 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c10_s20556_k3_SS",
+    "error": "infeasible co-resident width 51 > 18 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c10_s20556_k3_random",
+    "error": "infeasible co-resident width 38 > 18 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c12_s20554_k2_GG",
+    "error": "infeasible co-resident width 28 > 22 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c12_s20554_k2_GS",
+    "error": "infeasible co-resident width 31 > 22 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c12_s20554_k2_SS",
+    "error": "infeasible co-resident width 34 > 22 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c12_s20554_k2_random",
+    "error": "infeasible co-resident width 23 > 22 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c12_s20554_k3_GG",
+    "error": "infeasible co-resident width 39 > 22 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c12_s20554_k3_GS",
+    "error": "infeasible co-resident width 44 > 22 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c12_s20554_k3_SS",
+    "error": "infeasible co-resident width 51 > 22 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c12_s20555_k2_GG",
+    "error": "infeasible co-resident width 28 > 22 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c12_s20555_k2_GS",
+    "error": "infeasible co-resident width 27 > 22 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c12_s20555_k2_SS",
+    "error": "infeasible co-resident width 34 > 22 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c12_s20555_k3_GG",
+    "error": "infeasible co-resident width 45 > 22 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c12_s20555_k3_GS",
+    "error": "infeasible co-resident width 37 > 22 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c12_s20555_k3_SS",
+    "error": "infeasible co-resident width 51 > 22 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c12_s20555_k3_random",
+    "error": "infeasible co-resident width 24 > 22 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c12_s20556_k2_GG",
+    "error": "infeasible co-resident width 31 > 22 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c12_s20556_k2_GS",
+    "error": "infeasible co-resident width 32 > 22 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c12_s20556_k2_SS",
+    "error": "infeasible co-resident width 34 > 22 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c12_s20556_k3_GG",
+    "error": "infeasible co-resident width 33 > 22 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c12_s20556_k3_GS",
+    "error": "infeasible co-resident width 48 > 22 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c12_s20556_k3_SS",
+    "error": "infeasible co-resident width 51 > 22 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t2c12_s20556_k3_random",
+    "error": "infeasible co-resident width 38 > 22 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t3c10_s20554_k2_GG",
+    "error": "AssertionError(('trap_capacity', 1))"
+  },
+  {
+    "case": "B_t3c10_s20554_k2_GS",
+    "error": "infeasible co-resident width 31 > 28 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t3c10_s20554_k2_SS",
+    "error": "infeasible co-resident width 34 > 28 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t3c10_s20554_k3_GG",
+    "error": "infeasible co-resident width 39 > 28 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t3c10_s20554_k3_GS",
+    "error": "infeasible co-resident width 44 > 28 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t3c10_s20554_k3_SS",
+    "error": "infeasible co-resident width 51 > 28 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t3c10_s20555_k2_SS",
+    "error": "infeasible co-resident width 34 > 28 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t3c10_s20555_k3_GG",
+    "error": "infeasible co-resident width 45 > 28 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t3c10_s20555_k3_GS",
+    "error": "infeasible co-resident width 37 > 28 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t3c10_s20555_k3_SS",
+    "error": "infeasible co-resident width 51 > 28 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t3c10_s20555_k3_random",
+    "error": "AssertionError(('trap_capacity', 1))"
+  },
+  {
+    "case": "B_t3c10_s20556_k2_GG",
+    "error": "infeasible co-resident width 31 > 28 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t3c10_s20556_k2_GS",
+    "error": "infeasible co-resident width 32 > 28 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t3c10_s20556_k2_SS",
+    "error": "infeasible co-resident width 34 > 28 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t3c10_s20556_k3_GG",
+    "error": "infeasible co-resident width 33 > 28 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t3c10_s20556_k3_GS",
+    "error": "infeasible co-resident width 48 > 28 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t3c10_s20556_k3_SS",
+    "error": "infeasible co-resident width 51 > 28 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t3c10_s20556_k3_random",
+    "error": "infeasible co-resident width 38 > 28 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t4c10_s20554_k2_GS",
+    "error": "AssertionError(('trap_capacity', 1))"
+  },
+  {
+    "case": "B_t4c10_s20554_k2_SS",
+    "error": "AssertionError(('trap_capacity', 1))"
+  },
+  {
+    "case": "B_t4c10_s20554_k3_GG",
+    "error": "infeasible co-resident width 39 > 38 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t4c10_s20554_k3_GS",
+    "error": "infeasible co-resident width 44 > 38 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t4c10_s20554_k3_SS",
+    "error": "infeasible co-resident width 51 > 38 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t4c10_s20555_k2_SS",
+    "error": "AssertionError(('trap_capacity', 1))"
+  },
+  {
+    "case": "B_t4c10_s20555_k3_GG",
+    "error": "infeasible co-resident width 45 > 38 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t4c10_s20555_k3_SS",
+    "error": "infeasible co-resident width 51 > 38 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t4c10_s20555_k3_random",
+    "error": "AssertionError(('trap_capacity', 1))"
+  },
+  {
+    "case": "B_t4c10_s20556_k2_GG",
+    "error": "AssertionError(('trap_capacity', 1))"
+  },
+  {
+    "case": "B_t4c10_s20556_k2_GS",
+    "error": "AssertionError(('trap_capacity', 1))"
+  },
+  {
+    "case": "B_t4c10_s20556_k2_SS",
+    "error": "AssertionError(('trap_capacity', 1))"
+  },
+  {
+    "case": "B_t4c10_s20556_k3_GG",
+    "error": "AssertionError(('trap_capacity', 1))"
+  },
+  {
+    "case": "B_t4c10_s20556_k3_GS",
+    "error": "infeasible co-resident width 48 > 38 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t4c10_s20556_k3_SS",
+    "error": "infeasible co-resident width 51 > 38 (2 transport vacancies reserved)"
+  },
+  {
+    "case": "B_t4c10_s20556_k3_random",
+    "error": "IndexError('list index out of range')"
+  }
+]

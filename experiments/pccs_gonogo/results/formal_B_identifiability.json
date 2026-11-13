@@ -1,0 +1,21 @@
+{
+  "gate_heavy": [
+    "grover_n2",
+    "fredkin_n3",
+    "toffoli_n3",
+    "3_17_13",
+    "adder_n4",
+    "4mod5-v1_22",
+    "4gt13_92",
+    "mod5mils_65",
+    "adder_n10",
+    "multiply_n13",
+    "bv_n14",
+    "multiplier_n15",
+    "qec9xz_n17",
+    "bigadder_n18"
+  ],
+  "shuttle_heavy": [],
+  "definition": "GateSwap component counted as gate work, not transport",
+  "proxy_exploration": "BC_proxy uses compound transportation-associated routines and is NOT proof of Gate-heavy vs Shuttle-heavy complementarity"
+}

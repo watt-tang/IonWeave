@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/root/projects/circpack/experiments/pccs_gonogo/run.py", line 131, in main
+    validate(d,execute(d));profiles.extend(profile(d))
+  File "/root/projects/circpack/experiments/pccs_gonogo/engine.py", line 131, in validate
+    assert len(traps[trap])+reserved[trap]<doc['capacity'],('trap_capacity',trap)
+AssertionError: ('trap_capacity', 1)

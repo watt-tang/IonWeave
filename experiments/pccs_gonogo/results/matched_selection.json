@@ -1,0 +1,38 @@
+{
+  "selection": "closest log 2Q count, then width, among observed wide gate-heavy profiles",
+  "gate": {
+    "case": "profile_multiply_n13",
+    "tenant": "t0",
+    "benchmark": "multiply_n13",
+    "width": "13",
+    "depth": "43",
+    "cx_gates": "40",
+    "moves": "6",
+    "gate_work_us": "5200",
+    "transport_work_us": "1020",
+    "transport_fraction": "0.1639871382636656",
+    "embedded_gate_swap_us": "1200",
+    "transport_associated_work_us": "2220",
+    "transport_associated_fraction": "0.35691318327974275",
+    "proxy_category": "gate-associated-heavy",
+    "category": "gate-heavy"
+  },
+  "shuttle": {
+    "case": "profile_qec9xz_n17",
+    "tenant": "t0",
+    "benchmark": "qec9xz_n17",
+    "width": "17",
+    "depth": "16",
+    "cx_gates": "32",
+    "moves": "9",
+    "gate_work_us": "5900",
+    "transport_work_us": "1530",
+    "transport_fraction": "0.20592193808882908",
+    "embedded_gate_swap_us": "2700",
+    "transport_associated_work_us": "4230",
+    "transport_associated_fraction": "0.5693135935397039",
+    "proxy_category": "transport-associated-heavy",
+    "category": "gate-heavy"
+  },
+  "warning": "Controls topology, tenant count, placements per policy and approximately 2Q work. Width/depth/transport work remain measured confounders, not equalized or synthesized."
+}

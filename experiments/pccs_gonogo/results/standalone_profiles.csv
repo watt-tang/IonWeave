@@ -1,0 +1,15 @@
+case,tenant,benchmark,width,depth,cx_gates,moves,gate_work_us,transport_work_us,transport_fraction,embedded_gate_swap_us,transport_associated_work_us,transport_associated_fraction,proxy_category,category
+profile_grover_n2,t0,grover_n2,2,12,2,0,200,0,0.0,0,0,0.0,gate-associated-heavy,gate-heavy
+profile_fredkin_n3,t0,fredkin_n3,3,12,8,0,800,0,0.0,0,0,0.0,gate-associated-heavy,gate-heavy
+profile_toffoli_n3,t0,toffoli_n3,3,13,6,0,600,0,0.0,0,0,0.0,gate-associated-heavy,gate-heavy
+profile_3_17_13,t0,3_17_13,3,23,17,0,1700,0,0.0,0,0,0.0,gate-associated-heavy,gate-heavy
+profile_adder_n4,t0,adder_n4,4,12,10,0,1000,0,0.0,0,0,0.0,gate-associated-heavy,gate-heavy
+profile_4mod5-v1_22,t0,4mod5-v1_22,5,13,11,0,1100,0,0.0,0,0,0.0,gate-associated-heavy,gate-heavy
+profile_4gt13_92,t0,4gt13_92,5,39,30,0,3000,0,0.0,0,0,0.0,gate-associated-heavy,gate-heavy
+profile_mod5mils_65,t0,mod5mils_65,5,22,16,0,1600,0,0.0,0,0,0.0,gate-associated-heavy,gate-heavy
+profile_adder_n10,t0,adder_n10,10,100,65,0,6500,0,0.0,0,0,0.0,gate-associated-heavy,gate-heavy
+profile_multiply_n13,t0,multiply_n13,13,43,40,6,5200,1020,0.1639871382636656,1200,2220,0.35691318327974275,gate-associated-heavy,gate-heavy
+profile_bv_n14,t0,bv_n14,14,17,13,3,1600,510,0.24170616113744076,300,810,0.38388625592417064,gate-associated-heavy,gate-heavy
+profile_multiplier_n15,t0,multiplier_n15,15,256,246,28,29700,4760,0.13813116656993615,5100,9860,0.2861288450377249,gate-associated-heavy,gate-heavy
+profile_qec9xz_n17,t0,qec9xz_n17,17,16,32,9,5900,1530,0.20592193808882908,2700,4230,0.5693135935397039,transport-associated-heavy,gate-heavy
+profile_bigadder_n18,t0,bigadder_n18,18,153,130,10,15700,1700,0.09770114942528736,2700,4400,0.25287356321839083,gate-associated-heavy,gate-heavy

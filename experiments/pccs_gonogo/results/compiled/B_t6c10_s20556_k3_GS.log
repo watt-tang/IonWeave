@@ -1,0 +1,330 @@
+gate order [163, 162, 164, 165, 166, 167, 168, 170, 171, 174, 198, 175, 178, 179, 169, 172, 173, 176, 200, 177, 180, 182, 183, 186, 199, 187, 190, 191, 181, 184, 185, 188, 201, 189, 192, 193, 194, 195, 196, 197, 130, 132, 134, 137, 143, 140, 144, 151, 148, 154, 131, 135, 138, 141, 156, 145, 149, 158, 152, 160, 133, 136, 139, 146, 142, 147, 153, 150, 155, 157, 159, 161, 6, 8, 5, 4, 3, 2, 1, 0, 7, 9, 10, 11, 12, 14, 16, 17, 18, 19, 22, 23, 24, 25, 26, 29, 30, 31, 32, 33, 36, 37, 39, 41, 43, 46, 50, 53, 55, 57, 59, 64, 67, 69, 71, 73, 78, 80, 83, 85, 87, 89, 91, 75, 77, 61, 63, 47, 51, 34, 35, 38, 40, 42, 44, 45, 48, 49, 52, 27, 28, 54, 56, 58, 60, 62, 65, 66, 68, 20, 21, 70, 72, 74, 76, 79, 81, 82, 84, 13, 15, 86, 88, 90, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129]
+gate [38, 44] traps 3, 4 th 6
+0 gate ions [38, 44] traps 3 4
+1 gate ions [44, 41] traps 4 4
+2 gate ions [38, 44] traps 3 4
+3 gate ions [44, 41] traps 4 4
+4 gate ions [38, 41] traps 3 4
+5 gate ions [38, 41] traps 3 4
+breaking from ion1 n 13 n_prev 5
+ion1_trap1 0 ion2_trap2 2
+ion1 move score 6 ion2 move score 0
+MOV [38] T3 (9) --> T4 (9)
+gate [45, 51] traps 4, 5 th 6
+0 gate ions [45, 51] traps 4 5
+breaking from ion2 n 8 n_prev 0
+ion1_trap1 0 ion2_trap2 0
+ion1 move score 1 ion2 move score 0
+MOV [45] T4 (10) --> T5 (3)
+gate [46, 51] traps 4, 5 th 6
+0 gate ions [46, 51] traps 4 5
+ion1_trap1 0 ion2_trap2 0
+ion1 move score 1 ion2 move score 0
+MOV [46] T4 (9) --> T5 (4)
+gate [47, 52] traps 4, 5 th 6
+0 gate ions [47, 52] traps 4 5
+breaking from ion2 n 8 n_prev 0
+ion1_trap1 0 ion2_trap2 0
+ion1 move score 1 ion2 move score 0
+MOV [47] T4 (8) --> T5 (5)
+gate [40, 50] traps 4, 5 th 6
+0 gate ions [40, 50] traps 4 5
+breaking from ion2 n 8 n_prev 0
+ion1_trap1 0 ion2_trap2 0
+ion1 move score 1 ion2 move score 0
+MOV [40] T4 (7) --> T5 (6)
+gate [48, 52] traps 4, 5 th 6
+0 gate ions [48, 52] traps 4 5
+ion1_trap1 0 ion2_trap2 0
+ion1 move score 1 ion2 move score 0
+MOV [48] T4 (6) --> T5 (7)
+gate [43, 50] traps 4, 5 th 6
+0 gate ions [43, 50] traps 4 5
+1 gate ions [50, 40] traps 5 5
+2 gate ions [43, 50] traps 4 5
+3 gate ions [43, 40] traps 4 5
+4 gate ions [43, 40] traps 4 5
+ion1_trap1 0 ion2_trap2 1
+ion1 move score 5 ion2 move score 0
+MOV [43] T4 (5) --> T5 (8)
+gate [23, 32] traps 2, 3 th 6
+0 gate ions [23, 32] traps 2 3
+1 gate ions [23, 37] traps 2 3
+2 gate ions [32, 24] traps 3 2
+breaking from ion1 n 26 n_prev 2
+ion1_trap1 0 ion2_trap2 0
+ion1 move score 2 ion2 move score 1
+MOV [23] T2 (9) --> T3 (8)
+gate [24, 32] traps 2, 3 th 6
+0 gate ions [24, 32] traps 2 3
+1 gate ions [24, 33] traps 2 3
+2 gate ions [24, 37] traps 2 3
+breaking from ion1 n 25 n_prev 2
+ion1_trap1 0 ion2_trap2 0
+ion1 move score 3 ion2 move score 0
+MOV [24] T2 (8) --> T3 (9)
+gate [25, 33] traps 2, 3 th 6
+0 gate ions [25, 33] traps 2 3
+1 gate ions [25, 37] traps 2 3
+breaking from ion1 n 23 n_prev 1
+ion1_trap1 0 ion2_trap2 0
+ion1 move score 2 ion2 move score 0
+managing deadlock
+gate [26, 34] traps 2, 3 th 6
+2 gate ions [26, 20] traps 2 2
+3 gate ions [26, 27] traps 2 2
+4 gate ions [26, 28] traps 2 2
+5 gate ions [26, 34] traps 2 3
+6 gate ions [26, 37] traps 2 3
+7 gate ions [34, 27] traps 3 2
+ion1_trap1 3 ion2_trap2 0
+ion1 move score 2 ion2 move score 4
+gate [20, 30] traps 2, 3 th 6
+2 gate ions [20, 26] traps 2 2
+breaking from ion1 n 12 n_prev 2
+ion1_trap1 1 ion2_trap2 0
+ion1 move score 0 ion2 move score 1
+gate [27, 34] traps 2, 3 th 6
+3 gate ions [27, 26] traps 2 2
+5 gate ions [34, 26] traps 3 2
+7 gate ions [27, 34] traps 2 3
+8 gate ions [27, 35] traps 2 3
+9 gate ions [27, 37] traps 2 3
+ion1_trap1 1 ion2_trap2 0
+ion1 move score 3 ion2 move score 2
+gate [20, 36] traps 2, 3 th 6
+2 gate ions [20, 26] traps 2 2
+breaking from ion1 n 12 n_prev 2
+ion1_trap1 1 ion2_trap2 0
+ion1 move score 0 ion2 move score 1
+gate [21, 30] traps 2, 3 th 6
+breaking from ion1 n 12 n_prev 0
+ion1_trap1 0 ion2_trap2 0
+ion1 move score 0 ion2 move score 0
+gate [25, 33] traps 2, 3 th 6
+0 gate ions [25, 33] traps 2 3
+1 gate ions [25, 37] traps 2 2
+breaking from ion1 n 23 n_prev 1
+ion1_trap1 1 ion2_trap2 0
+ion1 move score 1 ion2 move score 1
+MOV [33] T3 (9) --> T2 (8)
+gate [26, 34] traps 2, 3 th 6
+0 gate ions [26, 34] traps 2 3
+1 gate ions [26, 37] traps 2 2
+2 gate ions [34, 27] traps 3 2
+ion1_trap1 1 ion2_trap2 0
+ion1 move score 1 ion2 move score 2
+MOV [34] T3 (8) --> T2 (9)
+gate [27, 35] traps 2, 3 th 6
+0 gate ions [27, 35] traps 2 3
+1 gate ions [27, 37] traps 2 2
+2 gate ions [35, 28] traps 3 2
+ion1_trap1 1 ion2_trap2 0
+ion1 move score 1 ion2 move score 2
+managing deadlock
+gate [20, 30] traps 2, 3 th 6
+4 gate ions [20, 21] traps 2 2
+5 gate ions [20, 22] traps 2 2
+6 gate ions [20, 30] traps 2 3
+7 gate ions [20, 36] traps 2 3
+8 gate ions [30, 21] traps 3 2
+ion1_trap1 2 ion2_trap2 0
+ion1 move score 2 ion2 move score 3
+gate [20, 36] traps 2, 3 th 6
+4 gate ions [20, 21] traps 2 2
+5 gate ions [20, 22] traps 2 2
+6 gate ions [20, 30] traps 2 3
+7 gate ions [20, 36] traps 2 3
+10 gate ions [36, 21] traps 3 2
+12 gate ions [36, 22] traps 3 2
+13 gate ions [36, 23] traps 3 3
+14 gate ions [36, 24] traps 3 3
+15 gate ions [36, 25] traps 3 2
+ion1_trap1 2 ion2_trap2 2
+ion1 move score 4 ion2 move score 5
+gate [21, 30] traps 2, 3 th 6
+4 gate ions [21, 20] traps 2 2
+6 gate ions [30, 20] traps 3 2
+8 gate ions [21, 30] traps 2 3
+9 gate ions [21, 31] traps 2 3
+10 gate ions [21, 36] traps 2 3
+ion1_trap1 1 ion2_trap2 0
+ion1 move score 3 ion2 move score 2
+gate [27, 35] traps 2, 3 th 6
+0 gate ions [27, 35] traps 2 3
+1 gate ions [27, 37] traps 2 2
+2 gate ions [35, 28] traps 3 2
+ion1_trap1 1 ion2_trap2 0
+ion1 move score 1 ion2 move score 2
+MOV [35] T3 (8) --> T2 (9)
+gate [20, 21] traps 2, 3 th 6
+0 gate ions [20, 21] traps 2 3
+1 gate ions [20, 22] traps 2 2
+2 gate ions [20, 30] traps 2 3
+3 gate ions [20, 36] traps 2 3
+4 gate ions [21, 30] traps 3 3
+5 gate ions [21, 31] traps 3 3
+6 gate ions [21, 36] traps 3 3
+ion1_trap1 1 ion2_trap2 3
+ion1 move score 6 ion2 move score 1
+MOV [20] T2 (10) --> T3 (7)
+gate [20, 22] traps 3, 2 th 6
+0 gate ions [20, 22] traps 3 2
+1 gate ions [20, 30] traps 3 3
+2 gate ions [20, 36] traps 3 3
+6 gate ions [22, 31] traps 2 3
+7 gate ions [22, 36] traps 2 3
+ion1_trap1 2 ion2_trap2 0
+ion1 move score 1 ion2 move score 4
+MOV [22] T2 (9) --> T3 (8)
+gate [25, 36] traps 2, 3 th 6
+0 gate ions [25, 36] traps 2 3
+ion1_trap1 0 ion2_trap2 0
+ion1 move score 1 ion2 move score 0
+MOV [25] T2 (8) --> T3 (9)
+gate [7, 16] traps 0, 1 th 6
+0 gate ions [7, 16] traps 0 1
+breaking from ion1 n 44 n_prev 0
+ion1_trap1 0 ion2_trap2 0
+ion1 move score 1 ion2 move score 0
+MOV [7] T0 (9) --> T1 (9)
+gate [6, 15] traps 0, 1 th 6
+0 gate ions [6, 15] traps 0 1
+breaking from ion1 n 38 n_prev 0
+ion1_trap1 0 ion2_trap2 0
+ion1 move score 1 ion2 move score 0
+managing deadlock
+gate [6, 15] traps 0, 1 th 6
+0 gate ions [6, 15] traps 0 1
+breaking from ion1 n 38 n_prev 0
+ion1_trap1 0 ion2_trap2 0
+ion1 move score 1 ion2 move score 0
+MOV [6] T0 (9) --> T1 (9)
+gate [5, 14] traps 0, 1 th 6
+0 gate ions [5, 14] traps 0 1
+breaking from ion1 n 32 n_prev 0
+ion1_trap1 0 ion2_trap2 0
+ion1 move score 1 ion2 move score 0
+managing deadlock
+gate [4, 13] traps 0, 1 th 6
+0 gate ions [4, 13] traps 0 1
+breaking from ion1 n 26 n_prev 0
+ion1_trap1 0 ion2_trap2 0
+ion1 move score 1 ion2 move score 0
+MOV [4] T0 (9) --> T1 (9)
+gate [3, 12] traps 0, 1 th 6
+0 gate ions [3, 12] traps 0 1
+breaking from ion1 n 19 n_prev 0
+ion1_trap1 0 ion2_trap2 0
+ion1 move score 1 ion2 move score 0
+managing deadlock
+gate [2, 11] traps 0, 1 th 6
+0 gate ions [2, 11] traps 0 1
+breaking from ion1 n 13 n_prev 0
+ion1_trap1 0 ion2_trap2 0
+ion1 move score 1 ion2 move score 0
+MOV [2] T0 (9) --> T1 (9)
+gate [1, 10] traps 0, 1 th 6
+0 gate ions [1, 10] traps 0 1
+breaking from ion1 n 7 n_prev 0
+ion1_trap1 0 ion2_trap2 0
+ion1 move score 1 ion2 move score 0
+managing deadlock
+gate [1, 10] traps 0, 1 th 6
+0 gate ions [1, 10] traps 0 1
+breaking from ion1 n 7 n_prev 0
+ion1_trap1 0 ion2_trap2 0
+ion1 move score 1 ion2 move score 0
+MOV [1] T0 (9) --> T1 (9)
+gate [1, 0] traps 1, 0 th 6
+0 gate ions [1, 0] traps 1 0
+1 gate ions [1, 10] traps 1 1
+2 gate ions [1, 0] traps 1 0
+3 gate ions [1, 10] traps 1 1
+4 gate ions [1, 0] traps 1 0
+5 gate ions [1, 2] traps 1 0
+7 gate ions [1, 2] traps 1 0
+9 gate ions [1, 2] traps 1 0
+breaking from ion1 n 54 n_prev 9
+ion1_trap1 2 ion2_trap2 0
+ion1 move score 6 ion2 move score 2
+MOV [1] T1 (10) --> T0 (8)
+gate [10, 1] traps 1, 0 th 6
+0 gate ions [10, 1] traps 1 0
+1 gate ions [1, 0] traps 0 0
+2 gate ions [10, 1] traps 1 0
+3 gate ions [1, 0] traps 0 0
+4 gate ions [1, 2] traps 0 0
+6 gate ions [1, 2] traps 0 0
+8 gate ions [1, 2] traps 0 0
+breaking from ion2 n 53 n_prev 8
+ion1_trap1 0 ion2_trap2 5
+ion1 move score 7 ion2 move score 0
+MOV [10] T1 (9) --> T0 (9)
+gate [11, 2] traps 1, 0 th 6
+0 gate ions [11, 2] traps 1 0
+1 gate ions [2, 1] traps 0 0
+2 gate ions [11, 2] traps 1 0
+3 gate ions [2, 1] traps 0 0
+4 gate ions [2, 3] traps 0 0
+6 gate ions [2, 3] traps 0 0
+8 gate ions [2, 3] traps 0 0
+breaking from ion2 n 38 n_prev 8
+ion1_trap1 0 ion2_trap2 5
+ion1 move score 7 ion2 move score 0
+managing deadlock
+gate [11, 2] traps 1, 0 th 6
+0 gate ions [11, 2] traps 1 0
+1 gate ions [2, 1] traps 0 0
+2 gate ions [11, 2] traps 1 0
+3 gate ions [2, 1] traps 0 0
+4 gate ions [2, 3] traps 0 0
+6 gate ions [2, 3] traps 0 0
+8 gate ions [2, 3] traps 0 0
+breaking from ion2 n 38 n_prev 8
+ion1_trap1 0 ion2_trap2 5
+ion1 move score 7 ion2 move score 0
+MOV [11] T1 (9) --> T0 (9)
+gate [3, 18] traps 0, 1 th 6
+0 gate ions [3, 18] traps 0 1
+1 gate ions [18, 4] traps 1 1
+3 gate ions [18, 4] traps 1 1
+5 gate ions [18, 4] traps 1 1
+breaking from ion2 n 27 n_prev 5
+ion1_trap1 0 ion2_trap2 3
+ion1 move score 4 ion2 move score 0
+MOV [3] T0 (10) --> T1 (8)
+gate [14, 5] traps 0, 1 th 6
+0 gate ions [14, 5] traps 0 1
+1 gate ions [5, 4] traps 1 1
+2 gate ions [14, 5] traps 0 1
+3 gate ions [5, 4] traps 1 1
+4 gate ions [5, 6] traps 1 1
+6 gate ions [5, 6] traps 1 1
+8 gate ions [5, 6] traps 1 1
+breaking from ion2 n 16 n_prev 8
+ion1_trap1 0 ion2_trap2 5
+ion1 move score 7 ion2 move score 0
+MOV [14] T0 (9) --> T1 (9)
+gate [12, 3] traps 0, 1 th 6
+0 gate ions [12, 3] traps 0 1
+1 gate ions [3, 2] traps 1 0
+2 gate ions [12, 3] traps 0 1
+3 gate ions [3, 2] traps 1 0
+4 gate ions [12, 2] traps 0 0
+5 gate ions [12, 2] traps 0 0
+6 gate ions [3, 2] traps 1 0
+7 gate ions [12, 2] traps 0 0
+ion1_trap1 3 ion2_trap2 0
+ion1 move score 2 ion2 move score 6
+MOV [3] T1 (10) --> T0 (8)
+gate [7, 17] traps 1, 0 th 6
+0 gate ions [7, 17] traps 1 0
+1 gate ions [7, 16] traps 1 1
+2 gate ions [7, 6] traps 1 1
+3 gate ions [7, 16] traps 1 1
+4 gate ions [7, 6] traps 1 1
+7 gate ions [7, 6] traps 1 1
+ion1_trap1 5 ion2_trap2 0
+ion1 move score 1 ion2 move score 5
+MOV [17] T0 (9) --> T1 (9)

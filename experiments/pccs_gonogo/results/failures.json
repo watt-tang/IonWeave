@@ -1,0 +1,290 @@
+[
+  {
+    "case": "B_t2c10_s20554_k2_GG",
+    "error": "infeasible co-resident width 28 > 18 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c10_s20554_k2_GS",
+    "error": "infeasible co-resident width 31 > 18 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c10_s20554_k2_SS",
+    "error": "infeasible co-resident width 34 > 18 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c10_s20554_k2_random",
+    "error": "infeasible co-resident width 23 > 18 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c10_s20554_k3_GG",
+    "error": "infeasible co-resident width 39 > 18 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c10_s20554_k3_GS",
+    "error": "infeasible co-resident width 44 > 18 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c10_s20554_k3_SS",
+    "error": "infeasible co-resident width 51 > 18 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c10_s20554_k3_random",
+    "error": "infeasible co-resident width 21 > 18 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c10_s20555_k2_GG",
+    "error": "infeasible co-resident width 28 > 18 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c10_s20555_k2_GS",
+    "error": "infeasible co-resident width 27 > 18 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c10_s20555_k2_SS",
+    "error": "infeasible co-resident width 34 > 18 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c10_s20555_k3_GG",
+    "error": "infeasible co-resident width 45 > 18 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c10_s20555_k3_GS",
+    "error": "infeasible co-resident width 37 > 18 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c10_s20555_k3_SS",
+    "error": "infeasible co-resident width 51 > 18 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c10_s20555_k3_random",
+    "error": "infeasible co-resident width 24 > 18 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c10_s20556_k2_GG",
+    "error": "infeasible co-resident width 31 > 18 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c10_s20556_k2_GS",
+    "error": "infeasible co-resident width 32 > 18 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c10_s20556_k2_SS",
+    "error": "infeasible co-resident width 34 > 18 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c10_s20556_k3_GG",
+    "error": "infeasible co-resident width 33 > 18 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c10_s20556_k3_GS",
+    "error": "infeasible co-resident width 48 > 18 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c10_s20556_k3_SS",
+    "error": "infeasible co-resident width 51 > 18 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c10_s20556_k3_random",
+    "error": "infeasible co-resident width 38 > 18 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c12_s20554_k2_GG",
+    "error": "infeasible co-resident width 28 > 22 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c12_s20554_k2_GS",
+    "error": "infeasible co-resident width 31 > 22 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c12_s20554_k2_SS",
+    "error": "infeasible co-resident width 34 > 22 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c12_s20554_k2_random",
+    "error": "infeasible co-resident width 23 > 22 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c12_s20554_k3_GG",
+    "error": "infeasible co-resident width 39 > 22 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c12_s20554_k3_GS",
+    "error": "infeasible co-resident width 44 > 22 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c12_s20554_k3_SS",
+    "error": "infeasible co-resident width 51 > 22 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c12_s20555_k2_GG",
+    "error": "infeasible co-resident width 28 > 22 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c12_s20555_k2_GS",
+    "error": "infeasible co-resident width 27 > 22 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c12_s20555_k2_SS",
+    "error": "infeasible co-resident width 34 > 22 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c12_s20555_k3_GG",
+    "error": "infeasible co-resident width 45 > 22 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c12_s20555_k3_GS",
+    "error": "infeasible co-resident width 37 > 22 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c12_s20555_k3_SS",
+    "error": "infeasible co-resident width 51 > 22 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c12_s20555_k3_random",
+    "error": "infeasible co-resident width 24 > 22 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c12_s20556_k2_GG",
+    "error": "infeasible co-resident width 31 > 22 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c12_s20556_k2_GS",
+    "error": "infeasible co-resident width 32 > 22 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c12_s20556_k2_SS",
+    "error": "infeasible co-resident width 34 > 22 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c12_s20556_k3_GG",
+    "error": "infeasible co-resident width 33 > 22 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c12_s20556_k3_GS",
+    "error": "infeasible co-resident width 48 > 22 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c12_s20556_k3_SS",
+    "error": "infeasible co-resident width 51 > 22 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t2c12_s20556_k3_random",
+    "error": "infeasible co-resident width 38 > 22 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t3c10_s20554_k2_GG",
+    "error": "infeasible co-resident width 28 > 27 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t3c10_s20554_k2_GS",
+    "error": "infeasible co-resident width 31 > 27 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t3c10_s20554_k2_SS",
+    "error": "infeasible co-resident width 34 > 27 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t3c10_s20554_k3_GG",
+    "error": "infeasible co-resident width 39 > 27 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t3c10_s20554_k3_GS",
+    "error": "infeasible co-resident width 44 > 27 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t3c10_s20554_k3_SS",
+    "error": "infeasible co-resident width 51 > 27 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t3c10_s20555_k2_GG",
+    "error": "infeasible co-resident width 28 > 27 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t3c10_s20555_k2_SS",
+    "error": "infeasible co-resident width 34 > 27 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t3c10_s20555_k3_GG",
+    "error": "infeasible co-resident width 45 > 27 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t3c10_s20555_k3_GS",
+    "error": "infeasible co-resident width 37 > 27 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t3c10_s20555_k3_SS",
+    "error": "infeasible co-resident width 51 > 27 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t3c10_s20556_k2_GG",
+    "error": "infeasible co-resident width 31 > 27 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t3c10_s20556_k2_GS",
+    "error": "infeasible co-resident width 32 > 27 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t3c10_s20556_k2_SS",
+    "error": "infeasible co-resident width 34 > 27 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t3c10_s20556_k3_GG",
+    "error": "infeasible co-resident width 33 > 27 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t3c10_s20556_k3_GS",
+    "error": "infeasible co-resident width 48 > 27 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t3c10_s20556_k3_SS",
+    "error": "infeasible co-resident width 51 > 27 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t3c10_s20556_k3_random",
+    "error": "infeasible co-resident width 38 > 27 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t4c10_s20554_k3_GG",
+    "error": "infeasible co-resident width 39 > 36 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t4c10_s20554_k3_GS",
+    "error": "infeasible co-resident width 44 > 36 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t4c10_s20554_k3_SS",
+    "error": "infeasible co-resident width 51 > 36 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t4c10_s20555_k3_GG",
+    "error": "infeasible co-resident width 45 > 36 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t4c10_s20555_k3_GS",
+    "error": "infeasible co-resident width 37 > 36 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t4c10_s20555_k3_SS",
+    "error": "infeasible co-resident width 51 > 36 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t4c10_s20556_k2_GS",
+    "error": "AssertionError(('trap_capacity', 2))"
+  },
+  {
+    "case": "B_t4c10_s20556_k3_GS",
+    "error": "infeasible co-resident width 48 > 36 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t4c10_s20556_k3_SS",
+    "error": "infeasible co-resident width 51 > 36 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t4c10_s20556_k3_random",
+    "error": "infeasible co-resident width 38 > 36 (one explicit transport vacancy per trap)"
+  },
+  {
+    "case": "B_t6c10_s20556_k2_GS",
+    "error": "AssertionError(('trap_capacity', 2))"
+  }
+]

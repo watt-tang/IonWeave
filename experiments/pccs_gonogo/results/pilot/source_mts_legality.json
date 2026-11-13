@@ -1,0 +1,118 @@
+[
+  {
+    "case": "B_t4c10_s20556_k2_SS",
+    "source_mts_trace_legality": "AssertionError(('trap_capacity', 1))"
+  },
+  {
+    "case": "B_t4c10_s20554_k2_GS",
+    "source_mts_trace_legality": "AssertionError(('trap_capacity', 1))"
+  },
+  {
+    "case": "B_t4c10_s20554_k2_GG",
+    "source_mts_trace_legality": "valid"
+  },
+  {
+    "case": "B_t3c10_s20554_k2_random",
+    "source_mts_trace_legality": "valid"
+  },
+  {
+    "case": "B_t4c10_s20556_k2_GG",
+    "source_mts_trace_legality": "AssertionError(('trap_capacity', 1))"
+  },
+  {
+    "case": "B_t4c10_s20554_k2_random",
+    "source_mts_trace_legality": "valid"
+  },
+  {
+    "case": "B_t2c12_s20555_k2_random",
+    "source_mts_trace_legality": "valid"
+  },
+  {
+    "case": "B_t3c10_s20556_k2_random",
+    "source_mts_trace_legality": "valid"
+  },
+  {
+    "case": "B_t4c10_s20555_k2_GS",
+    "source_mts_trace_legality": "valid"
+  },
+  {
+    "case": "B_t3c10_s20555_k2_GG",
+    "source_mts_trace_legality": "valid"
+  },
+  {
+    "case": "B_t3c10_s20555_k2_GS",
+    "source_mts_trace_legality": "valid"
+  },
+  {
+    "case": "B_t2c10_s20556_k2_random",
+    "source_mts_trace_legality": "valid"
+  },
+  {
+    "case": "B_t3c10_s20554_k2_GG",
+    "source_mts_trace_legality": "AssertionError(('trap_capacity', 1))"
+  },
+  {
+    "case": "B_t2c10_s20555_k2_random",
+    "source_mts_trace_legality": "valid"
+  },
+  {
+    "case": "B_t4c10_s20556_k3_GG",
+    "source_mts_trace_legality": "AssertionError(('trap_capacity', 1))"
+  },
+  {
+    "case": "B_t4c10_s20555_k3_GS",
+    "source_mts_trace_legality": "valid"
+  },
+  {
+    "case": "B_t4c10_s20555_k3_random",
+    "source_mts_trace_legality": "AssertionError(('trap_capacity', 1))"
+  },
+  {
+    "case": "B_t4c10_s20554_k3_random",
+    "source_mts_trace_legality": "valid"
+  },
+  {
+    "case": "B_t3c10_s20554_k3_random",
+    "source_mts_trace_legality": "valid"
+  },
+  {
+    "case": "B_t4c10_s20555_k2_random",
+    "source_mts_trace_legality": "valid"
+  },
+  {
+    "case": "B_t3c10_s20555_k2_random",
+    "source_mts_trace_legality": "valid"
+  },
+  {
+    "case": "B_t2c12_s20554_k3_random",
+    "source_mts_trace_legality": "valid"
+  },
+  {
+    "case": "B_t2c12_s20556_k2_random",
+    "source_mts_trace_legality": "valid"
+  },
+  {
+    "case": "B_t4c10_s20555_k2_SS",
+    "source_mts_trace_legality": "AssertionError(('trap_capacity', 1))"
+  },
+  {
+    "case": "B_t4c10_s20556_k2_random",
+    "source_mts_trace_legality": "valid"
+  },
+  {
+    "case": "B_t4c10_s20554_k2_SS",
+    "source_mts_trace_legality": "AssertionError(('trap_capacity', 1))"
+  },
+  {
+    "case": "B_t4c10_s20555_k2_GG",
+    "source_mts_trace_legality": "valid"
+  },
+  {
+    "case": "B_t4c10_s20556_k2_GS",
+    "source_mts_trace_legality": "AssertionError(('trap_capacity', 1))"
+  },
+  {
+    "case": "B_t3c10_s20555_k3_random",
+    "source_mts_trace_legality": "AssertionError(('trap_capacity', 1))"
+  }
+]

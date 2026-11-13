@@ -1,0 +1,31 @@
+{
+  "scope": "No calibrated primary hardware numeric results; historical model and explicitly hypothetical sensitivities only.",
+  "source_sha256": {
+    "scripts/run_mts_physical.py": "32d27ddc3895b7692cbad9cdf4767bd016ccd8c76f05ba8273d96402d9cc4191",
+    "circpack/schedulers.py": "7306236dcc485ca6d393ef074a85c426127a134f5ba5e69cddb7a2524cef6170",
+    "results/native_compilation/compiled_cx.json": "6c4a4c548ff74b3f0d7353d844c40663339fba8bc2b1477a497a7d6a9745ae9a",
+    "/root/projects/external/MTS-QCCD-Compiler/mts/ejf_schedule.py": "2c07bb078731c642243edd8ad9f4befe371ece37b1efc87a5f0a0d252f9b6436",
+    "/root/projects/external/MTS-QCCD-Compiler/mts/machine.py": "08acba7bfd652504f13cd41ab192107780fb4c72e5daf543eab9ebecd8a867e2",
+    "/root/projects/external/MTS-QCCD-Compiler/mts/schedule.py": "073d75e600f3fad96d73532e35c6f12672071628d22a947c39351dcf6a99c441"
+  },
+  "references": [
+    "https://arxiv.org/pdf/2512.20554v2",
+    "https://arxiv.org/pdf/2004.04706",
+    "https://arxiv.org/pdf/2003.01293",
+    "https://arxiv.org/html/2305.03828v2"
+  ],
+  "physical_parameters": "PARAMETER_SOURCES.md",
+  "primary_hardware": {
+    "status": "unavailable",
+    "missing": [
+      "device-specific topology and coolant occupancy",
+      "gate/transport overlap matrix",
+      "laser controller concurrency",
+      "waveform and junction schedules",
+      "1Q, measurement, reset and cooling events and latency calibration"
+    ]
+  },
+  "python": "Python 3.10.12",
+  "dependencies": "requirements-physical.lock",
+  "comm_cap": 0
+}

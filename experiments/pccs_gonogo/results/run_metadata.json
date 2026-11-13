@@ -1,0 +1,26 @@
+{
+  "seeds_A": [
+    20554,
+    20555,
+    20556,
+    20557,
+    20558
+  ],
+  "seeds_BC": [
+    20554,
+    20555,
+    20556
+  ],
+  "scope": "legacy CX+transport model; no complete hardware primary numeric result",
+  "source_commit": "47ce6bf80cf5988c55b388627703e8ccc401fda3",
+  "physical_rows": 304,
+  "profiles": 438,
+  "failures": 72,
+  "policies": [
+    "CircPack order + common legalizer",
+    "resource-ready shortest-operation greedy",
+    "phase footprint priority + <=2 phase-boundary shift candidates per tenant"
+  ],
+  "units": "microseconds from original MTS event durations",
+  "comm_cap": 0
+}

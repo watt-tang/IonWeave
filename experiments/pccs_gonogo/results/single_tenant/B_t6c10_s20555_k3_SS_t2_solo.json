@@ -1,0 +1,3424 @@
+{
+  "tag": "B_t6c10_s20555_k3_SS_t2_solo",
+  "scope": "CX+transport frozen-route legacy QCCD model",
+  "traps": 6,
+  "capacity": 10,
+  "comm_cap": 0,
+  "initial_map": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [
+      37,
+      38
+    ],
+    "4": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+    ],
+    "5": [
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ]
+  },
+  "jobs": [
+    {
+      "id": "t2",
+      "name": "qec9xz_n17",
+      "mapping": [
+        37,
+        38,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": 0,
+      "tenant": "t2",
+      "operation": "Split",
+      "duration_us": 380,
+      "original_start_us": 0,
+      "original_end_us": 380,
+      "ions": [
+        37
+      ],
+      "touched_ions": [
+        37,
+        38
+      ],
+      "info": {
+        "ions": [
+          37
+        ],
+        "trap": 3,
+        "seg": 6,
+        "swap_cnt": 1,
+        "swap_hops": 1,
+        "ion_hops": 0,
+        "i1": 37,
+        "i2": 38,
+        "embedded_gate_swap_us": 300
+      },
+      "resources": [
+        "trap:3",
+        "segment:6"
+      ],
+      "depends": [],
+      "resource_phases": [
+        {
+          "kind": "embedded_GateSwap",
+          "duration_us": 300,
+          "resources": [
+            "trap:3",
+            "gate_zone:3"
+          ]
+        },
+        {
+          "kind": "Split",
+          "duration_us": 80,
+          "resources": [
+            "trap:3",
+            "segment:6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "tenant": "t2",
+      "operation": "Move",
+      "duration_us": 10,
+      "original_start_us": 380,
+      "original_end_us": 390,
+      "ions": [
+        37
+      ],
+      "touched_ions": [
+        37
+      ],
+      "info": {
+        "ions": [
+          37
+        ],
+        "source_seg": 6,
+        "dest_seg": 7,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "segment:6",
+        "segment:7",
+        "junction:3"
+      ],
+      "depends": [
+        0
+      ],
+      "resource_phases": [
+        {
+          "kind": "Move",
+          "duration_us": 10,
+          "resources": [
+            "segment:6",
+            "segment:7",
+            "junction:3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tenant": "t2",
+      "operation": "Merge",
+      "duration_us": 80,
+      "original_start_us": 390,
+      "original_end_us": 470,
+      "ions": [
+        37
+      ],
+      "touched_ions": [
+        37
+      ],
+      "info": {
+        "ions": [
+          37
+        ],
+        "trap": 4,
+        "seg": 7,
+        "swap_cnt": 0,
+        "swap_hops": 0,
+        "ion_hops": 0,
+        "i1": 0,
+        "i2": 0,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:4",
+        "segment:7"
+      ],
+      "depends": [
+        1
+      ],
+      "resource_phases": [
+        {
+          "kind": "Merge",
+          "duration_us": 80,
+          "resources": [
+            "trap:4",
+            "segment:7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 470,
+      "original_end_us": 570,
+      "ions": [
+        37,
+        41
+      ],
+      "touched_ions": [
+        37,
+        41
+      ],
+      "info": {
+        "ions": [
+          37,
+          41
+        ],
+        "trap": 4,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:4",
+        "gate_zone:4"
+      ],
+      "depends": [
+        2
+      ],
+      "source_cx_id": 0,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:4",
+            "gate_zone:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 570,
+      "original_end_us": 670,
+      "ions": [
+        41,
+        42
+      ],
+      "touched_ions": [
+        41,
+        42
+      ],
+      "info": {
+        "ions": [
+          41,
+          42
+        ],
+        "trap": 4,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:4",
+        "gate_zone:4"
+      ],
+      "depends": [
+        3
+      ],
+      "source_cx_id": 2,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:4",
+            "gate_zone:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 670,
+      "original_end_us": 770,
+      "ions": [
+        41,
+        43
+      ],
+      "touched_ions": [
+        41,
+        43
+      ],
+      "info": {
+        "ions": [
+          41,
+          43
+        ],
+        "trap": 4,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:4",
+        "gate_zone:4"
+      ],
+      "depends": [
+        4
+      ],
+      "source_cx_id": 4,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:4",
+            "gate_zone:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tenant": "t2",
+      "operation": "Split",
+      "duration_us": 380,
+      "original_start_us": 770,
+      "original_end_us": 1150,
+      "ions": [
+        41
+      ],
+      "touched_ions": [
+        41,
+        48
+      ],
+      "info": {
+        "ions": [
+          41
+        ],
+        "trap": 4,
+        "seg": 8,
+        "swap_cnt": 1,
+        "swap_hops": 7,
+        "ion_hops": 0,
+        "i1": 41,
+        "i2": 48,
+        "embedded_gate_swap_us": 300
+      },
+      "resources": [
+        "trap:4",
+        "segment:8"
+      ],
+      "depends": [
+        2,
+        5
+      ],
+      "resource_phases": [
+        {
+          "kind": "embedded_GateSwap",
+          "duration_us": 300,
+          "resources": [
+            "trap:4",
+            "gate_zone:4"
+          ]
+        },
+        {
+          "kind": "Split",
+          "duration_us": 80,
+          "resources": [
+            "trap:4",
+            "segment:8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "tenant": "t2",
+      "operation": "Move",
+      "duration_us": 10,
+      "original_start_us": 1150,
+      "original_end_us": 1160,
+      "ions": [
+        41
+      ],
+      "touched_ions": [
+        41
+      ],
+      "info": {
+        "ions": [
+          41
+        ],
+        "source_seg": 8,
+        "dest_seg": 9,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "segment:8",
+        "segment:9",
+        "junction:4"
+      ],
+      "depends": [
+        6
+      ],
+      "resource_phases": [
+        {
+          "kind": "Move",
+          "duration_us": 10,
+          "resources": [
+            "segment:8",
+            "segment:9",
+            "junction:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "tenant": "t2",
+      "operation": "Merge",
+      "duration_us": 80,
+      "original_start_us": 1160,
+      "original_end_us": 1240,
+      "ions": [
+        41
+      ],
+      "touched_ions": [
+        41
+      ],
+      "info": {
+        "ions": [
+          41
+        ],
+        "trap": 5,
+        "seg": 9,
+        "swap_cnt": 0,
+        "swap_hops": 0,
+        "ion_hops": 0,
+        "i1": 0,
+        "i2": 0,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:5",
+        "segment:9"
+      ],
+      "depends": [
+        7
+      ],
+      "resource_phases": [
+        {
+          "kind": "Merge",
+          "duration_us": 80,
+          "resources": [
+            "trap:5",
+            "segment:9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 1240,
+      "original_end_us": 1340,
+      "ions": [
+        41,
+        50
+      ],
+      "touched_ions": [
+        41,
+        50
+      ],
+      "info": {
+        "ions": [
+          41,
+          50
+        ],
+        "trap": 5,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:5",
+        "gate_zone:5"
+      ],
+      "depends": [
+        5,
+        8
+      ],
+      "source_cx_id": 7,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:5",
+            "gate_zone:5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 1340,
+      "original_end_us": 1440,
+      "ions": [
+        41,
+        55
+      ],
+      "touched_ions": [
+        41,
+        55
+      ],
+      "info": {
+        "ions": [
+          41,
+          55
+        ],
+        "trap": 5,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:5",
+        "gate_zone:5"
+      ],
+      "depends": [
+        9
+      ],
+      "source_cx_id": 13,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:5",
+            "gate_zone:5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "tenant": "t2",
+      "operation": "Split",
+      "duration_us": 380,
+      "original_start_us": 1340,
+      "original_end_us": 1720,
+      "ions": [
+        42
+      ],
+      "touched_ions": [
+        42,
+        47
+      ],
+      "info": {
+        "ions": [
+          42
+        ],
+        "trap": 4,
+        "seg": 8,
+        "swap_cnt": 1,
+        "swap_hops": 5,
+        "ion_hops": 0,
+        "i1": 42,
+        "i2": 47,
+        "embedded_gate_swap_us": 300
+      },
+      "resources": [
+        "trap:4",
+        "segment:8"
+      ],
+      "depends": [
+        4,
+        6,
+        7
+      ],
+      "resource_phases": [
+        {
+          "kind": "embedded_GateSwap",
+          "duration_us": 300,
+          "resources": [
+            "trap:4",
+            "gate_zone:4"
+          ]
+        },
+        {
+          "kind": "Split",
+          "duration_us": 80,
+          "resources": [
+            "trap:4",
+            "segment:8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "tenant": "t2",
+      "operation": "Move",
+      "duration_us": 10,
+      "original_start_us": 1720,
+      "original_end_us": 1730,
+      "ions": [
+        42
+      ],
+      "touched_ions": [
+        42
+      ],
+      "info": {
+        "ions": [
+          42
+        ],
+        "source_seg": 8,
+        "dest_seg": 9,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "segment:8",
+        "segment:9",
+        "junction:4"
+      ],
+      "depends": [
+        7,
+        8,
+        11
+      ],
+      "resource_phases": [
+        {
+          "kind": "Move",
+          "duration_us": 10,
+          "resources": [
+            "segment:8",
+            "segment:9",
+            "junction:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "tenant": "t2",
+      "operation": "Merge",
+      "duration_us": 80,
+      "original_start_us": 1730,
+      "original_end_us": 1810,
+      "ions": [
+        42
+      ],
+      "touched_ions": [
+        42
+      ],
+      "info": {
+        "ions": [
+          42
+        ],
+        "trap": 5,
+        "seg": 9,
+        "swap_cnt": 0,
+        "swap_hops": 0,
+        "ion_hops": 0,
+        "i1": 0,
+        "i2": 0,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:5",
+        "segment:9"
+      ],
+      "depends": [
+        8,
+        10,
+        12
+      ],
+      "resource_phases": [
+        {
+          "kind": "Merge",
+          "duration_us": 80,
+          "resources": [
+            "trap:5",
+            "segment:9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 1810,
+      "original_end_us": 1910,
+      "ions": [
+        42,
+        50
+      ],
+      "touched_ions": [
+        42,
+        50
+      ],
+      "info": {
+        "ions": [
+          42,
+          50
+        ],
+        "trap": 5,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:5",
+        "gate_zone:5"
+      ],
+      "depends": [
+        4,
+        9,
+        10,
+        13
+      ],
+      "source_cx_id": 10,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:5",
+            "gate_zone:5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 1910,
+      "original_end_us": 2010,
+      "ions": [
+        42,
+        51
+      ],
+      "touched_ions": [
+        42,
+        51
+      ],
+      "info": {
+        "ions": [
+          42,
+          51
+        ],
+        "trap": 5,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:5",
+        "gate_zone:5"
+      ],
+      "depends": [
+        14
+      ],
+      "source_cx_id": 14,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:5",
+            "gate_zone:5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 2010,
+      "original_end_us": 2110,
+      "ions": [
+        42,
+        55
+      ],
+      "touched_ions": [
+        42,
+        55
+      ],
+      "info": {
+        "ions": [
+          42,
+          55
+        ],
+        "trap": 5,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:5",
+        "gate_zone:5"
+      ],
+      "depends": [
+        10,
+        15
+      ],
+      "source_cx_id": 21,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:5",
+            "gate_zone:5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "tenant": "t2",
+      "operation": "Split",
+      "duration_us": 380,
+      "original_start_us": 2010,
+      "original_end_us": 2390,
+      "ions": [
+        43
+      ],
+      "touched_ions": [
+        43,
+        46
+      ],
+      "info": {
+        "ions": [
+          43
+        ],
+        "trap": 4,
+        "seg": 8,
+        "swap_cnt": 1,
+        "swap_hops": 3,
+        "ion_hops": 0,
+        "i1": 43,
+        "i2": 46,
+        "embedded_gate_swap_us": 300
+      },
+      "resources": [
+        "trap:4",
+        "segment:8"
+      ],
+      "depends": [
+        5,
+        11,
+        12
+      ],
+      "resource_phases": [
+        {
+          "kind": "embedded_GateSwap",
+          "duration_us": 300,
+          "resources": [
+            "trap:4",
+            "gate_zone:4"
+          ]
+        },
+        {
+          "kind": "Split",
+          "duration_us": 80,
+          "resources": [
+            "trap:4",
+            "segment:8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "tenant": "t2",
+      "operation": "Move",
+      "duration_us": 10,
+      "original_start_us": 2390,
+      "original_end_us": 2400,
+      "ions": [
+        43
+      ],
+      "touched_ions": [
+        43
+      ],
+      "info": {
+        "ions": [
+          43
+        ],
+        "source_seg": 8,
+        "dest_seg": 9,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "segment:8",
+        "segment:9",
+        "junction:4"
+      ],
+      "depends": [
+        12,
+        13,
+        17
+      ],
+      "resource_phases": [
+        {
+          "kind": "Move",
+          "duration_us": 10,
+          "resources": [
+            "segment:8",
+            "segment:9",
+            "junction:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 2390,
+      "original_end_us": 2490,
+      "ions": [
+        37,
+        44
+      ],
+      "touched_ions": [
+        37,
+        44
+      ],
+      "info": {
+        "ions": [
+          37,
+          44
+        ],
+        "trap": 4,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:4",
+        "gate_zone:4"
+      ],
+      "depends": [
+        3,
+        5,
+        17
+      ],
+      "source_cx_id": 1,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:4",
+            "gate_zone:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "tenant": "t2",
+      "operation": "Merge",
+      "duration_us": 80,
+      "original_start_us": 2400,
+      "original_end_us": 2480,
+      "ions": [
+        43
+      ],
+      "touched_ions": [
+        43
+      ],
+      "info": {
+        "ions": [
+          43
+        ],
+        "trap": 5,
+        "seg": 9,
+        "swap_cnt": 0,
+        "swap_hops": 0,
+        "ion_hops": 0,
+        "i1": 0,
+        "i2": 0,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:5",
+        "segment:9"
+      ],
+      "depends": [
+        13,
+        16,
+        18
+      ],
+      "resource_phases": [
+        {
+          "kind": "Merge",
+          "duration_us": 80,
+          "resources": [
+            "trap:5",
+            "segment:9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 2480,
+      "original_end_us": 2580,
+      "ions": [
+        43,
+        51
+      ],
+      "touched_ions": [
+        43,
+        51
+      ],
+      "info": {
+        "ions": [
+          43,
+          51
+        ],
+        "trap": 5,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:5",
+        "gate_zone:5"
+      ],
+      "depends": [
+        5,
+        15,
+        16,
+        19
+      ],
+      "source_cx_id": 18,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:5",
+            "gate_zone:5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 2490,
+      "original_end_us": 2590,
+      "ions": [
+        44,
+        45
+      ],
+      "touched_ions": [
+        44,
+        45
+      ],
+      "info": {
+        "ions": [
+          44,
+          45
+        ],
+        "trap": 4,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:4",
+        "gate_zone:4"
+      ],
+      "depends": [
+        22
+      ],
+      "source_cx_id": 5,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:4",
+            "gate_zone:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "tenant": "t2",
+      "operation": "Split",
+      "duration_us": 80,
+      "original_start_us": 2490,
+      "original_end_us": 2570,
+      "ions": [
+        38
+      ],
+      "touched_ions": [
+        38
+      ],
+      "info": {
+        "ions": [
+          38
+        ],
+        "trap": 3,
+        "seg": 6,
+        "swap_cnt": 0,
+        "swap_hops": 0,
+        "ion_hops": 0,
+        "i1": 0,
+        "i2": 0,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:3",
+        "segment:6"
+      ],
+      "depends": [
+        0,
+        1
+      ],
+      "resource_phases": [
+        {
+          "kind": "Split",
+          "duration_us": 80,
+          "resources": [
+            "trap:3",
+            "segment:6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "tenant": "t2",
+      "operation": "Move",
+      "duration_us": 10,
+      "original_start_us": 2570,
+      "original_end_us": 2580,
+      "ions": [
+        38
+      ],
+      "touched_ions": [
+        38
+      ],
+      "info": {
+        "ions": [
+          38
+        ],
+        "source_seg": 6,
+        "dest_seg": 7,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "segment:6",
+        "segment:7",
+        "junction:3"
+      ],
+      "depends": [
+        1,
+        2,
+        47
+      ],
+      "resource_phases": [
+        {
+          "kind": "Move",
+          "duration_us": 10,
+          "resources": [
+            "segment:6",
+            "segment:7",
+            "junction:3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 2580,
+      "original_end_us": 2680,
+      "ions": [
+        43,
+        55
+      ],
+      "touched_ions": [
+        43,
+        55
+      ],
+      "info": {
+        "ions": [
+          43,
+          55
+        ],
+        "trap": 5,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:5",
+        "gate_zone:5"
+      ],
+      "depends": [
+        16,
+        20
+      ],
+      "source_cx_id": 24,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:5",
+            "gate_zone:5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 2590,
+      "original_end_us": 2690,
+      "ions": [
+        44,
+        46
+      ],
+      "touched_ions": [
+        44,
+        46
+      ],
+      "info": {
+        "ions": [
+          44,
+          46
+        ],
+        "trap": 4,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:4",
+        "gate_zone:4"
+      ],
+      "depends": [
+        17,
+        23
+      ],
+      "source_cx_id": 8,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:4",
+            "gate_zone:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "tenant": "t2",
+      "operation": "Split",
+      "duration_us": 380,
+      "original_start_us": 2690,
+      "original_end_us": 3070,
+      "ions": [
+        44
+      ],
+      "touched_ions": [
+        44,
+        45
+      ],
+      "info": {
+        "ions": [
+          44
+        ],
+        "trap": 4,
+        "seg": 8,
+        "swap_cnt": 1,
+        "swap_hops": 1,
+        "ion_hops": 0,
+        "i1": 44,
+        "i2": 45,
+        "embedded_gate_swap_us": 300
+      },
+      "resources": [
+        "trap:4",
+        "segment:8"
+      ],
+      "depends": [
+        17,
+        18,
+        23,
+        24
+      ],
+      "resource_phases": [
+        {
+          "kind": "embedded_GateSwap",
+          "duration_us": 300,
+          "resources": [
+            "trap:4",
+            "gate_zone:4"
+          ]
+        },
+        {
+          "kind": "Split",
+          "duration_us": 80,
+          "resources": [
+            "trap:4",
+            "segment:8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "tenant": "t2",
+      "operation": "Move",
+      "duration_us": 10,
+      "original_start_us": 3070,
+      "original_end_us": 3080,
+      "ions": [
+        44
+      ],
+      "touched_ions": [
+        44
+      ],
+      "info": {
+        "ions": [
+          44
+        ],
+        "source_seg": 8,
+        "dest_seg": 9,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "segment:8",
+        "segment:9",
+        "junction:4"
+      ],
+      "depends": [
+        18,
+        19,
+        25
+      ],
+      "resource_phases": [
+        {
+          "kind": "Move",
+          "duration_us": 10,
+          "resources": [
+            "segment:8",
+            "segment:9",
+            "junction:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "tenant": "t2",
+      "operation": "Merge",
+      "duration_us": 80,
+      "original_start_us": 3080,
+      "original_end_us": 3160,
+      "ions": [
+        44
+      ],
+      "touched_ions": [
+        44
+      ],
+      "info": {
+        "ions": [
+          44
+        ],
+        "trap": 5,
+        "seg": 9,
+        "swap_cnt": 0,
+        "swap_hops": 0,
+        "ion_hops": 0,
+        "i1": 0,
+        "i2": 0,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:5",
+        "segment:9"
+      ],
+      "depends": [
+        19,
+        21,
+        26
+      ],
+      "resource_phases": [
+        {
+          "kind": "Merge",
+          "duration_us": 80,
+          "resources": [
+            "trap:5",
+            "segment:9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 3160,
+      "original_end_us": 3260,
+      "ions": [
+        44,
+        52
+      ],
+      "touched_ions": [
+        44,
+        52
+      ],
+      "info": {
+        "ions": [
+          44,
+          52
+        ],
+        "trap": 5,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:5",
+        "gate_zone:5"
+      ],
+      "depends": [
+        21,
+        24,
+        27
+      ],
+      "source_cx_id": 11,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:5",
+            "gate_zone:5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 3260,
+      "original_end_us": 3360,
+      "ions": [
+        44,
+        55
+      ],
+      "touched_ions": [
+        44,
+        55
+      ],
+      "info": {
+        "ions": [
+          44,
+          55
+        ],
+        "trap": 5,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:5",
+        "gate_zone:5"
+      ],
+      "depends": [
+        21,
+        28
+      ],
+      "source_cx_id": 26,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:5",
+            "gate_zone:5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "tenant": "t2",
+      "operation": "Split",
+      "duration_us": 380,
+      "original_start_us": 3360,
+      "original_end_us": 3740,
+      "ions": [
+        55
+      ],
+      "touched_ions": [
+        44,
+        55
+      ],
+      "info": {
+        "ions": [
+          55
+        ],
+        "trap": 5,
+        "seg": 9,
+        "swap_cnt": 1,
+        "swap_hops": 9,
+        "ion_hops": 0,
+        "i1": 55,
+        "i2": 44,
+        "embedded_gate_swap_us": 300
+      },
+      "resources": [
+        "trap:5",
+        "segment:9"
+      ],
+      "depends": [
+        27,
+        29
+      ],
+      "resource_phases": [
+        {
+          "kind": "embedded_GateSwap",
+          "duration_us": 300,
+          "resources": [
+            "trap:5",
+            "gate_zone:5"
+          ]
+        },
+        {
+          "kind": "Split",
+          "duration_us": 80,
+          "resources": [
+            "trap:5",
+            "segment:9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "tenant": "t2",
+      "operation": "Move",
+      "duration_us": 10,
+      "original_start_us": 3740,
+      "original_end_us": 3750,
+      "ions": [
+        55
+      ],
+      "touched_ions": [
+        55
+      ],
+      "info": {
+        "ions": [
+          55
+        ],
+        "source_seg": 9,
+        "dest_seg": 8,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "segment:9",
+        "segment:8",
+        "junction:4"
+      ],
+      "depends": [
+        26,
+        30
+      ],
+      "resource_phases": [
+        {
+          "kind": "Move",
+          "duration_us": 10,
+          "resources": [
+            "segment:9",
+            "segment:8",
+            "junction:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "tenant": "t2",
+      "operation": "Merge",
+      "duration_us": 80,
+      "original_start_us": 3750,
+      "original_end_us": 3830,
+      "ions": [
+        55
+      ],
+      "touched_ions": [
+        55
+      ],
+      "info": {
+        "ions": [
+          55
+        ],
+        "trap": 4,
+        "seg": 8,
+        "swap_cnt": 0,
+        "swap_hops": 0,
+        "ion_hops": 0,
+        "i1": 0,
+        "i2": 0,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:4",
+        "segment:8"
+      ],
+      "depends": [
+        25,
+        31
+      ],
+      "resource_phases": [
+        {
+          "kind": "Merge",
+          "duration_us": 80,
+          "resources": [
+            "trap:4",
+            "segment:8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "tenant": "t2",
+      "operation": "Split",
+      "duration_us": 380,
+      "original_start_us": 3830,
+      "original_end_us": 4210,
+      "ions": [
+        45
+      ],
+      "touched_ions": [
+        45,
+        55
+      ],
+      "info": {
+        "ions": [
+          45
+        ],
+        "trap": 4,
+        "seg": 8,
+        "swap_cnt": 1,
+        "swap_hops": 1,
+        "ion_hops": 0,
+        "i1": 45,
+        "i2": 55,
+        "embedded_gate_swap_us": 300
+      },
+      "resources": [
+        "trap:4",
+        "segment:8"
+      ],
+      "depends": [
+        25,
+        32
+      ],
+      "resource_phases": [
+        {
+          "kind": "embedded_GateSwap",
+          "duration_us": 300,
+          "resources": [
+            "trap:4",
+            "gate_zone:4"
+          ]
+        },
+        {
+          "kind": "Split",
+          "duration_us": 80,
+          "resources": [
+            "trap:4",
+            "segment:8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "tenant": "t2",
+      "operation": "Move",
+      "duration_us": 10,
+      "original_start_us": 4210,
+      "original_end_us": 4220,
+      "ions": [
+        45
+      ],
+      "touched_ions": [
+        45
+      ],
+      "info": {
+        "ions": [
+          45
+        ],
+        "source_seg": 8,
+        "dest_seg": 9,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "segment:8",
+        "segment:9",
+        "junction:4"
+      ],
+      "depends": [
+        31,
+        33
+      ],
+      "resource_phases": [
+        {
+          "kind": "Move",
+          "duration_us": 10,
+          "resources": [
+            "segment:8",
+            "segment:9",
+            "junction:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "tenant": "t2",
+      "operation": "Merge",
+      "duration_us": 80,
+      "original_start_us": 4220,
+      "original_end_us": 4300,
+      "ions": [
+        45
+      ],
+      "touched_ions": [
+        45
+      ],
+      "info": {
+        "ions": [
+          45
+        ],
+        "trap": 5,
+        "seg": 9,
+        "swap_cnt": 0,
+        "swap_hops": 0,
+        "ion_hops": 0,
+        "i1": 0,
+        "i2": 0,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:5",
+        "segment:9"
+      ],
+      "depends": [
+        30,
+        34
+      ],
+      "resource_phases": [
+        {
+          "kind": "Merge",
+          "duration_us": 80,
+          "resources": [
+            "trap:5",
+            "segment:9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 4300,
+      "original_end_us": 4400,
+      "ions": [
+        45,
+        52
+      ],
+      "touched_ions": [
+        45,
+        52
+      ],
+      "info": {
+        "ions": [
+          45,
+          52
+        ],
+        "trap": 5,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:5",
+        "gate_zone:5"
+      ],
+      "depends": [
+        23,
+        28,
+        29,
+        35
+      ],
+      "source_cx_id": 15,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:5",
+            "gate_zone:5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 4400,
+      "original_end_us": 4500,
+      "ions": [
+        45,
+        53
+      ],
+      "touched_ions": [
+        45,
+        53
+      ],
+      "info": {
+        "ions": [
+          45,
+          53
+        ],
+        "trap": 5,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:5",
+        "gate_zone:5"
+      ],
+      "depends": [
+        36
+      ],
+      "source_cx_id": 19,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:5",
+            "gate_zone:5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "tenant": "t2",
+      "operation": "Split",
+      "duration_us": 80,
+      "original_start_us": 4500,
+      "original_end_us": 4580,
+      "ions": [
+        45
+      ],
+      "touched_ions": [
+        45
+      ],
+      "info": {
+        "ions": [
+          45
+        ],
+        "trap": 5,
+        "seg": 9,
+        "swap_cnt": 0,
+        "swap_hops": 0,
+        "ion_hops": 0,
+        "i1": 0,
+        "i2": 0,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:5",
+        "segment:9"
+      ],
+      "depends": [
+        35,
+        37
+      ],
+      "resource_phases": [
+        {
+          "kind": "Split",
+          "duration_us": 80,
+          "resources": [
+            "trap:5",
+            "segment:9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "tenant": "t2",
+      "operation": "Move",
+      "duration_us": 10,
+      "original_start_us": 4580,
+      "original_end_us": 4590,
+      "ions": [
+        45
+      ],
+      "touched_ions": [
+        45
+      ],
+      "info": {
+        "ions": [
+          45
+        ],
+        "source_seg": 9,
+        "dest_seg": 8,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "segment:9",
+        "segment:8",
+        "junction:4"
+      ],
+      "depends": [
+        34,
+        38
+      ],
+      "resource_phases": [
+        {
+          "kind": "Move",
+          "duration_us": 10,
+          "resources": [
+            "segment:9",
+            "segment:8",
+            "junction:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "tenant": "t2",
+      "operation": "Merge",
+      "duration_us": 80,
+      "original_start_us": 4590,
+      "original_end_us": 4670,
+      "ions": [
+        45
+      ],
+      "touched_ions": [
+        45
+      ],
+      "info": {
+        "ions": [
+          45
+        ],
+        "trap": 4,
+        "seg": 8,
+        "swap_cnt": 0,
+        "swap_hops": 0,
+        "ion_hops": 0,
+        "i1": 0,
+        "i2": 0,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:4",
+        "segment:8"
+      ],
+      "depends": [
+        33,
+        39
+      ],
+      "resource_phases": [
+        {
+          "kind": "Merge",
+          "duration_us": 80,
+          "resources": [
+            "trap:4",
+            "segment:8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 4670,
+      "original_end_us": 4770,
+      "ions": [
+        45,
+        55
+      ],
+      "touched_ions": [
+        45,
+        55
+      ],
+      "info": {
+        "ions": [
+          45,
+          55
+        ],
+        "trap": 4,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:4",
+        "gate_zone:4"
+      ],
+      "depends": [
+        24,
+        29,
+        33,
+        37,
+        40
+      ],
+      "source_cx_id": 28,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:4",
+            "gate_zone:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "tenant": "t2",
+      "operation": "Split",
+      "duration_us": 380,
+      "original_start_us": 4670,
+      "original_end_us": 5050,
+      "ions": [
+        53
+      ],
+      "touched_ions": [
+        43,
+        53
+      ],
+      "info": {
+        "ions": [
+          53
+        ],
+        "trap": 5,
+        "seg": 9,
+        "swap_cnt": 1,
+        "swap_hops": 6,
+        "ion_hops": 0,
+        "i1": 53,
+        "i2": 43,
+        "embedded_gate_swap_us": 300
+      },
+      "resources": [
+        "trap:5",
+        "segment:9"
+      ],
+      "depends": [
+        21,
+        37,
+        38,
+        39
+      ],
+      "resource_phases": [
+        {
+          "kind": "embedded_GateSwap",
+          "duration_us": 300,
+          "resources": [
+            "trap:5",
+            "gate_zone:5"
+          ]
+        },
+        {
+          "kind": "Split",
+          "duration_us": 80,
+          "resources": [
+            "trap:5",
+            "segment:9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "tenant": "t2",
+      "operation": "Move",
+      "duration_us": 10,
+      "original_start_us": 5050,
+      "original_end_us": 5060,
+      "ions": [
+        53
+      ],
+      "touched_ions": [
+        53
+      ],
+      "info": {
+        "ions": [
+          53
+        ],
+        "source_seg": 9,
+        "dest_seg": 8,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "segment:9",
+        "segment:8",
+        "junction:4"
+      ],
+      "depends": [
+        39,
+        40,
+        42
+      ],
+      "resource_phases": [
+        {
+          "kind": "Move",
+          "duration_us": 10,
+          "resources": [
+            "segment:9",
+            "segment:8",
+            "junction:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "tenant": "t2",
+      "operation": "Merge",
+      "duration_us": 80,
+      "original_start_us": 5060,
+      "original_end_us": 5140,
+      "ions": [
+        53
+      ],
+      "touched_ions": [
+        53
+      ],
+      "info": {
+        "ions": [
+          53
+        ],
+        "trap": 4,
+        "seg": 8,
+        "swap_cnt": 0,
+        "swap_hops": 0,
+        "ion_hops": 0,
+        "i1": 0,
+        "i2": 0,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:4",
+        "segment:8"
+      ],
+      "depends": [
+        40,
+        41,
+        43
+      ],
+      "resource_phases": [
+        {
+          "kind": "Merge",
+          "duration_us": 80,
+          "resources": [
+            "trap:4",
+            "segment:8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 5140,
+      "original_end_us": 5240,
+      "ions": [
+        46,
+        53
+      ],
+      "touched_ions": [
+        46,
+        53
+      ],
+      "info": {
+        "ions": [
+          46,
+          53
+        ],
+        "trap": 4,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:4",
+        "gate_zone:4"
+      ],
+      "depends": [
+        24,
+        37,
+        41,
+        44
+      ],
+      "source_cx_id": 22,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:4",
+            "gate_zone:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 5240,
+      "original_end_us": 5340,
+      "ions": [
+        46,
+        55
+      ],
+      "touched_ions": [
+        46,
+        55
+      ],
+      "info": {
+        "ions": [
+          46,
+          55
+        ],
+        "trap": 4,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:4",
+        "gate_zone:4"
+      ],
+      "depends": [
+        41,
+        45
+      ],
+      "source_cx_id": 30,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:4",
+            "gate_zone:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "tenant": "t2",
+      "operation": "Merge",
+      "duration_us": 80,
+      "original_start_us": 5340,
+      "original_end_us": 5420,
+      "ions": [
+        38
+      ],
+      "touched_ions": [
+        38
+      ],
+      "info": {
+        "ions": [
+          38
+        ],
+        "trap": 4,
+        "seg": 7,
+        "swap_cnt": 0,
+        "swap_hops": 0,
+        "ion_hops": 0,
+        "i1": 0,
+        "i2": 0,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:4",
+        "segment:7"
+      ],
+      "depends": [
+        44,
+        46,
+        48
+      ],
+      "resource_phases": [
+        {
+          "kind": "Merge",
+          "duration_us": 80,
+          "resources": [
+            "trap:4",
+            "segment:7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 5420,
+      "original_end_us": 5520,
+      "ions": [
+        37,
+        38
+      ],
+      "touched_ions": [
+        37,
+        38
+      ],
+      "info": {
+        "ions": [
+          37,
+          38
+        ],
+        "trap": 4,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:4",
+        "gate_zone:4"
+      ],
+      "depends": [
+        22,
+        46,
+        49
+      ],
+      "source_cx_id": 3,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:4",
+            "gate_zone:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 5520,
+      "original_end_us": 5620,
+      "ions": [
+        37,
+        40
+      ],
+      "touched_ions": [
+        37,
+        40
+      ],
+      "info": {
+        "ions": [
+          37,
+          40
+        ],
+        "trap": 4,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:4",
+        "gate_zone:4"
+      ],
+      "depends": [
+        50
+      ],
+      "source_cx_id": 6,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:4",
+            "gate_zone:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 5620,
+      "original_end_us": 5720,
+      "ions": [
+        37,
+        47
+      ],
+      "touched_ions": [
+        37,
+        47
+      ],
+      "info": {
+        "ions": [
+          37,
+          47
+        ],
+        "trap": 4,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:4",
+        "gate_zone:4"
+      ],
+      "depends": [
+        11,
+        51
+      ],
+      "source_cx_id": 9,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:4",
+            "gate_zone:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "tenant": "t2",
+      "operation": "Split",
+      "duration_us": 380,
+      "original_start_us": 5720,
+      "original_end_us": 6100,
+      "ions": [
+        37
+      ],
+      "touched_ions": [
+        37,
+        53
+      ],
+      "info": {
+        "ions": [
+          37
+        ],
+        "trap": 4,
+        "seg": 8,
+        "swap_cnt": 1,
+        "swap_hops": 7,
+        "ion_hops": 0,
+        "i1": 37,
+        "i2": 53,
+        "embedded_gate_swap_us": 300
+      },
+      "resources": [
+        "trap:4",
+        "segment:8"
+      ],
+      "depends": [
+        44,
+        45,
+        49,
+        52
+      ],
+      "resource_phases": [
+        {
+          "kind": "embedded_GateSwap",
+          "duration_us": 300,
+          "resources": [
+            "trap:4",
+            "gate_zone:4"
+          ]
+        },
+        {
+          "kind": "Split",
+          "duration_us": 80,
+          "resources": [
+            "trap:4",
+            "segment:8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "tenant": "t2",
+      "operation": "Move",
+      "duration_us": 10,
+      "original_start_us": 6100,
+      "original_end_us": 6110,
+      "ions": [
+        37
+      ],
+      "touched_ions": [
+        37
+      ],
+      "info": {
+        "ions": [
+          37
+        ],
+        "source_seg": 8,
+        "dest_seg": 9,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "segment:8",
+        "segment:9",
+        "junction:4"
+      ],
+      "depends": [
+        43,
+        53
+      ],
+      "resource_phases": [
+        {
+          "kind": "Move",
+          "duration_us": 10,
+          "resources": [
+            "segment:8",
+            "segment:9",
+            "junction:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 6100,
+      "original_end_us": 6200,
+      "ions": [
+        38,
+        47
+      ],
+      "touched_ions": [
+        38,
+        47
+      ],
+      "info": {
+        "ions": [
+          38,
+          47
+        ],
+        "trap": 4,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:4",
+        "gate_zone:4"
+      ],
+      "depends": [
+        50,
+        52,
+        53
+      ],
+      "source_cx_id": 12,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:4",
+            "gate_zone:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "tenant": "t2",
+      "operation": "Merge",
+      "duration_us": 80,
+      "original_start_us": 6110,
+      "original_end_us": 6190,
+      "ions": [
+        37
+      ],
+      "touched_ions": [
+        37
+      ],
+      "info": {
+        "ions": [
+          37
+        ],
+        "trap": 5,
+        "seg": 9,
+        "swap_cnt": 0,
+        "swap_hops": 0,
+        "ion_hops": 0,
+        "i1": 0,
+        "i2": 0,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:5",
+        "segment:9"
+      ],
+      "depends": [
+        42,
+        54
+      ],
+      "resource_phases": [
+        {
+          "kind": "Merge",
+          "duration_us": 80,
+          "resources": [
+            "trap:5",
+            "segment:9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 6190,
+      "original_end_us": 6290,
+      "ions": [
+        37,
+        54
+      ],
+      "touched_ions": [
+        37,
+        54
+      ],
+      "info": {
+        "ions": [
+          37,
+          54
+        ],
+        "trap": 5,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:5",
+        "gate_zone:5"
+      ],
+      "depends": [
+        37,
+        52,
+        55
+      ],
+      "source_cx_id": 16,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:5",
+            "gate_zone:5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 6200,
+      "original_end_us": 6300,
+      "ions": [
+        38,
+        48
+      ],
+      "touched_ions": [
+        38,
+        48
+      ],
+      "info": {
+        "ions": [
+          38,
+          48
+        ],
+        "trap": 4,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:4",
+        "gate_zone:4"
+      ],
+      "depends": [
+        6,
+        57
+      ],
+      "source_cx_id": 17,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:4",
+            "gate_zone:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "tenant": "t2",
+      "operation": "Split",
+      "duration_us": 380,
+      "original_start_us": 6300,
+      "original_end_us": 6680,
+      "ions": [
+        38
+      ],
+      "touched_ions": [
+        38,
+        45
+      ],
+      "info": {
+        "ions": [
+          38
+        ],
+        "trap": 4,
+        "seg": 8,
+        "swap_cnt": 1,
+        "swap_hops": 7,
+        "ion_hops": 0,
+        "i1": 38,
+        "i2": 45,
+        "embedded_gate_swap_us": 300
+      },
+      "resources": [
+        "trap:4",
+        "segment:8"
+      ],
+      "depends": [
+        41,
+        53,
+        54,
+        58
+      ],
+      "resource_phases": [
+        {
+          "kind": "embedded_GateSwap",
+          "duration_us": 300,
+          "resources": [
+            "trap:4",
+            "gate_zone:4"
+          ]
+        },
+        {
+          "kind": "Split",
+          "duration_us": 80,
+          "resources": [
+            "trap:4",
+            "segment:8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "tenant": "t2",
+      "operation": "Move",
+      "duration_us": 10,
+      "original_start_us": 6680,
+      "original_end_us": 6690,
+      "ions": [
+        38
+      ],
+      "touched_ions": [
+        38
+      ],
+      "info": {
+        "ions": [
+          38
+        ],
+        "source_seg": 8,
+        "dest_seg": 9,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "segment:8",
+        "segment:9",
+        "junction:4"
+      ],
+      "depends": [
+        54,
+        55,
+        59
+      ],
+      "resource_phases": [
+        {
+          "kind": "Move",
+          "duration_us": 10,
+          "resources": [
+            "segment:8",
+            "segment:9",
+            "junction:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 6680,
+      "original_end_us": 6780,
+      "ions": [
+        40,
+        48
+      ],
+      "touched_ions": [
+        40,
+        48
+      ],
+      "info": {
+        "ions": [
+          40,
+          48
+        ],
+        "trap": 4,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:4",
+        "gate_zone:4"
+      ],
+      "depends": [
+        51,
+        58,
+        59
+      ],
+      "source_cx_id": 20,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:4",
+            "gate_zone:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "tenant": "t2",
+      "operation": "Merge",
+      "duration_us": 80,
+      "original_start_us": 6690,
+      "original_end_us": 6770,
+      "ions": [
+        38
+      ],
+      "touched_ions": [
+        38
+      ],
+      "info": {
+        "ions": [
+          38
+        ],
+        "trap": 5,
+        "seg": 9,
+        "swap_cnt": 0,
+        "swap_hops": 0,
+        "ion_hops": 0,
+        "i1": 0,
+        "i2": 0,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:5",
+        "segment:9"
+      ],
+      "depends": [
+        55,
+        56,
+        60
+      ],
+      "resource_phases": [
+        {
+          "kind": "Merge",
+          "duration_us": 80,
+          "resources": [
+            "trap:5",
+            "segment:9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 6770,
+      "original_end_us": 6870,
+      "ions": [
+        38,
+        54
+      ],
+      "touched_ions": [
+        38,
+        54
+      ],
+      "info": {
+        "ions": [
+          38,
+          54
+        ],
+        "trap": 5,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:5",
+        "gate_zone:5"
+      ],
+      "depends": [
+        56,
+        58,
+        61
+      ],
+      "source_cx_id": 23,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:5",
+            "gate_zone:5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "tenant": "t2",
+      "operation": "Split",
+      "duration_us": 380,
+      "original_start_us": 6870,
+      "original_end_us": 7250,
+      "ions": [
+        44
+      ],
+      "touched_ions": [
+        38,
+        44
+      ],
+      "info": {
+        "ions": [
+          44
+        ],
+        "trap": 5,
+        "seg": 9,
+        "swap_cnt": 1,
+        "swap_hops": 9,
+        "ion_hops": 0,
+        "i1": 44,
+        "i2": 38,
+        "embedded_gate_swap_us": 300
+      },
+      "resources": [
+        "trap:5",
+        "segment:9"
+      ],
+      "depends": [
+        30,
+        61,
+        62
+      ],
+      "resource_phases": [
+        {
+          "kind": "embedded_GateSwap",
+          "duration_us": 300,
+          "resources": [
+            "trap:5",
+            "gate_zone:5"
+          ]
+        },
+        {
+          "kind": "Split",
+          "duration_us": 80,
+          "resources": [
+            "trap:5",
+            "segment:9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "tenant": "t2",
+      "operation": "Move",
+      "duration_us": 10,
+      "original_start_us": 7250,
+      "original_end_us": 7260,
+      "ions": [
+        44
+      ],
+      "touched_ions": [
+        44
+      ],
+      "info": {
+        "ions": [
+          44
+        ],
+        "source_seg": 9,
+        "dest_seg": 8,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "segment:9",
+        "segment:8",
+        "junction:4"
+      ],
+      "depends": [
+        60,
+        64
+      ],
+      "resource_phases": [
+        {
+          "kind": "Move",
+          "duration_us": 10,
+          "resources": [
+            "segment:9",
+            "segment:8",
+            "junction:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "tenant": "t2",
+      "operation": "Merge",
+      "duration_us": 80,
+      "original_start_us": 7260,
+      "original_end_us": 7340,
+      "ions": [
+        44
+      ],
+      "touched_ions": [
+        44
+      ],
+      "info": {
+        "ions": [
+          44
+        ],
+        "trap": 4,
+        "seg": 8,
+        "swap_cnt": 0,
+        "swap_hops": 0,
+        "ion_hops": 0,
+        "i1": 0,
+        "i2": 0,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:4",
+        "segment:8"
+      ],
+      "depends": [
+        59,
+        63,
+        65
+      ],
+      "resource_phases": [
+        {
+          "kind": "Merge",
+          "duration_us": 80,
+          "resources": [
+            "trap:4",
+            "segment:8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "tenant": "t2",
+      "operation": "Split",
+      "duration_us": 380,
+      "original_start_us": 7340,
+      "original_end_us": 7720,
+      "ions": [
+        40
+      ],
+      "touched_ions": [
+        40,
+        44
+      ],
+      "info": {
+        "ions": [
+          40
+        ],
+        "trap": 4,
+        "seg": 8,
+        "swap_cnt": 1,
+        "swap_hops": 5,
+        "ion_hops": 0,
+        "i1": 40,
+        "i2": 44,
+        "embedded_gate_swap_us": 300
+      },
+      "resources": [
+        "trap:4",
+        "segment:8"
+      ],
+      "depends": [
+        63,
+        66
+      ],
+      "resource_phases": [
+        {
+          "kind": "embedded_GateSwap",
+          "duration_us": 300,
+          "resources": [
+            "trap:4",
+            "gate_zone:4"
+          ]
+        },
+        {
+          "kind": "Split",
+          "duration_us": 80,
+          "resources": [
+            "trap:4",
+            "segment:8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "tenant": "t2",
+      "operation": "Move",
+      "duration_us": 10,
+      "original_start_us": 7720,
+      "original_end_us": 7730,
+      "ions": [
+        40
+      ],
+      "touched_ions": [
+        40
+      ],
+      "info": {
+        "ions": [
+          40
+        ],
+        "source_seg": 8,
+        "dest_seg": 9,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "segment:8",
+        "segment:9",
+        "junction:4"
+      ],
+      "depends": [
+        65,
+        67
+      ],
+      "resource_phases": [
+        {
+          "kind": "Move",
+          "duration_us": 10,
+          "resources": [
+            "segment:8",
+            "segment:9",
+            "junction:4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "tenant": "t2",
+      "operation": "Merge",
+      "duration_us": 80,
+      "original_start_us": 7730,
+      "original_end_us": 7810,
+      "ions": [
+        40
+      ],
+      "touched_ions": [
+        40
+      ],
+      "info": {
+        "ions": [
+          40
+        ],
+        "trap": 5,
+        "seg": 9,
+        "swap_cnt": 0,
+        "swap_hops": 0,
+        "ion_hops": 0,
+        "i1": 0,
+        "i2": 0,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:5",
+        "segment:9"
+      ],
+      "depends": [
+        64,
+        68
+      ],
+      "resource_phases": [
+        {
+          "kind": "Merge",
+          "duration_us": 80,
+          "resources": [
+            "trap:5",
+            "segment:9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 7810,
+      "original_end_us": 7910,
+      "ions": [
+        40,
+        54
+      ],
+      "touched_ions": [
+        40,
+        54
+      ],
+      "info": {
+        "ions": [
+          40,
+          54
+        ],
+        "trap": 5,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:5",
+        "gate_zone:5"
+      ],
+      "depends": [
+        62,
+        63,
+        69
+      ],
+      "source_cx_id": 25,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:5",
+            "gate_zone:5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 7910,
+      "original_end_us": 8010,
+      "ions": [
+        41,
+        54
+      ],
+      "touched_ions": [
+        41,
+        54
+      ],
+      "info": {
+        "ions": [
+          41,
+          54
+        ],
+        "trap": 5,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:5",
+        "gate_zone:5"
+      ],
+      "depends": [
+        10,
+        70
+      ],
+      "source_cx_id": 27,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:5",
+            "gate_zone:5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 8010,
+      "original_end_us": 8110,
+      "ions": [
+        42,
+        54
+      ],
+      "touched_ions": [
+        42,
+        54
+      ],
+      "info": {
+        "ions": [
+          42,
+          54
+        ],
+        "trap": 5,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:5",
+        "gate_zone:5"
+      ],
+      "depends": [
+        16,
+        71
+      ],
+      "source_cx_id": 29,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:5",
+            "gate_zone:5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "tenant": "t2",
+      "operation": "Gate",
+      "duration_us": 100,
+      "original_start_us": 8110,
+      "original_end_us": 8210,
+      "ions": [
+        43,
+        54
+      ],
+      "touched_ions": [
+        43,
+        54
+      ],
+      "info": {
+        "ions": [
+          43,
+          54
+        ],
+        "trap": 5,
+        "embedded_gate_swap_us": 0
+      },
+      "resources": [
+        "trap:5",
+        "gate_zone:5"
+      ],
+      "depends": [
+        21,
+        42,
+        72
+      ],
+      "source_cx_id": 31,
+      "resource_phases": [
+        {
+          "kind": "Gate",
+          "duration_us": 100,
+          "resources": [
+            "trap:5",
+            "gate_zone:5"
+          ]
+        }
+      ]
+    }
+  ],
+  "source_sha256": "ec3bf4ad7ad5b5720b0245836c3a8451b84a95aea02ce2488eb99dfb68bdc423"
+}

@@ -1,0 +1,4 @@
+matplotlib==3.8.4
+networkx==2.5
+numpy==1.25.0
+qiskit==0.44.0

@@ -1,0 +1,2 @@
+mqt.ionshuttler==0.3.0
+matplotlib

@@ -1,0 +1,5 @@
+numpy>=2.4.0
+scipy>=1.17.0
+qiskit>=2.6.0
+mqt-ionshuttler==0.3.0
+z3-solver>=4.12.0
